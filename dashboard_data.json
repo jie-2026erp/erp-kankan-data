@@ -1,13 +1,27 @@
 {
-  "total": 0,
-  "success": 0,
+  "total": 1,
+  "success": 1,
   "fail": 0,
-  "rate": 0,
+  "rate": 100,
   "fail_logs": [],
-  "all_logs": [],
-  "shipment_stats": {},
+  "all_logs": [
+    {
+      "时间": "2026-11-30 08:11:26",
+      "文件名": "BAISHIMY",
+      "货件号": "HWC261127094",
+      "页码范围": "1页",
+      "状态": "成功",
+      "备注": "BAISHIMY 2份"
+    }
+  ],
+  "shipment_stats": {
+    "HWC261127094": {
+      "success": 1,
+      "fail": 0
+    }
+  },
   "print_hourly": {
     "08": 12
   },
-  "update_time": "2026-11-30 08:10:29"
+  "update_time": "2026-11-30 08:11:29"
 }
