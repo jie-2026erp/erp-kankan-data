@@ -1,30 +1,30 @@
 {
   "date": "2026-11-30",
-  "update_time": "2026-11-30 14:39:16",
-  "total_boxes": 447,
+  "update_time": "2026-11-30 14:41:40",
+  "total_boxes": 460,
   "total_users": 2,
   "total_batches": 2,
   "total_marked_bulk": 45.58,
   "by_user": [
     {
+      "name": "汪宗标",
+      "boxes": 230,
+      "shipments": 32
+    },
+    {
       "name": "王梦吉",
       "boxes": 230,
       "shipments": 51
-    },
-    {
-      "name": "汪宗标",
-      "boxes": 217,
-      "shipments": 31
     }
   ],
   "hourly": {
     "汪宗标": {
-      "13": 125,
-      "14": 92
+      "14": 105,
+      "13": 125
     },
     "王梦吉": {
-      "13": 118,
-      "14": 112
+      "14": 112,
+      "13": 118
     }
   },
   "unmarked": [],
@@ -38,22 +38,14 @@
       "total_box": 253,
       "marked_box": 251,
       "unmarked_box": 2
-    },
-    {
-      "batch_code": "TH26113000303",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "喜运达",
-      "total_box": 209,
-      "marked_box": 206,
-      "unmarked_box": 3
     }
   ],
-  "partial_count": 2,
+  "partial_count": 1,
   "week_stat": {
-    "bulk": 0.0,
-    "boxes": 0,
-    "pcs": 0,
-    "count": 0
+    "bulk": 19.58,
+    "boxes": 209,
+    "pcs": 2779,
+    "count": 1
   },
   "last_week_stat": {
     "bulk": 539.29,
@@ -62,10 +54,10 @@
     "count": 27
   },
   "month_stat": {
-    "bulk": 2252.72,
-    "boxes": 25065,
-    "pcs": 199240,
-    "count": 163
+    "bulk": 2272.3,
+    "boxes": 25274,
+    "pcs": 202019,
+    "count": 164
   },
   "last_month_stat": {
     "bulk": 3273.26,
@@ -73,7 +65,22 @@
     "pcs": 280420,
     "count": 180
   },
-  "week_by_user": [],
+  "week_by_user": [
+    {
+      "name": "王梦吉",
+      "boxes": 105,
+      "shipments": 21,
+      "hours": 1,
+      "eff": 105
+    },
+    {
+      "name": "汪宗标",
+      "boxes": 104,
+      "shipments": 13,
+      "hours": 1,
+      "eff": 104
+    }
+  ],
   "last_week_by_user": [
     {
       "name": "汪宗标",
@@ -107,9 +114,9 @@
   "month_by_user": [
     {
       "name": "汪宗标",
-      "boxes": 13187,
-      "shipments": 1999,
-      "hours": 110.5,
+      "boxes": 13291,
+      "shipments": 2012,
+      "hours": 111.5,
       "eff": 119
     },
     {
@@ -121,9 +128,9 @@
     },
     {
       "name": "王梦吉",
-      "boxes": 3025,
-      "shipments": 516,
-      "hours": 29.0,
+      "boxes": 3130,
+      "shipments": 537,
+      "hours": 30.0,
       "eff": 104
     },
     {
