@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-11-30 15:09:18",
+  "update_time": "2026-11-30 15:11:39",
   "pack3": {
-    "total": 57,
+    "total": 59,
     "over24": 31,
     "over48": 3,
-    "max_hours": 101.3,
+    "max_hours": 101.4,
     "dtb_count": 0,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "",
         "box_total": 10,
         "pack_time": "2026-11-26 09:49:07",
-        "hours": 101.3,
+        "hours": 101.4,
         "owner": "郭灵",
         "transport": "海运欧洲"
       },
@@ -29,7 +29,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-11-26 20:43:22",
-        "hours": 90.4,
+        "hours": 90.5,
         "owner": "陈虹",
         "transport": "快递"
       },
@@ -42,8 +42,21 @@
         "err_msg": "There's an input error with the resource 'shf3e1c669-80a4-41b6-9594-b10e63dd12aa'.-ERROR: Invalid transportation option ID that either does not belong to provided shipment ID or is not AVAILABLE was passed in. [RESOURCE_ID: shf3e1c669-80a4-41b6-9594-b10e63dd12aa, RESOURCE_TYPE: SHIPMENT]",
         "box_total": 6,
         "pack_time": "2026-11-28 15:01:27",
-        "hours": 48.1,
+        "hours": 48.2,
         "owner": "张澳雯",
+        "transport": "卡航欧洲"
+      },
+      {
+        "code": "HWC261127026",
+        "platform": "ALIEXPRESS",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-10-5",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 6,
+        "pack_time": "2026-11-28 18:01:28",
+        "hours": 45.2,
+        "owner": "丁胜玥",
         "transport": "卡航欧洲"
       },
       {
@@ -60,19 +73,6 @@
         "transport": "卡航欧洲"
       },
       {
-        "code": "HWC261127026",
-        "platform": "ALIEXPRESS",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-10-5",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 6,
-        "pack_time": "2026-11-28 18:01:28",
-        "hours": 45.1,
-        "owner": "丁胜玥",
-        "transport": "卡航欧洲"
-      },
-      {
         "code": "HWC261127040",
         "platform": "ALIEXPRESS",
         "warehouse": "FBA中转仓-金华2仓",
@@ -81,7 +81,7 @@
         "err_msg": "",
         "box_total": 14,
         "pack_time": "2026-11-28 18:48:31",
-        "hours": 44.3,
+        "hours": 44.4,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -120,7 +120,7 @@
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-11-29 09:42:45",
-        "hours": 29.4,
+        "hours": 29.5,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -133,7 +133,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-11-29 09:49:59",
-        "hours": 29.3,
+        "hours": 29.4,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -151,6 +151,19 @@
         "transport": "海运欧洲"
       },
       {
+        "code": "HWC261127021",
+        "platform": "ALIEXPRESS",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-8-10",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 4,
+        "pack_time": "2026-11-29 10:01:48",
+        "hours": 29.2,
+        "owner": "丁胜玥",
+        "transport": "海运欧洲"
+      },
+      {
         "code": "HWC261127017",
         "platform": "ALIEXPRESS",
         "warehouse": "FBA中转仓-金华2仓",
@@ -160,19 +173,6 @@
         "box_total": 2,
         "pack_time": "2026-11-29 09:58:57",
         "hours": 29.2,
-        "owner": "丁胜玥",
-        "transport": "海运欧洲"
-      },
-      {
-        "code": "HWC261127021",
-        "platform": "ALIEXPRESS",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-8-10",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 4,
-        "pack_time": "2026-11-29 10:01:48",
-        "hours": 29.1,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -203,6 +203,19 @@
         "transport": "卡航欧洲"
       },
       {
+        "code": "HWC261127011",
+        "platform": "ALIEXPRESS",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-16-83",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 1,
+        "pack_time": "2026-11-29 11:31:55",
+        "hours": 27.7,
+        "owner": "丁胜玥",
+        "transport": "卡航欧洲"
+      },
+      {
         "code": "HWC261127038",
         "platform": "ALIEXPRESS",
         "warehouse": "FBA中转仓-金华2仓",
@@ -214,19 +227,6 @@
         "hours": 27.6,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
-      },
-      {
-        "code": "HWC261127011",
-        "platform": "ALIEXPRESS",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-16-83",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-11-29 11:31:55",
-        "hours": 27.6,
-        "owner": "丁胜玥",
-        "transport": "卡航欧洲"
       },
       {
         "code": "HWC261127053",
@@ -263,7 +263,7 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-11-29 11:49:27",
-        "hours": 27.3,
+        "hours": 27.4,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -333,6 +333,19 @@
         "transport": "卡航欧洲"
       },
       {
+        "code": "HWC261127043",
+        "platform": "ALIEXPRESS",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "6FH-01-01-38",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 4,
+        "pack_time": "2026-11-29 14:30:21",
+        "hours": 24.7,
+        "owner": "丁胜玥",
+        "transport": "卡航欧洲"
+      },
+      {
         "code": "HWC261127042",
         "platform": "ALIEXPRESS",
         "warehouse": "FBA中转仓-金华2仓",
@@ -346,17 +359,17 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "HWC261127043",
+        "code": "HWC261127028",
         "platform": "ALIEXPRESS",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-01-01-38",
+        "space": "FH-15-6",
         "is_dtb": false,
         "err_msg": "",
-        "box_total": 4,
-        "pack_time": "2026-11-29 14:30:21",
+        "box_total": 1,
+        "pack_time": "2026-11-29 14:37:40",
         "hours": 24.6,
         "owner": "丁胜玥",
-        "transport": "卡航欧洲"
+        "transport": "海运欧洲"
       },
       {
         "code": "HWC261127024",
@@ -372,19 +385,6 @@
         "transport": "卡航欧洲"
       },
       {
-        "code": "HWC261127028",
-        "platform": "ALIEXPRESS",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-15-6",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-11-29 14:37:40",
-        "hours": 24.5,
-        "owner": "丁胜玥",
-        "transport": "海运欧洲"
-      },
-      {
         "code": "HWC261127012",
         "platform": "ALIEXPRESS",
         "warehouse": "FBA中转仓-金华2仓",
@@ -393,7 +393,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-11-29 14:42:21",
-        "hours": 24.4,
+        "hours": 24.5,
         "owner": "丁胜玥",
         "transport": "卡航欧洲"
       },
@@ -406,9 +406,22 @@
         "err_msg": "",
         "box_total": 15,
         "pack_time": "2026-11-29 14:54:56",
-        "hours": 24.2,
+        "hours": 24.3,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
+      },
+      {
+        "code": "HWC261127029",
+        "platform": "ALIEXPRESS",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-16-74",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 1,
+        "pack_time": "2026-11-29 15:19:52",
+        "hours": 23.9,
+        "owner": "丁胜玥",
+        "transport": "卡航欧洲"
       },
       {
         "code": "HWC261127015",
@@ -424,19 +437,6 @@
         "transport": "卡航欧洲"
       },
       {
-        "code": "HWC261127029",
-        "platform": "ALIEXPRESS",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-16-74",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-11-29 15:19:52",
-        "hours": 23.8,
-        "owner": "丁胜玥",
-        "transport": "卡航欧洲"
-      },
-      {
         "code": "HWC261127027",
         "platform": "ALIEXPRESS",
         "warehouse": "FBA中转仓-金华2仓",
@@ -445,7 +445,7 @@
         "err_msg": "",
         "box_total": 5,
         "pack_time": "2026-11-29 15:24:50",
-        "hours": 23.7,
+        "hours": 23.8,
         "owner": "丁胜玥",
         "transport": "卡航欧洲"
       },
@@ -497,7 +497,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-11-30 09:38:10",
-        "hours": 5.5,
+        "hours": 5.6,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -510,7 +510,7 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-11-30 11:19:30",
-        "hours": 3.8,
+        "hours": 3.9,
         "owner": "丁胜玥",
         "transport": "喜运达（海运）"
       },
@@ -523,7 +523,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-11-30 11:30:21",
-        "hours": 3.6,
+        "hours": 3.7,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -536,7 +536,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-11-30 11:43:42",
-        "hours": 3.4,
+        "hours": 3.5,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -614,7 +614,7 @@
         "err_msg": "",
         "box_total": 4,
         "pack_time": "2026-11-30 13:50:07",
-        "hours": 1.3,
+        "hours": 1.4,
         "owner": "肖琴",
         "transport": "海运英国"
       },
@@ -658,6 +658,32 @@
         "transport": "卡航欧洲"
       },
       {
+        "code": "HWC261127107",
+        "platform": "GOLUCKY",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-8-89",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 13,
+        "pack_time": "2026-11-30 14:48:48",
+        "hours": 0.4,
+        "owner": "王贝贝",
+        "transport": "喜运达（海运）"
+      },
+      {
+        "code": "FBA19Z465YM8",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-8-64",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 2,
+        "pack_time": "2026-11-30 14:55:56",
+        "hours": 0.3,
+        "owner": "柯宗磊",
+        "transport": "美森美西-海派美西（正班）"
+      },
+      {
         "code": "FBA15N01TCHG",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -671,27 +697,14 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "HWC261127107",
-        "platform": "GOLUCKY",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-8-89",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 13,
-        "pack_time": "2026-11-30 14:48:48",
-        "hours": 0.3,
-        "owner": "王贝贝",
-        "transport": "喜运达（海运）"
-      },
-      {
-        "code": "FBA19Z465YM8",
+        "code": "FBA261128018",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-8-64",
+        "space": "JH11-1038",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 2,
-        "pack_time": "2026-11-30 14:55:56",
+        "pack_time": "2026-11-30 15:02:09",
         "hours": 0.2,
         "owner": "柯宗磊",
         "transport": "美森美西-海派美西（正班）"
@@ -700,7 +713,7 @@
         "code": "FBA261128017",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1039",
+        "space": "FH-8-55",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 5,
@@ -730,23 +743,36 @@
         "is_dtb": false,
         "err_msg": "",
         "box_total": 5,
-        "pack_time": "2026-11-30 15:05:37",
-        "hours": 0.1,
+        "pack_time": "2026-11-30 15:10:42",
+        "hours": 0.0,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA261128018",
-        "platform": "FBA",
+        "code": "HWC261128030",
+        "platform": "GRL",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1038",
+        "space": "JH11-1037",
         "is_dtb": false,
         "err_msg": "",
-        "box_total": 2,
-        "pack_time": "2026-11-30 15:02:09",
-        "hours": 0.1,
-        "owner": "柯宗磊",
-        "transport": "美森美西-海派美西（正班）"
+        "box_total": 1,
+        "pack_time": "2026-11-30 15:09:35",
+        "hours": 0.0,
+        "owner": "许斌",
+        "transport": "海运英国"
+      },
+      {
+        "code": "FBA261128020",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1036",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 4,
+        "pack_time": "2026-11-30 15:10:20",
+        "hours": 0.0,
+        "owner": "丁胜玥",
+        "transport": "海运欧洲"
       }
     ]
   },
@@ -779,7 +805,7 @@
         "err_msg": "",
         "box_total": 23,
         "pack_time": "2026-11-28 13:44:29",
-        "hours": 49.4,
+        "hours": 49.5,
         "owner": "滕明静",
         "transport": "慢船海派（美西）"
       }
