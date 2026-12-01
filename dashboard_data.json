@@ -1,9 +1,18 @@
 {
-  "total": 161,
+  "total": 162,
   "success": 161,
-  "fail": 0,
-  "rate": 100,
-  "fail_logs": [],
+  "fail": 1,
+  "rate": 99,
+  "fail_logs": [
+    {
+      "时间": "2026-12-01 21:38:14",
+      "文件名": "FBA",
+      "货件号": "FBA15N0G679N",
+      "页码范围": "2页",
+      "状态": "失败",
+      "备注": "重试3次: Page.evaluate: Target page, context or browser has been closed"
+    }
+  ],
   "all_logs": [
     {
       "时间": "2026-12-01 13:07:35",
@@ -1292,6 +1301,14 @@
       "页码范围": "1页",
       "状态": "成功",
       "备注": "FBA 2份"
+    },
+    {
+      "时间": "2026-12-01 21:38:14",
+      "文件名": "FBA",
+      "货件号": "FBA15N0G679N",
+      "页码范围": "2页",
+      "状态": "失败",
+      "备注": "重试3次: Page.evaluate: Target page, context or browser has been closed"
     }
   ],
   "shipment_stats": {
@@ -1938,6 +1955,10 @@
     "FBA15N0GKXT2": {
       "success": 1,
       "fail": 0
+    },
+    "FBA15N0G679N": {
+      "success": 0,
+      "fail": 1
     }
   },
   "print_hourly": {
@@ -1952,5 +1973,5 @@
     "20": 41,
     "21": 12
   },
-  "update_time": "2026-12-01 21:37:29"
+  "update_time": "2026-12-01 21:38:29"
 }
