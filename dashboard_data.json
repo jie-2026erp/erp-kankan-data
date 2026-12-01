@@ -1,14 +1,46 @@
 {
-  "total": 162,
+  "total": 166,
   "success": 161,
-  "fail": 1,
-  "rate": 99,
+  "fail": 5,
+  "rate": 97,
   "fail_logs": [
     {
       "时间": "2026-12-01 21:38:14",
       "文件名": "FBA",
       "货件号": "FBA15N0G679N",
       "页码范围": "2页",
+      "状态": "失败",
+      "备注": "重试3次: Page.evaluate: Target page, context or browser has been closed"
+    },
+    {
+      "时间": "2026-12-01 21:39:18",
+      "文件名": "FBA",
+      "货件号": "FBA15N0GHKX2",
+      "页码范围": "25页",
+      "状态": "失败",
+      "备注": "重试3次: Page.evaluate: Target page, context or browser has been closed"
+    },
+    {
+      "时间": "2026-12-01 21:39:20",
+      "文件名": "FBA",
+      "货件号": "FBA15N0GRGW8",
+      "页码范围": "4页",
+      "状态": "失败",
+      "备注": "重试3次: Page.evaluate: Target page, context or browser has been closed"
+    },
+    {
+      "时间": "2026-12-01 21:39:23",
+      "文件名": "FBA",
+      "货件号": "FBA15N0GRQ5Q",
+      "页码范围": "4页",
+      "状态": "失败",
+      "备注": "重试3次: Page.evaluate: Target page, context or browser has been closed"
+    },
+    {
+      "时间": "2026-12-01 21:39:25",
+      "文件名": "BAISHIMY",
+      "货件号": "HWC261130014",
+      "页码范围": "3页",
       "状态": "失败",
       "备注": "重试3次: Page.evaluate: Target page, context or browser has been closed"
     }
@@ -1309,6 +1341,38 @@
       "页码范围": "2页",
       "状态": "失败",
       "备注": "重试3次: Page.evaluate: Target page, context or browser has been closed"
+    },
+    {
+      "时间": "2026-12-01 21:39:18",
+      "文件名": "FBA",
+      "货件号": "FBA15N0GHKX2",
+      "页码范围": "25页",
+      "状态": "失败",
+      "备注": "重试3次: Page.evaluate: Target page, context or browser has been closed"
+    },
+    {
+      "时间": "2026-12-01 21:39:20",
+      "文件名": "FBA",
+      "货件号": "FBA15N0GRGW8",
+      "页码范围": "4页",
+      "状态": "失败",
+      "备注": "重试3次: Page.evaluate: Target page, context or browser has been closed"
+    },
+    {
+      "时间": "2026-12-01 21:39:23",
+      "文件名": "FBA",
+      "货件号": "FBA15N0GRQ5Q",
+      "页码范围": "4页",
+      "状态": "失败",
+      "备注": "重试3次: Page.evaluate: Target page, context or browser has been closed"
+    },
+    {
+      "时间": "2026-12-01 21:39:25",
+      "文件名": "BAISHIMY",
+      "货件号": "HWC261130014",
+      "页码范围": "3页",
+      "状态": "失败",
+      "备注": "重试3次: Page.evaluate: Target page, context or browser has been closed"
     }
   ],
   "shipment_stats": {
@@ -1959,6 +2023,22 @@
     "FBA15N0G679N": {
       "success": 0,
       "fail": 1
+    },
+    "FBA15N0GHKX2": {
+      "success": 0,
+      "fail": 1
+    },
+    "FBA15N0GRGW8": {
+      "success": 0,
+      "fail": 1
+    },
+    "FBA15N0GRQ5Q": {
+      "success": 0,
+      "fail": 1
+    },
+    "HWC261130014": {
+      "success": 0,
+      "fail": 1
     }
   },
   "print_hourly": {
@@ -1973,5 +2053,5 @@
     "20": 41,
     "21": 56
   },
-  "update_time": "2026-12-01 21:40:32"
+  "update_time": "2026-12-01 21:41:32"
 }
