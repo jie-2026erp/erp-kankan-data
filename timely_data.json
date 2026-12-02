@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-02 15:01:51",
+  "update_time": "2026-12-02 15:04:27",
   "pack3": {
-    "total": 50,
+    "total": 52,
     "over24": 5,
     "over48": 4,
-    "max_hours": 149.2,
+    "max_hours": 149.3,
     "dtb_count": 0,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "",
         "box_total": 10,
         "pack_time": "2026-11-26 09:49:07",
-        "hours": 149.2,
+        "hours": 149.3,
         "owner": "郭灵",
         "transport": "海运欧洲"
       },
@@ -29,7 +29,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-11-26 20:43:22",
-        "hours": 138.3,
+        "hours": 138.4,
         "owner": "陈虹",
         "transport": "快递"
       },
@@ -120,7 +120,7 @@
         "err_msg": "",
         "box_total": 7,
         "pack_time": "2026-12-02 09:37:09",
-        "hours": 5.4,
+        "hours": 5.5,
         "owner": "欧阳子航",
         "transport": "慢船海卡（美西）"
       },
@@ -133,7 +133,7 @@
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-02 09:54:52",
-        "hours": 5.1,
+        "hours": 5.2,
         "owner": "欧阳子航",
         "transport": "慢船海卡（美西）"
       },
@@ -146,8 +146,21 @@
         "err_msg": "",
         "box_total": 5,
         "pack_time": "2026-12-02 09:58:58",
-        "hours": 5.0,
+        "hours": 5.1,
         "owner": "汪颖",
+        "transport": "慢船海卡（美西）"
+      },
+      {
+        "code": "HWC261130042",
+        "platform": "WALMART",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-5-86",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 7,
+        "pack_time": "2026-12-02 10:12:27",
+        "hours": 4.9,
+        "owner": "欧阳子航",
         "transport": "慢船海卡（美西）"
       },
       {
@@ -190,19 +203,6 @@
         "transport": "慢船海卡（美西）"
       },
       {
-        "code": "HWC261130042",
-        "platform": "WALMART",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-5-86",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 7,
-        "pack_time": "2026-12-02 10:12:27",
-        "hours": 4.8,
-        "owner": "欧阳子航",
-        "transport": "慢船海卡（美西）"
-      },
-      {
         "code": "HWC261130043",
         "platform": "WALMART",
         "warehouse": "FBA中转仓-金华2仓",
@@ -237,7 +237,7 @@
         "err_msg": "",
         "box_total": 9,
         "pack_time": "2026-12-02 10:23:19",
-        "hours": 4.6,
+        "hours": 4.7,
         "owner": "欧阳子航",
         "transport": "美森美西-海卡美西（正班）"
       },
@@ -289,7 +289,7 @@
         "err_msg": "",
         "box_total": 18,
         "pack_time": "2026-12-02 13:35:52",
-        "hours": 1.4,
+        "hours": 1.5,
         "owner": "肖琴",
         "transport": "海运英国"
       },
@@ -302,7 +302,7 @@
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-02 13:36:51",
-        "hours": 1.4,
+        "hours": 1.5,
         "owner": "汪颖",
         "transport": "慢船海卡（美西）"
       },
@@ -336,7 +336,7 @@
         "code": "FBA15N0LDSD0",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1783",
+        "space": "FH-6-25",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 3,
@@ -372,6 +372,19 @@
         "transport": "慢船海卡（美西）"
       },
       {
+        "code": "HWC261130075",
+        "platform": "BAISHIMY",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1776",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 1,
+        "pack_time": "2026-12-02 13:55:21",
+        "hours": 1.2,
+        "owner": "王贝贝",
+        "transport": "喜运达（海运）"
+      },
+      {
         "code": "FBA15N0L6XKW",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -385,17 +398,17 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "HWC261130075",
-        "platform": "BAISHIMY",
+        "code": "FBA15N0L4GXQ",
+        "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1776",
+        "space": "JH11-1774,JH11-1773",
         "is_dtb": false,
         "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-12-02 13:55:21",
+        "box_total": 50,
+        "pack_time": "2026-12-02 14:00:39",
         "hours": 1.1,
         "owner": "王贝贝",
-        "transport": "喜运达（海运）"
+        "transport": "海运欧洲"
       },
       {
         "code": "HWC261130029",
@@ -411,19 +424,6 @@
         "transport": "慢船海卡（美西）"
       },
       {
-        "code": "FBA15N0L4GXQ",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1774,JH11-1773",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 50,
-        "pack_time": "2026-12-02 14:00:39",
-        "hours": 1.0,
-        "owner": "王贝贝",
-        "transport": "海运欧洲"
-      },
-      {
         "code": "FBA15N0LJPH6",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -432,7 +432,7 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-02 14:06:43",
-        "hours": 0.9,
+        "hours": 1.0,
         "owner": "杨雨薇",
         "transport": "卡航英国"
       },
@@ -445,7 +445,7 @@
         "err_msg": "",
         "box_total": 7,
         "pack_time": "2026-12-02 14:05:46",
-        "hours": 0.9,
+        "hours": 1.0,
         "owner": "杨雨薇",
         "transport": "卡航欧洲"
       },
@@ -458,22 +458,9 @@
         "err_msg": "There's an input error with the resource 'JN-linyu-721-QW'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.",
         "box_total": 12,
         "pack_time": "2026-12-02 14:05:44",
-        "hours": 0.9,
+        "hours": 1.0,
         "owner": "王贝贝",
         "transport": "海运欧洲"
-      },
-      {
-        "code": "HWC261130024",
-        "platform": "WALMART",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-6-34",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 15,
-        "pack_time": "2026-12-02 14:10:50",
-        "hours": 0.9,
-        "owner": "汪颖",
-        "transport": "慢船海卡（美西）"
       },
       {
         "code": "FBA15N0LG2GL",
@@ -486,6 +473,19 @@
         "pack_time": "2026-12-02 14:19:59",
         "hours": 0.7,
         "owner": "王贝贝",
+        "transport": "海运英国"
+      },
+      {
+        "code": "FBA15N0LQ79N",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1764",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 14,
+        "pack_time": "2026-12-02 14:23:05",
+        "hours": 0.7,
+        "owner": "陈逸潇",
         "transport": "海运英国"
       },
       {
@@ -528,19 +528,6 @@
         "transport": "慢船海卡（美西）"
       },
       {
-        "code": "FBA15N0LQ79N",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1764",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 14,
-        "pack_time": "2026-12-02 14:23:05",
-        "hours": 0.6,
-        "owner": "陈逸潇",
-        "transport": "海运英国"
-      },
-      {
         "code": "FBA15N0LQCQF",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -549,7 +536,7 @@
         "err_msg": "",
         "box_total": 11,
         "pack_time": "2026-12-02 14:29:43",
-        "hours": 0.5,
+        "hours": 0.6,
         "owner": "肖琴",
         "transport": "海运欧洲"
       },
@@ -562,7 +549,7 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-02 14:30:51",
-        "hours": 0.5,
+        "hours": 0.6,
         "owner": "汪颖",
         "transport": "慢船海卡（美西）"
       },
@@ -575,9 +562,61 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-02 14:42:55",
-        "hours": 0.3,
+        "hours": 0.4,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
+      },
+      {
+        "code": "HWC261130081",
+        "platform": "BAISHIMY",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1761",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 1,
+        "pack_time": "2026-12-02 14:42:57",
+        "hours": 0.4,
+        "owner": "王贝贝",
+        "transport": "喜运达（海运）"
+      },
+      {
+        "code": "HWC261130071",
+        "platform": "GOLUCKY",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1762",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 2,
+        "pack_time": "2026-12-02 14:43:11",
+        "hours": 0.4,
+        "owner": "王贝贝",
+        "transport": "喜运达（海运）"
+      },
+      {
+        "code": "FBA15N0M8X4W",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1763",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 6,
+        "pack_time": "2026-12-02 14:42:45",
+        "hours": 0.4,
+        "owner": "丁胜玥",
+        "transport": "卡航英国"
+      },
+      {
+        "code": "HWC261130022",
+        "platform": "WALMART",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1757",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 4,
+        "pack_time": "2026-12-02 14:42:28",
+        "hours": 0.4,
+        "owner": "汪颖",
+        "transport": "慢船海卡（美西）"
       },
       {
         "code": "HWC261130086",
@@ -593,58 +632,6 @@
         "transport": "喜运达（海运）"
       },
       {
-        "code": "HWC261130081",
-        "platform": "BAISHIMY",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1761",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-12-02 14:42:57",
-        "hours": 0.3,
-        "owner": "王贝贝",
-        "transport": "喜运达（海运）"
-      },
-      {
-        "code": "HWC261130071",
-        "platform": "GOLUCKY",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1762",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 2,
-        "pack_time": "2026-12-02 14:43:11",
-        "hours": 0.3,
-        "owner": "王贝贝",
-        "transport": "喜运达（海运）"
-      },
-      {
-        "code": "FBA15N0M8X4W",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1763",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 6,
-        "pack_time": "2026-12-02 14:42:45",
-        "hours": 0.3,
-        "owner": "丁胜玥",
-        "transport": "卡航英国"
-      },
-      {
-        "code": "HWC261130022",
-        "platform": "WALMART",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1757",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 4,
-        "pack_time": "2026-12-02 14:42:28",
-        "hours": 0.3,
-        "owner": "汪颖",
-        "transport": "慢船海卡（美西）"
-      },
-      {
         "code": "FBA15N0M4RZB",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -653,7 +640,46 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-02 14:49:15",
-        "hours": 0.2,
+        "hours": 0.3,
+        "owner": "丁胜玥",
+        "transport": "海运欧洲"
+      },
+      {
+        "code": "HWC261130092",
+        "platform": "GOLUCKY",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1750",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 1,
+        "pack_time": "2026-12-02 15:03:13",
+        "hours": 0.0,
+        "owner": "王贝贝",
+        "transport": "喜运达（海运）"
+      },
+      {
+        "code": "HWC261130067",
+        "platform": "BAISHIMY",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1751",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 3,
+        "pack_time": "2026-12-02 15:03:24",
+        "hours": 0.0,
+        "owner": "王贝贝",
+        "transport": "喜运达（海运）"
+      },
+      {
+        "code": "FBA261130155",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1749",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 5,
+        "pack_time": "2026-12-02 15:02:58",
+        "hours": 0.0,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       }
