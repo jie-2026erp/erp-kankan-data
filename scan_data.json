@@ -1,33 +1,24 @@
 {
   "date": "2026-12-02",
-  "update_time": "2026-12-02 09:20:26",
-  "total_boxes": 274,
+  "update_time": "2026-12-02 09:22:41",
+  "total_boxes": 275,
   "total_users": 1,
-  "total_batches": 3,
-  "total_marked_bulk": 98.89,
+  "total_batches": 4,
+  "total_marked_bulk": 99.01,
   "by_user": [
     {
       "name": "汪宗标",
-      "boxes": 274,
-      "shipments": 40
+      "boxes": 275,
+      "shipments": 41
     }
   ],
   "hourly": {
     "汪宗标": {
-      "8": 205,
-      "9": 69
+      "9": 70,
+      "8": 205
     }
   },
   "unmarked": [
-    {
-      "batch_code": "TH26120100307",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "飞兔",
-      "datetime": "2026-12-01 10:43:37",
-      "bulk": 0.1224,
-      "sum_box": "1",
-      "is_write": "已填写"
-    },
     {
       "batch_code": "TH26120100303",
       "warehouse": "FBA中转仓-金华2仓",
@@ -38,8 +29,8 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 2,
-  "unmarked_bulk": 64.95,
+  "unmarked_count": 1,
+  "unmarked_bulk": 64.82,
   "partial_list": [
     {
       "batch_code": "TH26120100312",
@@ -52,10 +43,10 @@
   ],
   "partial_count": 1,
   "week_stat": {
-    "bulk": 139.98,
-    "boxes": 1503,
-    "pcs": 12309,
-    "count": 12
+    "bulk": 140.11,
+    "boxes": 1504,
+    "pcs": 12314,
+    "count": 13
   },
   "last_week_stat": {
     "bulk": 539.29,
@@ -64,10 +55,10 @@
     "count": 27
   },
   "month_stat": {
-    "bulk": 94.41,
-    "boxes": 1041,
-    "pcs": 5012,
-    "count": 10
+    "bulk": 94.53,
+    "boxes": 1042,
+    "pcs": 5017,
+    "count": 11
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -78,8 +69,8 @@
   "week_by_user": [
     {
       "name": "汪宗标",
-      "boxes": 1229,
-      "shipments": 152,
+      "boxes": 1230,
+      "shipments": 153,
       "hours": 10,
       "eff": 123
     },
@@ -131,8 +122,8 @@
   "month_by_user": [
     {
       "name": "汪宗标",
-      "boxes": 997,
-      "shipments": 119,
+      "boxes": 998,
+      "shipments": 120,
       "hours": 8,
       "eff": 125
     },
