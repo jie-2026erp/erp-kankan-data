@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-02 09:08:32",
+  "update_time": "2026-12-02 09:10:45",
   "pack3": {
     "total": 17,
     "over24": 5,
     "over48": 2,
-    "max_hours": 143.3,
+    "max_hours": 143.4,
     "dtb_count": 2,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "",
         "box_total": 10,
         "pack_time": "2026-11-26 09:49:07",
-        "hours": 143.3,
+        "hours": 143.4,
         "owner": "郭灵",
         "transport": "海运欧洲"
       },
@@ -29,7 +29,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-11-26 20:43:22",
-        "hours": 132.4,
+        "hours": 132.5,
         "owner": "陈虹",
         "transport": "快递"
       },
@@ -164,6 +164,19 @@
         "transport": "海运欧洲"
       },
       {
+        "code": "FBA15N0JD7B1",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "DTB-2-4",
+        "is_dtb": true,
+        "err_msg": "",
+        "box_total": 4,
+        "pack_time": "2026-12-02 09:00:12",
+        "hours": 0.2,
+        "owner": "王贝贝",
+        "transport": "海运欧洲"
+      },
+      {
         "code": "FBA15N0JNG8X",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -173,19 +186,6 @@
         "box_total": 14,
         "pack_time": "2026-12-02 08:58:12",
         "hours": 0.2,
-        "owner": "王贝贝",
-        "transport": "海运欧洲"
-      },
-      {
-        "code": "FBA15N0JD7B1",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "DTB-2-4",
-        "is_dtb": true,
-        "err_msg": "",
-        "box_total": 4,
-        "pack_time": "2026-12-02 09:00:12",
-        "hours": 0.1,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -211,7 +211,7 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-02 09:07:01",
-        "hours": 0.0,
+        "hours": 0.1,
         "owner": "肖琴",
         "transport": "海运英国"
       },
@@ -224,7 +224,7 @@
         "err_msg": "",
         "box_total": 4,
         "pack_time": "2026-12-02 09:05:46",
-        "hours": 0.0,
+        "hours": 0.1,
         "owner": "曹晓华",
         "transport": "慢船海卡（美西）"
       }
