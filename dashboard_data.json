@@ -1,11 +1,25 @@
 {
-  "total": 0,
-  "success": 0,
+  "total": 1,
+  "success": 1,
   "fail": 0,
-  "rate": 0,
+  "rate": 100,
   "fail_logs": [],
-  "all_logs": [],
-  "shipment_stats": {},
+  "all_logs": [
+    {
+      "时间": "2026-12-03 14:55:27",
+      "文件名": "ALLEGRO",
+      "货件号": "HWC261130063",
+      "页码范围": "25页",
+      "状态": "成功",
+      "备注": "ALLEGRO 2份(批量补打)"
+    }
+  ],
+  "shipment_stats": {
+    "HWC261130063": {
+      "success": 1,
+      "fail": 0
+    }
+  },
   "print_hourly": {
     "08": 2,
     "09": 8,
@@ -15,5 +29,5 @@
     "13": 20,
     "14": 51
   },
-  "update_time": "2026-12-03 14:54:30"
+  "update_time": "2026-12-03 14:55:30"
 }
