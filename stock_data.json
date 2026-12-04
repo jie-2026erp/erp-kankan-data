@@ -1,11 +1,11 @@
 {
-  "update_time": "2026-12-04 23:58:26",
+  "update_time": "2026-12-05 00:02:24",
   "print_boxes": 2913,
   "print_count": 492,
-  "print_today_boxes": 2093,
-  "print_today_count": 378,
-  "print_yesterday_boxes": 953,
-  "print_yesterday_count": 184,
+  "print_today_boxes": 0,
+  "print_today_count": 0,
+  "print_yesterday_boxes": 2093,
+  "print_yesterday_count": 378,
   "quote_boxes": 0,
   "quote_count": 0,
   "confirm_boxes": 444,
@@ -13,16 +13,6 @@
   "completed_boxes": 427,
   "completed_count": 41,
   "daily": [
-    {
-      "date": "2026-11-28",
-      "o_t": 288,
-      "o_b": 2639,
-      "p_t": 128,
-      "p_b": 725,
-      "m_t": 209,
-      "c_t": 107,
-      "c_b": 472
-    },
     {
       "date": "2026-11-29",
       "o_t": 207,
@@ -82,22 +72,17 @@
       "m_t": 256,
       "c_t": 225,
       "c_b": 1781
+    },
+    {
+      "date": "2026-12-05",
+      "o_t": 650,
+      "o_b": 3784,
+      "p_t": 0,
+      "p_b": 0,
+      "m_t": 0,
+      "c_t": 0,
+      "c_b": 0
     }
   ],
-  "print_hourly": {
-    "13": 18,
-    "20": 25,
-    "21": 19,
-    "17": 33,
-    "19": 22,
-    "18": 36,
-    "16": 24,
-    "15": 26,
-    "09": 13,
-    "14": 34,
-    "12": 11,
-    "11": 43,
-    "10": 20,
-    "08": 54
-  }
+  "print_hourly": {}
 }
