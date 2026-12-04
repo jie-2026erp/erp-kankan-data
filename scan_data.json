@@ -1,15 +1,15 @@
 {
   "date": "2026-12-04",
-  "update_time": "2026-12-04 16:35:41",
-  "total_boxes": 988,
+  "update_time": "2026-12-04 16:38:00",
+  "total_boxes": 991,
   "total_users": 3,
   "total_batches": 6,
   "total_marked_bulk": 98.24,
   "by_user": [
     {
       "name": "汪宗标",
-      "boxes": 620,
-      "shipments": 99
+      "boxes": 623,
+      "shipments": 100
     },
     {
       "name": "朱文亮",
@@ -26,22 +26,22 @@
     "朱文亮": {
       "16": 138,
       "13": 94,
+      "15": 58,
       "11": 51,
-      "10": 23,
-      "15": 58
+      "10": 23
     },
     "赵忠军": {
       "16": 4
     },
     "汪宗标": {
+      "14": 141,
       "11": 57,
+      "15": 197,
+      "16": 47,
       "9": 81,
       "13": 29,
-      "14": 141,
       "10": 49,
-      "8": 22,
-      "15": 197,
-      "16": 44
+      "8": 22
     }
   },
   "unmarked": [
@@ -93,22 +93,13 @@
   ],
   "unmarked_count": 5,
   "unmarked_bulk": 109.98,
-  "partial_list": [
-    {
-      "batch_code": "TH26120400301",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "美巡",
-      "total_box": 484,
-      "marked_box": 481,
-      "unmarked_box": 3
-    }
-  ],
-  "partial_count": 1,
+  "partial_list": [],
+  "partial_count": 0,
   "week_stat": {
-    "bulk": 403.2,
-    "boxes": 4215,
-    "pcs": 31714,
-    "count": 27
+    "bulk": 451.96,
+    "boxes": 4699,
+    "pcs": 34658,
+    "count": 28
   },
   "last_week_stat": {
     "bulk": 539.29,
@@ -117,10 +108,10 @@
     "count": 27
   },
   "month_stat": {
-    "bulk": 357.62,
-    "boxes": 3753,
-    "pcs": 24417,
-    "count": 25
+    "bulk": 406.38,
+    "boxes": 4237,
+    "pcs": 27361,
+    "count": 26
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -131,10 +122,10 @@
   "week_by_user": [
     {
       "name": "汪宗标",
-      "boxes": 2659,
-      "shipments": 387,
-      "hours": 25,
-      "eff": 106
+      "boxes": 3025,
+      "shipments": 435,
+      "hours": 27,
+      "eff": 112
     },
     {
       "name": "王梦吉",
@@ -145,10 +136,10 @@
     },
     {
       "name": "朱文亮",
-      "boxes": 652,
-      "shipments": 141,
-      "hours": 8.5,
-      "eff": 77
+      "boxes": 770,
+      "shipments": 159,
+      "hours": 9.5,
+      "eff": 81
     },
     {
       "name": "赵忠军",
@@ -198,10 +189,17 @@
   "month_by_user": [
     {
       "name": "汪宗标",
-      "boxes": 2427,
-      "shipments": 354,
-      "hours": 23,
-      "eff": 106
+      "boxes": 2793,
+      "shipments": 402,
+      "hours": 25,
+      "eff": 112
+    },
+    {
+      "name": "朱文亮",
+      "boxes": 770,
+      "shipments": 159,
+      "hours": 9.5,
+      "eff": 81
     },
     {
       "name": "王梦吉",
@@ -209,13 +207,6 @@
       "shipments": 55,
       "hours": 7.5,
       "eff": 89
-    },
-    {
-      "name": "朱文亮",
-      "boxes": 652,
-      "shipments": 141,
-      "hours": 8.5,
-      "eff": 77
     },
     {
       "name": "赵忠军",
