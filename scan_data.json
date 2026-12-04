@@ -1,15 +1,15 @@
 {
   "date": "2026-12-04",
-  "update_time": "2026-12-04 11:42:28",
-  "total_boxes": 231,
+  "update_time": "2026-12-04 11:44:42",
+  "total_boxes": 232,
   "total_users": 2,
-  "total_batches": 2,
-  "total_marked_bulk": 34.77,
+  "total_batches": 3,
+  "total_marked_bulk": 83.53,
   "by_user": [
     {
       "name": "汪宗标",
-      "boxes": 192,
-      "shipments": 34
+      "boxes": 193,
+      "shipments": 35
     },
     {
       "name": "朱文亮",
@@ -20,7 +20,7 @@
   "hourly": {
     "汪宗标": {
       "8": 22,
-      "11": 40,
+      "11": 41,
       "9": 81,
       "10": 49
     },
@@ -31,13 +31,22 @@
   },
   "unmarked": [
     {
+      "batch_code": "TH26120400305",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "飞兔",
+      "datetime": "2026-12-04 11:43:56",
+      "bulk": 25.8748,
+      "sum_box": "277",
+      "is_write": "已填写"
+    },
+    {
       "batch_code": "TH26120400304",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "飞兔",
       "datetime": "2026-12-04 11:42:02",
       "bulk": 0.4191,
       "sum_box": "3",
-      "is_write": "未填写"
+      "is_write": "已填写"
     },
     {
       "batch_code": "TH26120400303",
@@ -46,7 +55,7 @@
       "datetime": "2026-12-04 11:40:07",
       "bulk": 1.2498,
       "sum_box": "10",
-      "is_write": "未填写"
+      "is_write": "已填写"
     },
     {
       "batch_code": "TH26120400302",
@@ -55,21 +64,20 @@
       "datetime": "2026-12-04 11:38:39",
       "bulk": 0.6133,
       "sum_box": "4",
-      "is_write": "未填写"
-    },
+      "is_write": "已填写"
+    }
+  ],
+  "unmarked_count": 4,
+  "unmarked_bulk": 28.16,
+  "partial_list": [
     {
       "batch_code": "TH26120400301",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "美巡",
-      "datetime": "2026-12-04 11:31:31",
-      "bulk": 48.7574,
-      "sum_box": "484",
-      "is_write": "未填写"
-    }
-  ],
-  "unmarked_count": 4,
-  "unmarked_bulk": 51.04,
-  "partial_list": [
+      "total_box": 484,
+      "marked_box": 12,
+      "unmarked_box": 472
+    },
     {
       "batch_code": "TH26120300309",
       "warehouse": "FBA中转仓-金华2仓",
@@ -79,7 +87,7 @@
       "unmarked_box": 124
     }
   ],
-  "partial_count": 1,
+  "partial_count": 2,
   "week_stat": {
     "bulk": 354.77,
     "boxes": 3730,
