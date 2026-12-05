@@ -1,10 +1,10 @@
 {
   "date": "2026-12-05",
-  "update_time": "2026-12-05 14:41:07",
-  "total_boxes": 808,
+  "update_time": "2026-12-05 14:43:25",
+  "total_boxes": 815,
   "total_users": 3,
-  "total_batches": 9,
-  "total_marked_bulk": 145.91,
+  "total_batches": 10,
+  "total_marked_bulk": 150.37,
   "by_user": [
     {
       "name": "汪宗标",
@@ -13,8 +13,8 @@
     },
     {
       "name": "朱文亮",
-      "boxes": 174,
-      "shipments": 40
+      "boxes": 181,
+      "shipments": 41
     },
     {
       "name": "王梦吉",
@@ -34,27 +34,27 @@
     "朱文亮": {
       "13": 61,
       "11": 88,
-      "10": 25
+      "10": 25,
+      "14": 7
     },
     "王梦吉": {
       "14": 11
     }
   },
-  "unmarked": [
+  "unmarked": [],
+  "unmarked_count": 0,
+  "unmarked_bulk": 0.0,
+  "partial_list": [
     {
       "batch_code": "TH26120500306",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "美通",
-      "datetime": "2026-12-05 14:31:17",
-      "bulk": 4.4605,
-      "sum_box": "47",
-      "is_write": "已填写"
+      "total_box": 47,
+      "marked_box": 7,
+      "unmarked_box": 40
     }
   ],
-  "unmarked_count": 1,
-  "unmarked_bulk": 4.46,
-  "partial_list": [],
-  "partial_count": 0,
+  "partial_count": 1,
   "week_stat": {
     "bulk": 599.91,
     "boxes": 6241,
