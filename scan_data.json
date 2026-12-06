@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "update_time": "2026-12-06 23:58:03",
+  "date": "2026-12-07",
+  "update_time": "2026-12-07 00:00:18",
   "total_boxes": 0,
   "total_users": 0,
   "total_batches": 0,
@@ -41,16 +41,16 @@
   "partial_list": [],
   "partial_count": 0,
   "week_stat": {
+    "bulk": 0.0,
+    "boxes": 0,
+    "pcs": 0,
+    "count": 0
+  },
+  "last_week_stat": {
     "bulk": 604.37,
     "boxes": 6288,
     "pcs": 46804,
     "count": 39
-  },
-  "last_week_stat": {
-    "bulk": 539.29,
-    "boxes": 5645,
-    "pcs": 44428,
-    "count": 27
   },
   "month_stat": {
     "bulk": 558.8,
@@ -64,7 +64,8 @@
     "pcs": 206537,
     "count": 165
   },
-  "week_by_user": [
+  "week_by_user": [],
+  "last_week_by_user": [
     {
       "name": "汪宗标",
       "boxes": 3890,
@@ -99,36 +100,6 @@
       "shipments": 1,
       "hours": 1,
       "eff": 3
-    }
-  ],
-  "last_week_by_user": [
-    {
-      "name": "汪宗标",
-      "boxes": 2600,
-      "shipments": 418,
-      "hours": 23,
-      "eff": 113
-    },
-    {
-      "name": "王梦吉",
-      "boxes": 2546,
-      "shipments": 474,
-      "hours": 22.0,
-      "eff": 116
-    },
-    {
-      "name": "赵忠军",
-      "boxes": 475,
-      "shipments": 57,
-      "hours": 7,
-      "eff": 68
-    },
-    {
-      "name": "郑韩",
-      "boxes": 3,
-      "shipments": 2,
-      "hours": 2,
-      "eff": 2
     }
   ],
   "month_by_user": [
