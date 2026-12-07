@@ -1,10 +1,10 @@
 {
   "date": "2026-12-07",
-  "update_time": "2026-12-07 10:35:15",
-  "total_boxes": 369,
+  "update_time": "2026-12-07 10:37:34",
+  "total_boxes": 378,
   "total_users": 4,
-  "total_batches": 3,
-  "total_marked_bulk": 33.81,
+  "total_batches": 4,
+  "total_marked_bulk": 66.35,
   "by_user": [
     {
       "name": "朱文亮",
@@ -13,8 +13,8 @@
     },
     {
       "name": "赵忠军",
-      "boxes": 124,
-      "shipments": 14
+      "boxes": 133,
+      "shipments": 19
     },
     {
       "name": "汪宗标",
@@ -37,7 +37,7 @@
       "9": 95
     },
     "赵忠军": {
-      "10": 47,
+      "10": 56,
       "9": 77
     },
     "王梦吉": {
@@ -47,8 +47,17 @@
   "unmarked": [],
   "unmarked_count": 0,
   "unmarked_bulk": 0.0,
-  "partial_list": [],
-  "partial_count": 0,
+  "partial_list": [
+    {
+      "batch_code": "TH26120700301",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "喜运达",
+      "total_box": 322,
+      "marked_box": 16,
+      "unmarked_box": 306
+    }
+  ],
+  "partial_count": 1,
   "week_stat": {
     "bulk": 33.81,
     "boxes": 369,
