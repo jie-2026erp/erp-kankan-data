@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
-  "update_time": "2026-12-08 08:15:25",
-  "total_boxes": 37,
-  "total_users": 1,
+  "update_time": "2026-12-08 08:17:45",
+  "total_boxes": 74,
+  "total_users": 2,
   "total_batches": 1,
   "total_marked_bulk": 6.58,
   "by_user": [
@@ -10,10 +10,18 @@
       "name": "朱文亮",
       "boxes": 37,
       "shipments": 1
+    },
+    {
+      "name": "王梦吉",
+      "boxes": 37,
+      "shipments": 1
     }
   ],
   "hourly": {
     "朱文亮": {
+      "8": 37
+    },
+    "王梦吉": {
       "8": 37
     }
   },
@@ -39,22 +47,13 @@
   ],
   "unmarked_count": 2,
   "unmarked_bulk": 29.56,
-  "partial_list": [
-    {
-      "batch_code": "TH26120700321",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "苏恩",
-      "total_box": 74,
-      "marked_box": 70,
-      "unmarked_box": 4
-    }
-  ],
-  "partial_count": 1,
+  "partial_list": [],
+  "partial_count": 0,
   "week_stat": {
-    "bulk": 66.35,
-    "boxes": 691,
-    "pcs": 10819,
-    "count": 4
+    "bulk": 72.92,
+    "boxes": 765,
+    "pcs": 10969,
+    "count": 5
   },
   "last_week_stat": {
     "bulk": 604.37,
@@ -69,10 +68,10 @@
     "count": 27
   },
   "month_stat": {
-    "bulk": 625.14,
-    "boxes": 6517,
-    "pcs": 50326,
-    "count": 41
+    "bulk": 631.72,
+    "boxes": 6591,
+    "pcs": 50476,
+    "count": 42
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -82,6 +81,13 @@
   },
   "week_by_user": [
     {
+      "name": "朱文亮",
+      "boxes": 320,
+      "shipments": 48,
+      "hours": 4,
+      "eff": 80
+    },
+    {
       "name": "赵忠军",
       "boxes": 295,
       "shipments": 40,
@@ -89,11 +95,11 @@
       "eff": 98
     },
     {
-      "name": "朱文亮",
-      "boxes": 283,
-      "shipments": 47,
+      "name": "王梦吉",
+      "boxes": 77,
+      "shipments": 11,
       "hours": 3,
-      "eff": 94
+      "eff": 26
     },
     {
       "name": "汪宗标",
@@ -101,13 +107,6 @@
       "shipments": 20,
       "hours": 2,
       "eff": 36
-    },
-    {
-      "name": "王梦吉",
-      "boxes": 40,
-      "shipments": 10,
-      "hours": 2,
-      "eff": 20
     }
   ],
   "last_week_by_user": [
