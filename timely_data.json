@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-08 14:01:47",
+  "update_time": "2026-12-08 14:03:54",
   "pack3": {
     "total": 27,
     "over24": 16,
@@ -55,7 +55,7 @@
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-02 09:54:52",
-        "hours": 148.1,
+        "hours": 148.2,
         "owner": "欧阳子航",
         "transport": "慢船海卡（美西）"
       },
@@ -68,8 +68,21 @@
         "err_msg": "",
         "box_total": 5,
         "pack_time": "2026-12-02 09:58:58",
-        "hours": 148.0,
+        "hours": 148.1,
         "owner": "汪颖",
+        "transport": "慢船海卡（美西）"
+      },
+      {
+        "code": "HWC261130042",
+        "platform": "WALMART",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-5-86",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 7,
+        "pack_time": "2026-12-02 10:12:27",
+        "hours": 147.9,
+        "owner": "欧阳子航",
         "transport": "慢船海卡（美西）"
       },
       {
@@ -112,19 +125,6 @@
         "transport": "慢船海卡（美西）"
       },
       {
-        "code": "HWC261130042",
-        "platform": "WALMART",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-5-86",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 7,
-        "pack_time": "2026-12-02 10:12:27",
-        "hours": 147.8,
-        "owner": "欧阳子航",
-        "transport": "慢船海卡（美西）"
-      },
-      {
         "code": "HWC261130043",
         "platform": "WALMART",
         "warehouse": "FBA中转仓-金华2仓",
@@ -159,7 +159,7 @@
         "err_msg": "",
         "box_total": 9,
         "pack_time": "2026-12-02 10:23:19",
-        "hours": 147.6,
+        "hours": 147.7,
         "owner": "欧阳子航",
         "transport": "美森美西-海卡美西（正班）"
       },
@@ -198,7 +198,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-05 14:53:24",
-        "hours": 71.1,
+        "hours": 71.2,
         "owner": "丁胜玥",
         "transport": "喜运达（海运）"
       },
@@ -255,17 +255,17 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA1B05LJ7VX",
+        "code": "FBA15N1R2J86",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-02-01-12",
+        "space": "FH-11-25",
         "is_dtb": false,
         "err_msg": "",
-        "box_total": 5,
-        "pack_time": "2026-12-08 13:38:11",
-        "hours": 0.4,
-        "owner": "王雪梅",
-        "transport": "美森美西-海派美西（正班）"
+        "box_total": 8,
+        "pack_time": "2026-12-08 13:54:03",
+        "hours": 0.2,
+        "owner": "王贝贝",
+        "transport": "海运欧洲"
       },
       {
         "code": "FBA15N1R692H",
@@ -277,6 +277,45 @@
         "box_total": 14,
         "pack_time": "2026-12-08 13:50:47",
         "hours": 0.2,
+        "owner": "肖琴",
+        "transport": "海运英国"
+      },
+      {
+        "code": "FBA15N1R59C7",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-13-45",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 9,
+        "pack_time": "2026-12-08 13:53:58",
+        "hours": 0.2,
+        "owner": "郝惜",
+        "transport": "海运欧洲"
+      },
+      {
+        "code": "FBA261207042",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0740,JH11-0739",
+        "is_dtb": false,
+        "err_msg": "cURL error 28: Operation timed out after 180000 milliseconds with 0 bytes received (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for http://fba-sp-api.nantang-tech.com/api/spapi/get_inbound_operation_status?operationId=4b831dc3-56df-462f-8cb5-983002dc9d15&shopId=18013",
+        "box_total": 16,
+        "pack_time": "2026-12-08 13:54:07",
+        "hours": 0.2,
+        "owner": "郝惜",
+        "transport": "海运欧洲"
+      },
+      {
+        "code": "FBA15N1RKWXZ",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0733",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 2,
+        "pack_time": "2026-12-08 13:59:40",
+        "hours": 0.1,
         "owner": "肖琴",
         "transport": "海运英国"
       },
@@ -294,53 +333,14 @@
         "transport": "海运英国"
       },
       {
-        "code": "FBA15N1R2J86",
+        "code": "FBA261207071",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-11-25",
+        "space": "JH11-0732",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 8,
-        "pack_time": "2026-12-08 13:54:03",
-        "hours": 0.1,
-        "owner": "王贝贝",
-        "transport": "海运欧洲"
-      },
-      {
-        "code": "FBA15N1R59C7",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0738",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 9,
-        "pack_time": "2026-12-08 13:53:58",
-        "hours": 0.1,
-        "owner": "郝惜",
-        "transport": "海运欧洲"
-      },
-      {
-        "code": "FBA261207042",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0740,JH11-0739",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 16,
-        "pack_time": "2026-12-08 13:54:07",
-        "hours": 0.1,
-        "owner": "郝惜",
-        "transport": "海运欧洲"
-      },
-      {
-        "code": "FBA261207066",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0733",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 2,
-        "pack_time": "2026-12-08 13:59:40",
+        "pack_time": "2026-12-08 14:02:09",
         "hours": 0.0,
         "owner": "肖琴",
         "transport": "海运英国"
