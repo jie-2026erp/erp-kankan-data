@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "update_time": "2026-12-09 15:00:56",
+  "update_time": "2026-12-09 15:03:19",
   "total_boxes": 924,
   "total_users": 2,
   "total_batches": 4,
@@ -36,13 +36,22 @@
   },
   "unmarked": [
     {
+      "batch_code": "TH26120900317",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "华贸",
+      "datetime": "2026-12-09 15:04:12",
+      "bulk": 31.9254,
+      "sum_box": "324",
+      "is_write": "未填写"
+    },
+    {
       "batch_code": "TH26120900314",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "美通",
       "datetime": "2026-12-09 14:51:29",
       "bulk": 6.415,
       "sum_box": "71",
-      "is_write": "未填写"
+      "is_write": "已填写"
     },
     {
       "batch_code": "TH26120900310",
@@ -51,7 +60,7 @@
       "datetime": "2026-12-09 14:36:52",
       "bulk": 11.9664,
       "sum_box": "109",
-      "is_write": "未填写"
+      "is_write": "已填写"
     },
     {
       "batch_code": "TH26120900309",
@@ -60,7 +69,7 @@
       "datetime": "2026-12-09 14:34:02",
       "bulk": 1.7582,
       "sum_box": "25",
-      "is_write": "未填写"
+      "is_write": "已填写"
     },
     {
       "batch_code": "TH26120900308",
@@ -69,7 +78,7 @@
       "datetime": "2026-12-09 14:30:27",
       "bulk": 10.3193,
       "sum_box": "107",
-      "is_write": "未填写"
+      "is_write": "已填写"
     },
     {
       "batch_code": "TH26120900307",
@@ -78,7 +87,7 @@
       "datetime": "2026-12-09 14:27:40",
       "bulk": 2.5822,
       "sum_box": "30",
-      "is_write": "未填写"
+      "is_write": "已填写"
     },
     {
       "batch_code": "TH26120900306",
@@ -90,8 +99,8 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 6,
-  "unmarked_bulk": 40.5,
+  "unmarked_count": 7,
+  "unmarked_bulk": 72.43,
   "partial_list": [],
   "partial_count": 0,
   "week_stat": {
