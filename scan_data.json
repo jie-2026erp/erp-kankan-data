@@ -1,11 +1,16 @@
 {
   "date": "2026-12-09",
-  "update_time": "2026-12-09 08:10:48",
-  "total_boxes": 4,
-  "total_users": 1,
+  "update_time": "2026-12-09 08:13:14",
+  "total_boxes": 14,
+  "total_users": 2,
   "total_batches": 1,
   "total_marked_bulk": 28.93,
   "by_user": [
+    {
+      "name": "朱文亮",
+      "boxes": 10,
+      "shipments": 3
+    },
     {
       "name": "王梦吉",
       "boxes": 4,
@@ -13,6 +18,9 @@
     }
   ],
   "hourly": {
+    "朱文亮": {
+      "8": 10
+    },
     "王梦吉": {
       "8": 4
     }
@@ -54,8 +62,8 @@
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "满天星",
       "total_box": 262,
-      "marked_box": 15,
-      "unmarked_box": 247
+      "marked_box": 27,
+      "unmarked_box": 235
     }
   ],
   "partial_count": 1,
