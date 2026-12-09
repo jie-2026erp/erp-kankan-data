@@ -1,11 +1,34 @@
 {
-  "total": 0,
+  "total": 1,
   "success": 0,
-  "fail": 0,
+  "fail": 1,
   "rate": 0,
-  "fail_logs": [],
-  "all_logs": [],
-  "shipment_stats": {},
+  "fail_logs": [
+    {
+      "时间": "2026-12-09 08:02:06",
+      "文件名": "FBA",
+      "货件号": "FBA15N1WJL4B",
+      "页码范围": "20页",
+      "状态": "失败",
+      "备注": "ERP 当前页找不到 FBA15N1WJL4B；首行： HWC261204044 304 FH-4-54 备货 RV012612050010 Shopify173店-varoninc.mx 否"
+    }
+  ],
+  "all_logs": [
+    {
+      "时间": "2026-12-09 08:02:06",
+      "文件名": "FBA",
+      "货件号": "FBA15N1WJL4B",
+      "页码范围": "20页",
+      "状态": "失败",
+      "备注": "ERP 当前页找不到 FBA15N1WJL4B；首行： HWC261204044 304 FH-4-54 备货 RV012612050010 Shopify173店-varoninc.mx 否"
+    }
+  ],
+  "shipment_stats": {
+    "FBA15N1WJL4B": {
+      "success": 0,
+      "fail": 1
+    }
+  },
   "print_hourly": {},
-  "update_time": "2026-12-09 08:01:30"
+  "update_time": "2026-12-09 08:02:30"
 }
