@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "update_time": "2026-12-10 15:16:42",
+  "update_time": "2026-12-10 15:19:04",
   "total_boxes": 278,
   "total_users": 1,
   "total_batches": 5,
@@ -20,9 +20,19 @@
       "8": 107
     }
   },
-  "unmarked": [],
-  "unmarked_count": 0,
-  "unmarked_bulk": 0.0,
+  "unmarked": [
+    {
+      "batch_code": "TH26121000304",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "鸿泰",
+      "datetime": "2026-12-10 15:18:35",
+      "bulk": 5.9816,
+      "sum_box": "71",
+      "is_write": "未填写"
+    }
+  ],
+  "unmarked_count": 1,
+  "unmarked_bulk": 5.98,
   "partial_list": [],
   "partial_count": 0,
   "week_stat": {
