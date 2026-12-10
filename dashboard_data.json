@@ -1,14 +1,40 @@
 {
-  "total": 0,
-  "success": 0,
+  "total": 2,
+  "success": 2,
   "fail": 0,
-  "rate": 0,
+  "rate": 100,
   "fail_logs": [],
-  "all_logs": [],
-  "shipment_stats": {},
+  "all_logs": [
+    {
+      "时间": "2026-12-10 09:54:45",
+      "文件名": "FBA",
+      "货件号": "FBA15N1QHGZ4",
+      "页码范围": "13页",
+      "状态": "成功",
+      "备注": "表头+PDF 2份"
+    },
+    {
+      "时间": "2026-12-10 09:55:13",
+      "文件名": "FBA",
+      "货件号": "FBA15N1Q8FHW",
+      "页码范围": "12页",
+      "状态": "成功",
+      "备注": "表头+PDF 2份"
+    }
+  ],
+  "shipment_stats": {
+    "FBA15N1QHGZ4": {
+      "success": 1,
+      "fail": 0
+    },
+    "FBA15N1Q8FHW": {
+      "success": 1,
+      "fail": 0
+    }
+  },
   "print_hourly": {
     "08": 7,
     "09": 10
   },
-  "update_time": "2026-12-10 09:54:29"
+  "update_time": "2026-12-10 09:55:29"
 }
