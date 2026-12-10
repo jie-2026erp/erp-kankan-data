@@ -1,15 +1,20 @@
 {
   "date": "2026-12-10",
-  "update_time": "2026-12-10 17:52:53",
-  "total_boxes": 528,
-  "total_users": 1,
-  "total_batches": 8,
-  "total_marked_bulk": 77.28,
+  "update_time": "2026-12-10 17:55:17",
+  "total_boxes": 534,
+  "total_users": 2,
+  "total_batches": 9,
+  "total_marked_bulk": 84.97,
   "by_user": [
     {
       "name": "朱文亮",
       "boxes": 528,
       "shipments": 125
+    },
+    {
+      "name": "赵忠军",
+      "boxes": 6,
+      "shipments": 2
     }
   ],
   "hourly": {
@@ -21,6 +26,9 @@
       "10": 77,
       "8": 107,
       "17": 36
+    },
+    "赵忠军": {
+      "17": 6
     }
   },
   "unmarked": [
@@ -61,15 +69,6 @@
       "is_write": "已填写"
     },
     {
-      "batch_code": "TH26121000309",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "香港麦吧PGS",
-      "datetime": "2026-12-10 15:36:33",
-      "bulk": 7.6836,
-      "sum_box": "86",
-      "is_write": "已填写"
-    },
-    {
       "batch_code": "TH26121000308",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "香港麦吧PGS",
@@ -88,9 +87,17 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 7,
-  "unmarked_bulk": 62.12,
+  "unmarked_count": 6,
+  "unmarked_bulk": 54.43,
   "partial_list": [
+    {
+      "batch_code": "TH26121000309",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "香港麦吧PGS",
+      "total_box": 86,
+      "marked_box": 6,
+      "unmarked_box": 80
+    },
     {
       "batch_code": "TH26121000306",
       "warehouse": "FBA中转仓-金华2仓",
@@ -100,7 +107,7 @@
       "unmarked_box": 2
     }
   ],
-  "partial_count": 1,
+  "partial_count": 2,
   "week_stat": {
     "bulk": 345.76,
     "boxes": 3590,
