@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "update_time": "2026-12-10 15:21:26",
+  "update_time": "2026-12-10 15:23:50",
   "total_boxes": 278,
   "total_users": 1,
   "total_batches": 5,
@@ -22,17 +22,26 @@
   },
   "unmarked": [
     {
+      "batch_code": "TH26121000305",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "正信达",
+      "datetime": "2026-12-10 15:23:00",
+      "bulk": 3.1674,
+      "sum_box": "35",
+      "is_write": "已填写"
+    },
+    {
       "batch_code": "TH26121000304",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "鸿泰",
       "datetime": "2026-12-10 15:18:35",
       "bulk": 5.9816,
       "sum_box": "71",
-      "is_write": "未填写"
+      "is_write": "已填写"
     }
   ],
-  "unmarked_count": 1,
-  "unmarked_bulk": 5.98,
+  "unmarked_count": 2,
+  "unmarked_bulk": 9.15,
   "partial_list": [],
   "partial_count": 0,
   "week_stat": {
