@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "update_time": "2026-12-11 16:57:32",
+  "update_time": "2026-12-11 17:00:02",
   "total_boxes": 387,
   "total_users": 2,
   "total_batches": 6,
@@ -30,13 +30,22 @@
   },
   "unmarked": [
     {
+      "batch_code": "TH26121100316",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "华贸",
+      "datetime": "2026-12-11 17:00:51",
+      "bulk": 8.468,
+      "sum_box": "87",
+      "is_write": "未填写"
+    },
+    {
       "batch_code": "TH26121100315",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "飞兔",
       "datetime": "2026-12-11 16:55:29",
       "bulk": 13.6465,
       "sum_box": "159",
-      "is_write": "未填写"
+      "is_write": "已填写"
     },
     {
       "batch_code": "TH26121100314",
@@ -45,7 +54,7 @@
       "datetime": "2026-12-11 16:51:14",
       "bulk": 10.1099,
       "sum_box": "102",
-      "is_write": "未填写"
+      "is_write": "已填写"
     },
     {
       "batch_code": "TH26121100313",
@@ -75,8 +84,8 @@
       "is_write": "未填写"
     }
   ],
-  "unmarked_count": 5,
-  "unmarked_bulk": 65.24,
+  "unmarked_count": 6,
+  "unmarked_bulk": 73.71,
   "partial_list": [
     {
       "batch_code": "TH26121100310",
