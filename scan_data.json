@@ -1,23 +1,23 @@
 {
   "date": "2026-12-11",
-  "update_time": "2026-12-11 16:45:08",
-  "total_boxes": 352,
+  "update_time": "2026-12-11 16:47:33",
+  "total_boxes": 355,
   "total_users": 1,
   "total_batches": 4,
   "total_marked_bulk": 49.07,
   "by_user": [
     {
       "name": "朱文亮",
-      "boxes": 352,
-      "shipments": 74
+      "boxes": 355,
+      "shipments": 76
     }
   ],
   "hourly": {
     "朱文亮": {
+      "16": 43,
       "8": 68,
       "9": 132,
-      "10": 112,
-      "16": 40
+      "10": 112
     }
   },
   "unmarked": [
@@ -56,35 +56,17 @@
       "bulk": 4.1993,
       "sum_box": "52",
       "is_write": "已填写"
-    },
-    {
-      "batch_code": "TH26121100301",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "恒越达",
-      "datetime": "2026-12-11 09:59:39",
-      "bulk": 0.3139,
-      "sum_box": "3",
-      "is_write": "已填写"
     }
   ],
-  "unmarked_count": 5,
-  "unmarked_bulk": 46.0,
-  "partial_list": [
-    {
-      "batch_code": "TH26121100309",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "美巡",
-      "total_box": 43,
-      "marked_box": 40,
-      "unmarked_box": 3
-    }
-  ],
-  "partial_count": 1,
+  "unmarked_count": 4,
+  "unmarked_bulk": 45.68,
+  "partial_list": [],
+  "partial_count": 0,
   "week_stat": {
-    "bulk": 422.38,
-    "boxes": 4389,
-    "pcs": 39045,
-    "count": 35
+    "bulk": 426.87,
+    "boxes": 4432,
+    "pcs": 39565,
+    "count": 36
   },
   "last_week_stat": {
     "bulk": 604.37,
@@ -99,10 +81,10 @@
     "count": 27
   },
   "month_stat": {
-    "bulk": 981.18,
-    "boxes": 10215,
-    "pcs": 78552,
-    "count": 72
+    "bulk": 985.67,
+    "boxes": 10258,
+    "pcs": 79072,
+    "count": 73
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -113,10 +95,10 @@
   "week_by_user": [
     {
       "name": "朱文亮",
-      "boxes": 2782,
-      "shipments": 475,
-      "hours": 27.0,
-      "eff": 103
+      "boxes": 2825,
+      "shipments": 490,
+      "hours": 28.0,
+      "eff": 101
     },
     {
       "name": "王梦吉",
@@ -210,10 +192,10 @@
   "month_by_user": [
     {
       "name": "朱文亮",
-      "boxes": 3869,
-      "shipments": 694,
-      "hours": 42.0,
-      "eff": 92
+      "boxes": 3912,
+      "shipments": 709,
+      "hours": 43.0,
+      "eff": 91
     },
     {
       "name": "汪宗标",
