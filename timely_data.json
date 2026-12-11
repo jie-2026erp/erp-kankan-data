@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-11 17:43:59",
+  "update_time": "2026-12-11 17:45:51",
   "pack3": {
-    "total": 11,
+    "total": 10,
     "over24": 1,
     "over48": 0,
-    "max_hours": 28.5,
+    "max_hours": 28.6,
     "dtb_count": 0,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "There's an input error with the resource 'shdaf69d16-ec2d-457d-a304-533e5cf9dc00'.-ERROR: Invalid transportation option ID that either does not belong to provided shipment ID or is not AVAILABLE was passed in. [RESOURCE_ID: shdaf69d16-ec2d-457d-a304-533e5cf9dc00, RESOURCE_TYPE: SHIPMENT]",
         "box_total": 25,
         "pack_time": "2026-12-10 13:12:47",
-        "hours": 28.5,
+        "hours": 28.6,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -68,7 +68,7 @@
         "err_msg": "-ERROR: An andon cord has been pulled on your account, please contact seller support for more information. [smsShipmentId: FBA15MJ711K5]",
         "box_total": 4,
         "pack_time": "2026-12-11 13:41:08",
-        "hours": 4.0,
+        "hours": 4.1,
         "owner": "杨雨薇",
         "transport": "海运英国"
       },
@@ -81,7 +81,7 @@
         "err_msg": "",
         "box_total": 9,
         "pack_time": "2026-12-11 15:36:33",
-        "hours": 2.1,
+        "hours": 2.2,
         "owner": "欧阳子航",
         "transport": "慢船海卡（美中）"
       },
@@ -89,7 +89,7 @@
         "code": "FBA15N2L9R3C",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1027",
+        "space": "FH-5-56",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 4,
@@ -112,20 +112,7 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA15N2KNRSN",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-01-01-30",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 4,
-        "pack_time": "2026-12-11 16:54:42",
-        "hours": 0.8,
-        "owner": "王贝贝",
-        "transport": "卡航英国"
-      },
-      {
-        "code": "FBA261210089",
+        "code": "FBA15N2L7NS5",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
         "space": "JH11-1023",
