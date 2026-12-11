@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-11 20:55:19",
+  "update_time": "2026-12-11 20:57:16",
   "pack3": {
     "total": 7,
     "over24": 1,
@@ -34,6 +34,19 @@
         "transport": "美森美西-海派美西（正班）"
       },
       {
+        "code": "FBA15N2MVJ94",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "DTB-2-10,DTB-2-7",
+        "is_dtb": true,
+        "err_msg": "",
+        "box_total": 31,
+        "pack_time": "2026-12-11 20:40:46",
+        "hours": 0.3,
+        "owner": "杨雨薇",
+        "transport": "海运欧洲"
+      },
+      {
         "code": "FBA15N2M4713",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -47,33 +60,20 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA15N2MVJ94",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "DTB-2-10,DTB-2-7",
-        "is_dtb": true,
-        "err_msg": "",
-        "box_total": 31,
-        "pack_time": "2026-12-11 20:40:46",
-        "hours": 0.2,
-        "owner": "杨雨薇",
-        "transport": "海运欧洲"
-      },
-      {
         "code": "HWC261210053",
         "platform": "GOLUCKY",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0018",
+        "space": "FH-6-81",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-11 20:53:22",
-        "hours": 0.0,
+        "hours": 0.1,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
       {
-        "code": "FBA261210068",
+        "code": "FBA15N2MSYJJ",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
         "space": "FH-6-79",
@@ -81,12 +81,12 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-11 20:53:23",
-        "hours": 0.0,
+        "hours": 0.1,
         "owner": "肖琴",
         "transport": "海运英国"
       },
       {
-        "code": "FBA261210033",
+        "code": "FBA15N2MT1PL",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
         "space": "FH-15-17",
@@ -94,7 +94,7 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-11 20:53:30",
-        "hours": 0.0,
+        "hours": 0.1,
         "owner": "郝惜",
         "transport": "卡航欧洲"
       }
