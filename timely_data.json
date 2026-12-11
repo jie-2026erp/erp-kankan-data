@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-11 20:57:16",
+  "update_time": "2026-12-11 20:59:12",
   "pack3": {
     "total": 7,
     "over24": 1,
     "over48": 0,
-    "max_hours": 31.7,
+    "max_hours": 31.8,
     "dtb_count": 2,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "There's an input error with the resource 'JN-XJH-055-EU'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.",
         "box_total": 25,
         "pack_time": "2026-12-10 13:12:47",
-        "hours": 31.7,
+        "hours": 31.8,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -47,19 +47,6 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA15N2M4713",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "DTB-2-11",
-        "is_dtb": true,
-        "err_msg": "",
-        "box_total": 10,
-        "pack_time": "2026-12-11 20:43:21",
-        "hours": 0.2,
-        "owner": "郝惜",
-        "transport": "海运欧洲"
-      },
-      {
         "code": "HWC261210053",
         "platform": "GOLUCKY",
         "warehouse": "FBA中转仓-金华2仓",
@@ -86,6 +73,19 @@
         "transport": "海运英国"
       },
       {
+        "code": "FBA15N2M4713",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "DTB-2-11",
+        "is_dtb": true,
+        "err_msg": "",
+        "box_total": 10,
+        "pack_time": "2026-12-11 20:50:35",
+        "hours": 0.1,
+        "owner": "郝惜",
+        "transport": "海运欧洲"
+      },
+      {
         "code": "FBA15N2MT1PL",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -101,11 +101,25 @@
     ]
   },
   "pack9": {
-    "total": 0,
+    "total": 1,
     "over24": 0,
     "over48": 0,
-    "max_hours": 0,
-    "dtb_count": 0,
-    "list": []
+    "max_hours": 0.0,
+    "dtb_count": 1,
+    "list": [
+      {
+        "code": "FBA15N2M4713",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "DTB-2-11",
+        "is_dtb": true,
+        "err_msg": "",
+        "box_total": 10,
+        "pack_time": "2026-12-11 20:59:11",
+        "hours": 0.0,
+        "owner": "郝惜",
+        "transport": "海运欧洲"
+      }
+    ]
   }
 }
