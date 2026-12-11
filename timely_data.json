@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-11 11:27:38",
+  "update_time": "2026-12-11 11:30:19",
   "pack3": {
     "total": 8,
     "over24": 0,
     "over48": 0,
-    "max_hours": 22.2,
+    "max_hours": 22.3,
     "dtb_count": 0,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "There's an input error with the resource 'sh887b2431-3bf2-4cbb-be29-0669426ee102'.-ERROR: Invalid transportation option ID that either does not belong to provided shipment ID or is not AVAILABLE was passed in. [RESOURCE_ID: sh887b2431-3bf2-4cbb-be29-0669426ee102, RESOURCE_TYPE: SHIPMENT]",
         "box_total": 25,
         "pack_time": "2026-12-10 13:12:47",
-        "hours": 22.2,
+        "hours": 22.3,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -42,7 +42,7 @@
         "err_msg": "-ERROR: An andon cord has been pulled on your account, please contact seller support for more information. [smsShipmentId: FBA15MJ711K5]",
         "box_total": 2,
         "pack_time": "2026-12-11 09:37:17",
-        "hours": 1.8,
+        "hours": 1.9,
         "owner": "杨雨薇",
         "transport": "卡航英国"
       },
@@ -52,10 +52,10 @@
         "warehouse": "FBA中转仓-金华2仓",
         "space": "FH-16-87",
         "is_dtb": false,
-        "err_msg": "",
+        "err_msg": "-ERROR: An andon cord has been pulled on your account, please contact seller support for more information. [smsShipmentId: FBA15MJ711K5]",
         "box_total": 8,
         "pack_time": "2026-12-11 09:49:02",
-        "hours": 1.6,
+        "hours": 1.7,
         "owner": "杨雨薇",
         "transport": "卡航英国"
       },
@@ -65,7 +65,7 @@
         "warehouse": "FBA中转仓-金华2仓",
         "space": "FH-11-31",
         "is_dtb": false,
-        "err_msg": "-ERROR: An andon cord has been pulled on your account, please contact seller support for more information. [smsShipmentId: FBA15MJ51MDS]",
+        "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-11 10:03:56",
         "hours": 1.4,
@@ -81,7 +81,7 @@
         "err_msg": "",
         "box_total": 7,
         "pack_time": "2026-12-11 10:20:33",
-        "hours": 1.1,
+        "hours": 1.2,
         "owner": "丁胜玥",
         "transport": "美森美西-海派美西（正班）"
       },
@@ -94,7 +94,7 @@
         "err_msg": "后台产品未审核成功",
         "box_total": 6,
         "pack_time": "2026-12-11 10:45:11",
-        "hours": 0.7,
+        "hours": 0.8,
         "owner": "system",
         "transport": "海运欧洲"
       },
