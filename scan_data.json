@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "update_time": "2026-12-11 09:57:26",
+  "update_time": "2026-12-11 09:59:48",
   "total_boxes": 200,
   "total_users": 1,
   "total_batches": 3,
@@ -18,17 +18,27 @@
       "9": 132
     }
   },
-  "unmarked": [],
-  "unmarked_count": 0,
-  "unmarked_bulk": 0.0,
+  "unmarked": [
+    {
+      "batch_code": "TH26121100301",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "恒越达",
+      "datetime": "2026-12-11 09:59:39",
+      "bulk": 0.3139,
+      "sum_box": "3",
+      "is_write": "未填写"
+    }
+  ],
+  "unmarked_count": 1,
+  "unmarked_bulk": 0.31,
   "partial_list": [
     {
       "batch_code": "TH26121000310",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "华贸",
       "total_box": 294,
-      "marked_box": 192,
-      "unmarked_box": 102
+      "marked_box": 202,
+      "unmarked_box": 92
     }
   ],
   "partial_count": 1,
