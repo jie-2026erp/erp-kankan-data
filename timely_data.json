@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-11 17:32:25",
+  "update_time": "2026-12-11 17:34:24",
   "pack3": {
     "total": 10,
     "over24": 1,
     "over48": 0,
-    "max_hours": 28.3,
+    "max_hours": 28.4,
     "dtb_count": 0,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "There's an input error with the resource 'shdaf69d16-ec2d-457d-a304-533e5cf9dc00'.-ERROR: Invalid transportation option ID that either does not belong to provided shipment ID or is not AVAILABLE was passed in. [RESOURCE_ID: shdaf69d16-ec2d-457d-a304-533e5cf9dc00, RESOURCE_TYPE: SHIPMENT]",
         "box_total": 25,
         "pack_time": "2026-12-10 13:12:47",
-        "hours": 28.3,
+        "hours": 28.4,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -29,7 +29,7 @@
         "err_msg": "-ERROR: An andon cord has been pulled on your account, please contact seller support for more information. [smsShipmentId: FBA15MJ711K5]",
         "box_total": 2,
         "pack_time": "2026-12-11 09:37:17",
-        "hours": 7.9,
+        "hours": 8.0,
         "owner": "杨雨薇",
         "transport": "卡航英国"
       },
@@ -42,7 +42,7 @@
         "err_msg": "-ERROR: An andon cord has been pulled on your account, please contact seller support for more information. [smsShipmentId: FBA15MJ711K5]",
         "box_total": 8,
         "pack_time": "2026-12-11 09:49:02",
-        "hours": 7.7,
+        "hours": 7.8,
         "owner": "杨雨薇",
         "transport": "卡航英国"
       },
@@ -81,7 +81,7 @@
         "err_msg": "",
         "box_total": 9,
         "pack_time": "2026-12-11 15:36:33",
-        "hours": 1.9,
+        "hours": 2.0,
         "owner": "欧阳子航",
         "transport": "慢船海卡（美中）"
       },
@@ -97,6 +97,19 @@
         "hours": 0.8,
         "owner": "肖琴",
         "transport": "海运欧洲"
+      },
+      {
+        "code": "FBA15N2KNRSN",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1024",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 4,
+        "pack_time": "2026-12-11 16:54:42",
+        "hours": 0.7,
+        "owner": "王贝贝",
+        "transport": "卡航英国"
       },
       {
         "code": "FBA15N2LBDTY",
@@ -123,19 +136,6 @@
         "hours": 0.7,
         "owner": "杨雨薇",
         "transport": "海运欧洲"
-      },
-      {
-        "code": "FBA15N2KNRSN",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1024",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 4,
-        "pack_time": "2026-12-11 16:54:42",
-        "hours": 0.6,
-        "owner": "王贝贝",
-        "transport": "卡航英国"
       }
     ]
   },
