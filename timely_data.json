@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-11 14:03:21",
+  "update_time": "2026-12-11 14:05:48",
   "pack3": {
     "total": 10,
     "over24": 1,
     "over48": 0,
-    "max_hours": 24.8,
+    "max_hours": 24.9,
     "dtb_count": 0,
     "list": [
       {
@@ -13,10 +13,10 @@
         "warehouse": "FBA中转仓-金华2仓",
         "space": "FH-8-26",
         "is_dtb": false,
-        "err_msg": "",
+        "err_msg": "There's an input error with the resource 'JN-XJH-055-EU'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.",
         "box_total": 25,
         "pack_time": "2026-12-10 13:12:47",
-        "hours": 24.8,
+        "hours": 24.9,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -42,7 +42,7 @@
         "err_msg": "-ERROR: An andon cord has been pulled on your account, please contact seller support for more information. [smsShipmentId: FBA15MJ711K5]",
         "box_total": 2,
         "pack_time": "2026-12-11 09:37:17",
-        "hours": 4.4,
+        "hours": 4.5,
         "owner": "杨雨薇",
         "transport": "卡航英国"
       },
@@ -55,7 +55,7 @@
         "err_msg": "-ERROR: An andon cord has been pulled on your account, please contact seller support for more information. [smsShipmentId: FBA15MJ711K5]",
         "box_total": 8,
         "pack_time": "2026-12-11 09:49:02",
-        "hours": 4.2,
+        "hours": 4.3,
         "owner": "杨雨薇",
         "transport": "卡航英国"
       },
@@ -68,7 +68,7 @@
         "err_msg": "",
         "box_total": 7,
         "pack_time": "2026-12-11 10:20:33",
-        "hours": 3.7,
+        "hours": 3.8,
         "owner": "丁胜玥",
         "transport": "美森美西-海派美西（正班）"
       },
@@ -84,6 +84,19 @@
         "hours": 0.5,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
+      },
+      {
+        "code": "FBA15N2HS2KJ",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-6-48,FH-6-53",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 27,
+        "pack_time": "2026-12-11 13:43:49",
+        "hours": 0.4,
+        "owner": "王贝贝",
+        "transport": "海运欧洲"
       },
       {
         "code": "FBA15N2HTGJS",
@@ -102,27 +115,14 @@
         "code": "FBA261209178",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1083",
+        "space": "FH-6-54",
         "is_dtb": false,
-        "err_msg": "",
+        "err_msg": "-ERROR: An andon cord has been pulled on your account, please contact seller support for more information. [smsShipmentId: FBA15MJ711K5]",
         "box_total": 4,
         "pack_time": "2026-12-11 13:41:08",
         "hours": 0.4,
         "owner": "杨雨薇",
         "transport": "海运英国"
-      },
-      {
-        "code": "FBA15N2HS2KJ",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-6-48,FH-6-53",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 27,
-        "pack_time": "2026-12-11 13:43:49",
-        "hours": 0.3,
-        "owner": "王贝贝",
-        "transport": "海运欧洲"
       },
       {
         "code": "FBA15N2HJV1J",
@@ -133,7 +133,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-11 13:42:28",
-        "hours": 0.3,
+        "hours": 0.4,
         "owner": "杨雨薇",
         "transport": "卡航欧洲"
       }
