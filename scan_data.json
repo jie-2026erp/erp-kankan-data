@@ -1,33 +1,33 @@
 {
   "date": "2026-12-11",
-  "update_time": "2026-12-11 17:36:22",
-  "total_boxes": 443,
+  "update_time": "2026-12-11 17:38:46",
+  "total_boxes": 473,
   "total_users": 2,
-  "total_batches": 7,
-  "total_marked_bulk": 62.18,
+  "total_batches": 8,
+  "total_marked_bulk": 70.65,
   "by_user": [
     {
       "name": "朱文亮",
-      "boxes": 407,
-      "shipments": 81
+      "boxes": 417,
+      "shipments": 82
     },
     {
       "name": "王梦吉",
-      "boxes": 36,
-      "shipments": 4
+      "boxes": 56,
+      "shipments": 5
     }
   ],
   "hourly": {
     "朱文亮": {
       "16": 72,
-      "17": 23,
+      "17": 33,
       "8": 68,
       "9": 132,
       "10": 112
     },
     "王梦吉": {
       "16": 3,
-      "17": 33
+      "17": 53
     }
   },
   "unmarked": [
@@ -47,15 +47,6 @@
       "datetime": "2026-12-11 17:09:15",
       "bulk": 28.4065,
       "sum_box": "319",
-      "is_write": "已填写"
-    },
-    {
-      "batch_code": "TH26121100316",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "华贸",
-      "datetime": "2026-12-11 17:00:51",
-      "bulk": 8.468,
-      "sum_box": "87",
       "is_write": "已填写"
     },
     {
@@ -93,30 +84,29 @@
       "bulk": 11.5884,
       "sum_box": "117",
       "is_write": "已填写"
-    },
-    {
-      "batch_code": "TH26121100311",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "正信达",
-      "datetime": "2026-12-11 16:29:53",
-      "bulk": 0.0906,
-      "sum_box": "1",
-      "is_write": "未填写"
     }
   ],
-  "unmarked_count": 8,
-  "unmarked_bulk": 118.36,
+  "unmarked_count": 6,
+  "unmarked_bulk": 109.8,
   "partial_list": [
     {
       "batch_code": "TH26121100317",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "华贸",
       "total_box": 99,
-      "marked_box": 33,
-      "unmarked_box": 66
+      "marked_box": 53,
+      "unmarked_box": 46
+    },
+    {
+      "batch_code": "TH26121100316",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "华贸",
+      "total_box": 87,
+      "marked_box": 10,
+      "unmarked_box": 77
     }
   ],
-  "partial_count": 1,
+  "partial_count": 2,
   "week_stat": {
     "bulk": 431.38,
     "boxes": 4487,
