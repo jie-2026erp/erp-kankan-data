@@ -1,33 +1,33 @@
 {
   "date": "2026-12-11",
-  "update_time": "2026-12-11 17:33:56",
-  "total_boxes": 420,
+  "update_time": "2026-12-11 17:36:22",
+  "total_boxes": 443,
   "total_users": 2,
   "total_batches": 7,
   "total_marked_bulk": 62.18,
   "by_user": [
     {
       "name": "朱文亮",
-      "boxes": 399,
-      "shipments": 80
+      "boxes": 407,
+      "shipments": 81
     },
     {
       "name": "王梦吉",
-      "boxes": 21,
-      "shipments": 3
+      "boxes": 36,
+      "shipments": 4
     }
   ],
   "hourly": {
     "朱文亮": {
       "16": 72,
+      "17": 23,
       "8": 68,
       "9": 132,
-      "10": 112,
-      "17": 15
+      "10": 112
     },
     "王梦吉": {
       "16": 3,
-      "17": 18
+      "17": 33
     }
   },
   "unmarked": [
@@ -112,24 +112,16 @@
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "华贸",
       "total_box": 99,
-      "marked_box": 18,
-      "unmarked_box": 81
-    },
-    {
-      "batch_code": "TH26121100310",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "美巡",
-      "total_box": 52,
-      "marked_box": 44,
-      "unmarked_box": 8
+      "marked_box": 33,
+      "unmarked_box": 66
     }
   ],
-  "partial_count": 2,
+  "partial_count": 1,
   "week_stat": {
-    "bulk": 427.18,
-    "boxes": 4435,
-    "pcs": 39577,
-    "count": 37
+    "bulk": 431.38,
+    "boxes": 4487,
+    "pcs": 39778,
+    "count": 38
   },
   "last_week_stat": {
     "bulk": 604.37,
@@ -144,10 +136,10 @@
     "count": 27
   },
   "month_stat": {
-    "bulk": 985.98,
-    "boxes": 10261,
-    "pcs": 79084,
-    "count": 74
+    "bulk": 990.18,
+    "boxes": 10313,
+    "pcs": 79285,
+    "count": 75
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -158,9 +150,9 @@
   "week_by_user": [
     {
       "name": "朱文亮",
-      "boxes": 2825,
-      "shipments": 490,
-      "hours": 28.0,
+      "boxes": 2877,
+      "shipments": 495,
+      "hours": 28.5,
       "eff": 101
     },
     {
@@ -255,9 +247,9 @@
   "month_by_user": [
     {
       "name": "朱文亮",
-      "boxes": 3912,
-      "shipments": 709,
-      "hours": 43.0,
+      "boxes": 3964,
+      "shipments": 714,
+      "hours": 43.5,
       "eff": 91
     },
     {
