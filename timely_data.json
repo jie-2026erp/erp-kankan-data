@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-11 13:19:21",
+  "update_time": "2026-12-11 13:22:05",
   "pack3": {
-    "total": 12,
+    "total": 11,
     "over24": 1,
     "over48": 0,
-    "max_hours": 24.1,
+    "max_hours": 24.2,
     "dtb_count": 0,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "There's an input error with the resource 'sh887b2431-3bf2-4cbb-be29-0669426ee102'.-ERROR: Invalid transportation option ID that either does not belong to provided shipment ID or is not AVAILABLE was passed in. [RESOURCE_ID: sh887b2431-3bf2-4cbb-be29-0669426ee102, RESOURCE_TYPE: SHIPMENT]",
         "box_total": 25,
         "pack_time": "2026-12-10 13:12:47",
-        "hours": 24.1,
+        "hours": 24.2,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -29,7 +29,7 @@
         "err_msg": "-ERROR: An andon cord has been pulled on your account, please contact seller support for more information.",
         "box_total": 2,
         "pack_time": "2026-12-11 09:30:12",
-        "hours": 3.8,
+        "hours": 3.9,
         "owner": "肖琴",
         "transport": "卡航欧洲"
       },
@@ -55,7 +55,7 @@
         "err_msg": "-ERROR: An andon cord has been pulled on your account, please contact seller support for more information. [smsShipmentId: FBA15MJ711K5]",
         "box_total": 8,
         "pack_time": "2026-12-11 09:49:02",
-        "hours": 3.5,
+        "hours": 3.6,
         "owner": "杨雨薇",
         "transport": "卡航英国"
       },
@@ -81,7 +81,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-11 11:35:54",
-        "hours": 1.7,
+        "hours": 1.8,
         "owner": "杨雨薇",
         "transport": "卡航欧洲"
       },
@@ -89,43 +89,17 @@
         "code": "FBA15N2HMMBC",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1105",
+        "space": "FH-8-38",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-11 13:07:02",
-        "hours": 0.2,
+        "hours": 0.3,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA15N2H5PS9",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-8-72",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 4,
-        "pack_time": "2026-12-11 13:05:16",
-        "hours": 0.2,
-        "owner": "丁胜玥",
-        "transport": "海运英国"
-      },
-      {
-        "code": "FBA15N2HCT5X",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-8-55",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 6,
-        "pack_time": "2026-12-11 13:09:40",
-        "hours": 0.2,
-        "owner": "杨雨薇",
-        "transport": "卡航欧洲"
-      },
-      {
-        "code": "FBA261210072",
+        "code": "FBA15N2HPT85",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
         "space": "JH11-1098",
@@ -133,12 +107,12 @@
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-11 13:17:31",
-        "hours": 0.0,
+        "hours": 0.1,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA261210071",
+        "code": "FBA15N2HLSTD",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
         "space": "JH11-1100",
@@ -146,7 +120,7 @@
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-11 13:16:25",
-        "hours": 0.0,
+        "hours": 0.1,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -159,9 +133,22 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-11 13:18:15",
-        "hours": 0.0,
+        "hours": 0.1,
         "owner": "王贝贝",
         "transport": "海运欧洲"
+      },
+      {
+        "code": "FBA261209142",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1096",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 4,
+        "pack_time": "2026-12-11 13:19:52",
+        "hours": 0.0,
+        "owner": "杨雨薇",
+        "transport": "卡航欧洲"
       }
     ]
   },
