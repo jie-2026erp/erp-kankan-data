@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-12 14:50:24",
+  "update_time": "2026-12-12 14:52:20",
   "pack3": {
-    "total": 13,
+    "total": 14,
     "over24": 2,
     "over48": 1,
-    "max_hours": 49.6,
+    "max_hours": 49.7,
     "dtb_count": 0,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "There's an input error with the resource 'JN-XJH-055-EU'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.",
         "box_total": 25,
         "pack_time": "2026-12-10 13:12:47",
-        "hours": 49.6,
+        "hours": 49.7,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -68,7 +68,7 @@
         "err_msg": "",
         "box_total": 5,
         "pack_time": "2026-12-12 10:06:47",
-        "hours": 4.7,
+        "hours": 4.8,
         "owner": "丁胜玥",
         "transport": "卡航欧洲"
       },
@@ -81,7 +81,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-12 10:12:02",
-        "hours": 4.6,
+        "hours": 4.7,
         "owner": "丁胜玥",
         "transport": "卡航欧洲"
       },
@@ -102,7 +102,7 @@
         "code": "FBA15N2PVWX2",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0045",
+        "space": "FH-8-79",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 8,
@@ -128,12 +128,12 @@
         "code": "HWC261210029",
         "platform": "BAISHIMY",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0109",
+        "space": "FH-8-62",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 11,
         "pack_time": "2026-12-12 14:36:12",
-        "hours": 0.2,
+        "hours": 0.3,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -173,6 +173,19 @@
         "box_total": 5,
         "pack_time": "2026-12-12 14:46:56",
         "hours": 0.1,
+        "owner": "王贝贝",
+        "transport": "喜运达（海运）"
+      },
+      {
+        "code": "HWC261210054",
+        "platform": "GOLUCKY",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0115",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 2,
+        "pack_time": "2026-12-12 14:52:02",
+        "hours": 0.0,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       }
