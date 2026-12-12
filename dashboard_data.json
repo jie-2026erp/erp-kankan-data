@@ -1,14 +1,28 @@
 {
-  "total": 0,
-  "success": 0,
+  "total": 1,
+  "success": 1,
   "fail": 0,
-  "rate": 0,
+  "rate": 100,
   "fail_logs": [],
-  "all_logs": [],
-  "shipment_stats": {},
+  "all_logs": [
+    {
+      "时间": "2026-12-12 09:26:06",
+      "文件名": "WALMART",
+      "货件号": "HWC261128003",
+      "页码范围": "5页",
+      "状态": "成功",
+      "备注": "表头+PDF 2份"
+    }
+  ],
+  "shipment_stats": {
+    "HWC261128003": {
+      "success": 1,
+      "fail": 0
+    }
+  },
   "print_hourly": {
     "08": 1,
     "09": 1
   },
-  "update_time": "2026-12-12 09:25:29"
+  "update_time": "2026-12-12 09:26:29"
 }
