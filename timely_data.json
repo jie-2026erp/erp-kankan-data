@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-12 13:14:37",
+  "update_time": "2026-12-12 13:16:28",
   "pack3": {
-    "total": 16,
+    "total": 15,
     "over24": 2,
     "over48": 1,
-    "max_hours": 48.0,
+    "max_hours": 48.1,
     "dtb_count": 0,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "There's an input error with the resource 'JN-XJH-055-EU'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.",
         "box_total": 25,
         "pack_time": "2026-12-10 13:12:47",
-        "hours": 48.0,
+        "hours": 48.1,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -47,19 +47,6 @@
         "transport": "卡航欧洲"
       },
       {
-        "code": "FBA15N2P8C95",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-01-01-07",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-12-12 09:51:57",
-        "hours": 3.4,
-        "owner": "杨雨薇",
-        "transport": "卡航欧洲"
-      },
-      {
         "code": "HWC261211040",
         "platform": "ALIEXPRESS",
         "warehouse": "FBA中转仓-金华2仓",
@@ -81,6 +68,19 @@
         "err_msg": "",
         "box_total": 5,
         "pack_time": "2026-12-12 10:06:47",
+        "hours": 3.2,
+        "owner": "丁胜玥",
+        "transport": "卡航欧洲"
+      },
+      {
+        "code": "HWC261211031",
+        "platform": "ALIEXPRESS",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "6FH-01-01-10",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 1,
+        "pack_time": "2026-12-12 10:12:02",
         "hours": 3.1,
         "owner": "丁胜玥",
         "transport": "卡航欧洲"
@@ -96,32 +96,6 @@
         "pack_time": "2026-12-12 10:10:10",
         "hours": 3.1,
         "owner": "陈小奇",
-        "transport": "海运英国"
-      },
-      {
-        "code": "HWC261211031",
-        "platform": "ALIEXPRESS",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-01-01-10",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-12-12 10:12:02",
-        "hours": 3.0,
-        "owner": "丁胜玥",
-        "transport": "卡航欧洲"
-      },
-      {
-        "code": "FBA15N2P9Y9J",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-01-01-18",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-12-12 10:25:07",
-        "hours": 2.8,
-        "owner": "肖琴",
         "transport": "海运英国"
       },
       {
@@ -141,7 +115,7 @@
         "code": "FBA15N2PGYY1",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0074",
+        "space": "FH-5-65",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 2,
@@ -185,7 +159,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-12 13:07:28",
-        "hours": 0.1,
+        "hours": 0.2,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -198,12 +172,12 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-12 13:07:28",
-        "hours": 0.1,
+        "hours": 0.2,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
       {
-        "code": "FBA261210093",
+        "code": "FBA15N2PM1DP",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
         "space": "JH11-0106",
@@ -211,9 +185,22 @@
         "err_msg": "",
         "box_total": 7,
         "pack_time": "2026-12-12 13:11:44",
-        "hours": 0.0,
+        "hours": 0.1,
         "owner": "王贝贝",
         "transport": "海运欧洲"
+      },
+      {
+        "code": "FBA261210115",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0105",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 10,
+        "pack_time": "2026-12-12 13:15:40",
+        "hours": 0.0,
+        "owner": "王贝贝",
+        "transport": "海运英国"
       }
     ]
   },
