@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-12 19:06:33",
+  "update_time": "2026-12-12 19:08:38",
   "pack3": {
     "total": 27,
     "over24": 2,
@@ -94,7 +94,7 @@
         "err_msg": "",
         "box_total": 4,
         "pack_time": "2026-12-12 10:53:24",
-        "hours": 8.2,
+        "hours": 8.3,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -120,7 +120,7 @@
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-12 16:04:33",
-        "hours": 3.0,
+        "hours": 3.1,
         "owner": "柯宗磊",
         "transport": "美森美西-海派美西（正班）"
       },
@@ -146,7 +146,7 @@
         "err_msg": "",
         "box_total": 6,
         "pack_time": "2026-12-12 17:47:18",
-        "hours": 1.3,
+        "hours": 1.4,
         "owner": "丁胜玥",
         "transport": "卡航欧洲"
       },
@@ -216,19 +216,6 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "HWC261211066",
-        "platform": "GRL",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-4-48",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 3,
-        "pack_time": "2026-12-12 18:39:15",
-        "hours": 0.5,
-        "owner": "肖琴",
-        "transport": "海运英国"
-      },
-      {
         "code": "HWC261211076",
         "platform": "GRL",
         "warehouse": "FBA中转仓-金华2仓",
@@ -237,7 +224,20 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-12 18:52:42",
-        "hours": 0.2,
+        "hours": 0.3,
+        "owner": "肖琴",
+        "transport": "海运英国"
+      },
+      {
+        "code": "HWC261211063",
+        "platform": "GRL",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0196",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 5,
+        "pack_time": "2026-12-12 18:52:43",
+        "hours": 0.3,
         "owner": "肖琴",
         "transport": "海运英国"
       },
@@ -255,19 +255,6 @@
         "transport": "海运英国"
       },
       {
-        "code": "HWC261211063",
-        "platform": "GRL",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0196",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 5,
-        "pack_time": "2026-12-12 18:52:43",
-        "hours": 0.2,
-        "owner": "肖琴",
-        "transport": "海运英国"
-      },
-      {
         "code": "HWC261211062",
         "platform": "GRL",
         "warehouse": "FBA中转仓-金华2仓",
@@ -279,6 +266,19 @@
         "hours": 0.2,
         "owner": "肖琴",
         "transport": "海运英国"
+      },
+      {
+        "code": "HWC261211059",
+        "platform": "CHUKOUYI",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0201",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 3,
+        "pack_time": "2026-12-12 18:59:26",
+        "hours": 0.2,
+        "owner": "肖琴",
+        "transport": "海运欧洲"
       },
       {
         "code": "FBA15N2QPLMS",
@@ -333,19 +333,6 @@
         "transport": "海运英国"
       },
       {
-        "code": "HWC261211059",
-        "platform": "CHUKOUYI",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0201",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 3,
-        "pack_time": "2026-12-12 18:59:26",
-        "hours": 0.1,
-        "owner": "肖琴",
-        "transport": "海运欧洲"
-      },
-      {
         "code": "HWC261211068",
         "platform": "GRL",
         "warehouse": "FBA中转仓-金华2仓",
@@ -357,6 +344,19 @@
         "hours": 0.0,
         "owner": "肖琴",
         "transport": "海运英国"
+      },
+      {
+        "code": "HWC261211054",
+        "platform": "CHUKOUYI",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0204,JH11-0207",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 23,
+        "pack_time": "2026-12-12 19:08:33",
+        "hours": 0.0,
+        "owner": "肖琴",
+        "transport": "海运欧洲"
       }
     ]
   },
@@ -364,7 +364,7 @@
     "total": 1,
     "over24": 0,
     "over48": 0,
-    "max_hours": 0.0,
+    "max_hours": 0.1,
     "dtb_count": 1,
     "list": [
       {
@@ -376,7 +376,7 @@
         "err_msg": "",
         "box_total": 30,
         "pack_time": "2026-12-12 19:04:35",
-        "hours": 0.0,
+        "hours": 0.1,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       }
