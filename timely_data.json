@@ -1,11 +1,11 @@
 {
-  "update_time": "2026-12-14 21:01:13",
+  "update_time": "2026-12-14 21:03:07",
   "pack3": {
-    "total": 5,
+    "total": 3,
     "over24": 0,
     "over48": 0,
     "max_hours": 0.9,
-    "dtb_count": 3,
+    "dtb_count": 1,
     "list": [
       {
         "code": "HWC261211096",
@@ -34,32 +34,6 @@
         "transport": "海运英国"
       },
       {
-        "code": "FBA15N3086G5",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "DTB-2-69",
-        "is_dtb": true,
-        "err_msg": "",
-        "box_total": 7,
-        "pack_time": "2026-12-14 20:50:34",
-        "hours": 0.2,
-        "owner": "杨雨薇",
-        "transport": "海运英国"
-      },
-      {
-        "code": "HWC261211099",
-        "platform": "BAISHIMY",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "DTB-2-84",
-        "is_dtb": true,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-12-14 20:58:02",
-        "hours": 0.1,
-        "owner": "王贝贝",
-        "transport": "喜运达（海运）"
-      },
-      {
         "code": "HWC261211097",
         "platform": "GOLUCKY",
         "warehouse": "FBA中转仓-金华2仓",
@@ -75,11 +49,11 @@
     ]
   },
   "pack9": {
-    "total": 1,
+    "total": 3,
     "over24": 0,
     "over48": 0,
     "max_hours": 0.0,
-    "dtb_count": 1,
+    "dtb_count": 3,
     "list": [
       {
         "code": "HWC261211100",
@@ -89,10 +63,36 @@
         "is_dtb": true,
         "err_msg": "",
         "box_total": 3,
-        "pack_time": "2026-12-14 21:00:41",
+        "pack_time": "2026-12-14 21:02:46",
         "hours": 0.0,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
+      },
+      {
+        "code": "HWC261211099",
+        "platform": "BAISHIMY",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "DTB-2-84",
+        "is_dtb": true,
+        "err_msg": "",
+        "box_total": 1,
+        "pack_time": "2026-12-14 21:03:06",
+        "hours": 0.0,
+        "owner": "王贝贝",
+        "transport": "喜运达（海运）"
+      },
+      {
+        "code": "FBA15N3086G5",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "DTB-2-69",
+        "is_dtb": true,
+        "err_msg": "",
+        "box_total": 7,
+        "pack_time": "2026-12-14 21:01:56",
+        "hours": 0.0,
+        "owner": "杨雨薇",
+        "transport": "海运英国"
       }
     ]
   }
