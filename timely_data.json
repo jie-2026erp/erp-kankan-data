@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-14 20:48:25",
+  "update_time": "2026-12-14 20:50:14",
   "pack3": {
-    "total": 6,
+    "total": 5,
     "over24": 0,
     "over48": 0,
-    "max_hours": 0.6,
+    "max_hours": 0.7,
     "dtb_count": 0,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "",
         "box_total": 5,
         "pack_time": "2026-12-14 20:10:03",
-        "hours": 0.6,
+        "hours": 0.7,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -29,22 +29,9 @@
         "err_msg": "-ERROR: A box containing standard-size units cannot exceed 63.5x63.5x63.5 cm in size. [boxId: P1 - B2]",
         "box_total": 2,
         "pack_time": "2026-12-14 20:27:31",
-        "hours": 0.3,
+        "hours": 0.4,
         "owner": "肖琴",
         "transport": "海运英国"
-      },
-      {
-        "code": "FBA15N3056K5",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-13-15",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-12-14 20:36:16",
-        "hours": 0.2,
-        "owner": "肖琴",
-        "transport": "海运欧洲"
       },
       {
         "code": "HWC261211102",
@@ -55,9 +42,22 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-14 20:46:51",
-        "hours": 0.0,
+        "hours": 0.1,
         "owner": "王贝贝",
         "transport": "东南亚（陆运）"
+      },
+      {
+        "code": "FBA261211140",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0406",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 9,
+        "pack_time": "2026-12-14 20:47:03",
+        "hours": 0.1,
+        "owner": "杨雨薇",
+        "transport": "海运欧洲"
       },
       {
         "code": "HWC261211088",
@@ -71,19 +71,6 @@
         "hours": 0.0,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
-      },
-      {
-        "code": "FBA261211140",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0406",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 9,
-        "pack_time": "2026-12-14 20:47:03",
-        "hours": 0.0,
-        "owner": "杨雨薇",
-        "transport": "海运欧洲"
       }
     ]
   },
