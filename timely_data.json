@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-14 21:16:02",
+  "update_time": "2026-12-14 21:17:51",
   "pack3": {
     "total": 3,
     "over24": 0,
@@ -42,7 +42,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-14 20:56:23",
-        "hours": 0.3,
+        "hours": 0.4,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       }
@@ -52,7 +52,7 @@
     "total": 3,
     "over24": 0,
     "over48": 0,
-    "max_hours": 0.2,
+    "max_hours": 0.3,
     "dtb_count": 3,
     "list": [
       {
@@ -64,9 +64,22 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-14 21:02:46",
-        "hours": 0.2,
+        "hours": 0.3,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
+      },
+      {
+        "code": "FBA15N3086G5",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "DTB-2-69",
+        "is_dtb": true,
+        "err_msg": "",
+        "box_total": 7,
+        "pack_time": "2026-12-14 21:01:56",
+        "hours": 0.3,
+        "owner": "杨雨薇",
+        "transport": "海运英国"
       },
       {
         "code": "HWC261211099",
@@ -80,19 +93,6 @@
         "hours": 0.2,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
-      },
-      {
-        "code": "FBA15N3086G5",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "DTB-2-69",
-        "is_dtb": true,
-        "err_msg": "",
-        "box_total": 7,
-        "pack_time": "2026-12-14 21:01:56",
-        "hours": 0.2,
-        "owner": "杨雨薇",
-        "transport": "海运英国"
       }
     ]
   }
