@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-14 21:28:59",
+  "update_time": "2026-12-14 21:30:46",
   "pack3": {
     "total": 3,
     "over24": 0,
@@ -29,7 +29,7 @@
         "err_msg": "-ERROR: A box containing standard-size units cannot exceed 63.5x63.5x63.5 cm in size. [boxId: P1 - B2]",
         "box_total": 2,
         "pack_time": "2026-12-14 20:27:31",
-        "hours": 1.0,
+        "hours": 1.1,
         "owner": "肖琴",
         "transport": "海运英国"
       },
@@ -42,7 +42,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-14 20:56:23",
-        "hours": 0.5,
+        "hours": 0.6,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       }
@@ -56,19 +56,6 @@
     "dtb_count": 3,
     "list": [
       {
-        "code": "FBA15N3086G5",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "DTB-2-69",
-        "is_dtb": true,
-        "err_msg": "",
-        "box_total": 7,
-        "pack_time": "2026-12-14 21:01:56",
-        "hours": 0.5,
-        "owner": "杨雨薇",
-        "transport": "海运英国"
-      },
-      {
         "code": "HWC261211100",
         "platform": "GOLUCKY",
         "warehouse": "FBA中转仓-金华2仓",
@@ -77,7 +64,7 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-14 21:02:46",
-        "hours": 0.4,
+        "hours": 0.5,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -90,9 +77,22 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-14 21:03:06",
-        "hours": 0.4,
+        "hours": 0.5,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
+      },
+      {
+        "code": "FBA15N3086G5",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "DTB-2-69",
+        "is_dtb": true,
+        "err_msg": "",
+        "box_total": 7,
+        "pack_time": "2026-12-14 21:01:56",
+        "hours": 0.5,
+        "owner": "杨雨薇",
+        "transport": "海运英国"
       }
     ]
   }
