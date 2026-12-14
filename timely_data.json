@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-14 10:52:34",
+  "update_time": "2026-12-14 10:54:36",
   "pack3": {
-    "total": 19,
+    "total": 18,
     "over24": 7,
     "over48": 0,
-    "max_hours": 41.1,
+    "max_hours": 41.2,
     "dtb_count": 0,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-12 17:44:37",
-        "hours": 41.1,
+        "hours": 41.2,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -42,7 +42,7 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-12 18:14:11",
-        "hours": 40.6,
+        "hours": 40.7,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -55,7 +55,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-12 18:14:57",
-        "hours": 40.6,
+        "hours": 40.7,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -68,7 +68,7 @@
         "err_msg": "",
         "box_total": 9,
         "pack_time": "2026-12-12 18:13:36",
-        "hours": 40.6,
+        "hours": 40.7,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -107,7 +107,7 @@
         "err_msg": "-ERROR: An andon cord has been pulled on your account, please contact seller support for more information. [smsShipmentId: FBA15N0LDX0X]",
         "box_total": 5,
         "pack_time": "2026-12-14 09:20:17",
-        "hours": 1.5,
+        "hours": 1.6,
         "owner": "杨雨薇",
         "transport": "海运欧洲"
       },
@@ -138,19 +138,6 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA15N2TRSDZ",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-01-01-20",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 4,
-        "pack_time": "2026-12-14 10:20:49",
-        "hours": 0.5,
-        "owner": "杨雨薇",
-        "transport": "卡航英国"
-      },
-      {
         "code": "FBA15N2TPYZY",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -177,19 +164,6 @@
         "transport": "海运日本"
       },
       {
-        "code": "FBA15N2TKCDY",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-01-01-14",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 2,
-        "pack_time": "2026-12-14 10:28:55",
-        "hours": 0.4,
-        "owner": "杨雨薇",
-        "transport": "卡航英国"
-      },
-      {
         "code": "FBA15N2TQ2NH",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -203,10 +177,23 @@
         "transport": "海运英国"
       },
       {
-        "code": "FBA261211074",
+        "code": "FBA15GN22GHZ",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "LS-TP-129",
+        "space": "JH11-0279",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 3,
+        "pack_time": "2026-12-14 10:44:19",
+        "hours": 0.2,
+        "owner": "肖琴",
+        "transport": "海运日本"
+      },
+      {
+        "code": "FBA15N2TSQYG",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0265",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 3,
@@ -229,20 +216,7 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA15GN22GHZ",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0279",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 3,
-        "pack_time": "2026-12-14 10:44:19",
-        "hours": 0.1,
-        "owner": "肖琴",
-        "transport": "海运日本"
-      },
-      {
-        "code": "FBA261211087",
+        "code": "FBA15GN22JK6",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
         "space": "JH11-0280",
@@ -253,6 +227,19 @@
         "hours": 0.1,
         "owner": "肖琴",
         "transport": "海运日本"
+      },
+      {
+        "code": "FBA261211096",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0283",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 5,
+        "pack_time": "2026-12-14 10:54:03",
+        "hours": 0.0,
+        "owner": "杨雨薇",
+        "transport": "海运英国"
       }
     ]
   },
