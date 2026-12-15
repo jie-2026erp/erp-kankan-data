@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "update_time": "2026-12-15 11:39:33",
+  "update_time": "2026-12-15 11:42:00",
   "total_boxes": 386,
   "total_users": 2,
   "total_batches": 3,
@@ -28,9 +28,19 @@
       "8": 1
     }
   },
-  "unmarked": [],
-  "unmarked_count": 0,
-  "unmarked_bulk": 0.0,
+  "unmarked": [
+    {
+      "batch_code": "TH26121500305",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "苏恩",
+      "datetime": "2026-12-15 11:41:58",
+      "bulk": 0.3369,
+      "sum_box": "7",
+      "is_write": "未填写"
+    }
+  ],
+  "unmarked_count": 1,
+  "unmarked_bulk": 0.34,
   "partial_list": [],
   "partial_count": 0,
   "week_stat": {
