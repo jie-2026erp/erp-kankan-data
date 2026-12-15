@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "update_time": "2026-12-15 08:12:32",
-  "total_boxes": 7,
-  "total_users": 1,
+  "update_time": "2026-12-15 08:14:57",
+  "total_boxes": 8,
+  "total_users": 2,
   "total_batches": 2,
   "total_marked_bulk": 27.05,
   "by_user": [
@@ -10,9 +10,17 @@
       "name": "朱文亮",
       "boxes": 7,
       "shipments": 5
+    },
+    {
+      "name": "王梦吉",
+      "boxes": 1,
+      "shipments": 1
     }
   ],
   "hourly": {
+    "王梦吉": {
+      "8": 1
+    },
     "朱文亮": {
       "8": 7
     }
@@ -36,24 +44,16 @@
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "喜运达",
       "total_box": 182,
-      "marked_box": 7,
-      "unmarked_box": 175
-    },
-    {
-      "batch_code": "TH26121200304",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "香港麦吧PGS",
-      "total_box": 76,
-      "marked_box": 76,
-      "unmarked_box": 0
+      "marked_box": 8,
+      "unmarked_box": 174
     }
   ],
-  "partial_count": 2,
+  "partial_count": 1,
   "week_stat": {
-    "bulk": 0.0,
-    "boxes": 0,
-    "pcs": 0,
-    "count": 0
+    "bulk": 8.26,
+    "boxes": 76,
+    "pcs": 1035,
+    "count": 1
   },
   "last_week_stat": {
     "bulk": 685.48,
@@ -68,10 +68,10 @@
     "count": 39
   },
   "month_stat": {
-    "bulk": 1244.27,
-    "boxes": 12963,
-    "pcs": 113388,
-    "count": 94
+    "bulk": 1252.53,
+    "boxes": 13039,
+    "pcs": 114423,
+    "count": 95
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -79,7 +79,15 @@
     "pcs": 206537,
     "count": 165
   },
-  "week_by_user": [],
+  "week_by_user": [
+    {
+      "name": "王梦吉",
+      "boxes": 1,
+      "shipments": 1,
+      "hours": 1,
+      "eff": 1
+    }
+  ],
   "last_week_by_user": [
     {
       "name": "朱文亮",
@@ -150,24 +158,24 @@
   "month_by_user": [
     {
       "name": "朱文亮",
-      "boxes": 5370,
-      "shipments": 950,
-      "hours": 55.0,
-      "eff": 98
+      "boxes": 5408,
+      "shipments": 964,
+      "hours": 56.0,
+      "eff": 97
     },
     {
       "name": "汪宗标",
-      "boxes": 4758,
-      "shipments": 715,
-      "hours": 43.0,
-      "eff": 111
+      "boxes": 4795,
+      "shipments": 723,
+      "hours": 44.0,
+      "eff": 109
     },
     {
       "name": "王梦吉",
-      "boxes": 2386,
-      "shipments": 333,
-      "hours": 30.5,
-      "eff": 78
+      "boxes": 2387,
+      "shipments": 334,
+      "hours": 31.5,
+      "eff": 76
     },
     {
       "name": "赵忠军",
