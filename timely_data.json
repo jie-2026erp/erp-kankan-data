@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-15 08:39:07",
+  "update_time": "2026-12-15 08:40:56",
   "pack3": {
     "total": 5,
     "over24": 0,
@@ -47,6 +47,19 @@
         "transport": "喜运达（海运）"
       },
       {
+        "code": "HWC261212001",
+        "platform": "GRL",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0434",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 14,
+        "pack_time": "2026-12-15 08:31:55",
+        "hours": 0.2,
+        "owner": "陈小奇",
+        "transport": "卡航英国"
+      },
+      {
         "code": "FBA15N3246CN",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -58,19 +71,6 @@
         "hours": 0.2,
         "owner": "杨雨薇",
         "transport": "海运英国"
-      },
-      {
-        "code": "HWC261212001",
-        "platform": "GRL",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0434",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 14,
-        "pack_time": "2026-12-15 08:31:55",
-        "hours": 0.1,
-        "owner": "陈小奇",
-        "transport": "卡航英国"
       }
     ]
   },
@@ -78,9 +78,22 @@
     "total": 3,
     "over24": 0,
     "over48": 0,
-    "max_hours": 11.6,
+    "max_hours": 11.7,
     "dtb_count": 3,
     "list": [
+      {
+        "code": "FBA15N3086G5",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "DTB-2-69",
+        "is_dtb": true,
+        "err_msg": "",
+        "box_total": 7,
+        "pack_time": "2026-12-14 21:01:56",
+        "hours": 11.7,
+        "owner": "杨雨薇",
+        "transport": "海运英国"
+      },
       {
         "code": "HWC261211100",
         "platform": "GOLUCKY",
@@ -93,19 +106,6 @@
         "hours": 11.6,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
-      },
-      {
-        "code": "FBA15N3086G5",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "DTB-2-69",
-        "is_dtb": true,
-        "err_msg": "",
-        "box_total": 7,
-        "pack_time": "2026-12-14 21:01:56",
-        "hours": 11.6,
-        "owner": "杨雨薇",
-        "transport": "海运英国"
       },
       {
         "code": "HWC261211099",
