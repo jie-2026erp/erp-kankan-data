@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-15 21:34:45",
+  "update_time": "2026-12-15 21:36:59",
   "pack3": {
     "total": 16,
     "over24": 0,
@@ -107,7 +107,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-15 15:32:37",
-        "hours": 6.0,
+        "hours": 6.1,
         "owner": "吴玉龙",
         "transport": "海运阿联酋"
       },
@@ -133,7 +133,7 @@
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-15 19:44:21",
-        "hours": 1.8,
+        "hours": 1.9,
         "owner": "肖琴",
         "transport": "海运欧洲"
       },
@@ -146,9 +146,22 @@
         "err_msg": "",
         "box_total": 26,
         "pack_time": "2026-12-15 20:26:48",
-        "hours": 1.1,
+        "hours": 1.2,
         "owner": "丁胜玥",
         "transport": "海运英国"
+      },
+      {
+        "code": "FBA15N38R246",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "DTB-2-73",
+        "is_dtb": true,
+        "err_msg": "",
+        "box_total": 6,
+        "pack_time": "2026-12-15 20:38:46",
+        "hours": 1.0,
+        "owner": "肖琴",
+        "transport": "海运欧洲"
       },
       {
         "code": "FBA15N38H3VC",
@@ -164,19 +177,6 @@
         "transport": "海运英国"
       },
       {
-        "code": "FBA15N38R246",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "DTB-2-73",
-        "is_dtb": true,
-        "err_msg": "",
-        "box_total": 6,
-        "pack_time": "2026-12-15 20:38:46",
-        "hours": 0.9,
-        "owner": "肖琴",
-        "transport": "海运欧洲"
-      },
-      {
         "code": "FBA15N38WGM5",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -187,6 +187,19 @@
         "pack_time": "2026-12-15 20:49:25",
         "hours": 0.8,
         "owner": "肖琴",
+        "transport": "海运欧洲"
+      },
+      {
+        "code": "FBA15N38S0SK",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0874",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 5,
+        "pack_time": "2026-12-15 21:02:45",
+        "hours": 0.6,
+        "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
       {
@@ -201,19 +214,6 @@
         "hours": 0.6,
         "owner": "肖琴",
         "transport": "卡航英国"
-      },
-      {
-        "code": "FBA15N38S0SK",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0874",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 5,
-        "pack_time": "2026-12-15 21:02:45",
-        "hours": 0.5,
-        "owner": "丁胜玥",
-        "transport": "海运欧洲"
       }
     ]
   },
