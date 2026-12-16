@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-16 13:31:18",
+  "update_time": "2026-12-16 13:32:49",
   "pack3": {
     "total": 17,
     "over24": 1,
     "over48": 0,
-    "max_hours": 28.1,
+    "max_hours": 28.2,
     "dtb_count": 0,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "There's an input error with the resource 'LC-YYEU-Cleaning Robot'.-ERROR: The Hazmat documentation that was submitted is incomplete.",
         "box_total": 26,
         "pack_time": "2026-12-15 09:23:15",
-        "hours": 28.1,
+        "hours": 28.2,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -154,7 +154,7 @@
         "code": "HWC261214034",
         "platform": "GOLUCKY",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-01-01-11",
+        "space": "6FH-01-01-11,FH-2-19",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 30,
@@ -190,6 +190,19 @@
         "transport": "喜运达（海运）"
       },
       {
+        "code": "HWC261211069",
+        "platform": "GRL",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0811",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 8,
+        "pack_time": "2026-12-16 11:52:49",
+        "hours": 1.7,
+        "owner": "肖琴",
+        "transport": "海运英国"
+      },
+      {
         "code": "HWC261214039",
         "platform": "GOLUCKY",
         "warehouse": "FBA中转仓-金华2仓",
@@ -201,19 +214,6 @@
         "hours": 1.6,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
-      },
-      {
-        "code": "HWC261211069",
-        "platform": "GRL",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0811",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 8,
-        "pack_time": "2026-12-16 11:52:49",
-        "hours": 1.6,
-        "owner": "肖琴",
-        "transport": "海运英国"
       },
       {
         "code": "HWC261214042",
