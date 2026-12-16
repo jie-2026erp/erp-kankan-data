@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-17 05:26:22",
+  "update_time": "2026-12-17 05:26:32",
   "pack3": {
     "total": 67,
     "over24": 1,
@@ -42,7 +42,7 @@
         "err_msg": "There's an input error with the resource 'sh9aab667b-0559-4ce8-adca-e7f938eebe50'.-ERROR: Invalid transportation option ID that either does not belong to provided shipment ID or is not AVAILABLE was passed in. [RESOURCE_ID: sh9aab667b-0559-4ce8-adca-e7f938eebe50, RESOURCE_TYPE: SHIPMENT]",
         "box_total": 14,
         "pack_time": "2026-12-16 16:17:31",
-        "hours": 13.1,
+        "hours": 13.2,
         "owner": "柯宗磊",
         "transport": "美森美西-海派美西（正班）"
       },
@@ -55,7 +55,7 @@
         "err_msg": "",
         "box_total": 5,
         "pack_time": "2026-12-16 16:29:25",
-        "hours": 12.9,
+        "hours": 13.0,
         "owner": "刘启瑞",
         "transport": "慢船海卡（美西）"
       },
@@ -398,6 +398,19 @@
         "transport": "海运英国"
       },
       {
+        "code": "HWC261215072",
+        "platform": "CHUKOUYI",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0701",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 3,
+        "pack_time": "2026-12-16 18:47:27",
+        "hours": 10.7,
+        "owner": "肖琴",
+        "transport": "海运欧洲"
+      },
+      {
         "code": "HWC261215069",
         "platform": "CHUKOUYI",
         "warehouse": "FBA中转仓-金华2仓",
@@ -474,19 +487,6 @@
         "hours": 10.6,
         "owner": "肖琴",
         "transport": "海运英国"
-      },
-      {
-        "code": "HWC261215072",
-        "platform": "CHUKOUYI",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0701",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 3,
-        "pack_time": "2026-12-16 18:47:27",
-        "hours": 10.6,
-        "owner": "肖琴",
-        "transport": "海运欧洲"
       },
       {
         "code": "FBA15N3HT1RY",
