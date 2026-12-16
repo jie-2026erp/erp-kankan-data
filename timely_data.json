@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-16 10:37:36",
+  "update_time": "2026-12-16 10:39:51",
   "pack3": {
     "total": 11,
     "over24": 1,
     "over48": 0,
-    "max_hours": 25.2,
+    "max_hours": 25.3,
     "dtb_count": 0,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "There's an input error with the resource 'LC-YYEU-Cleaning Robot'.-ERROR: The Hazmat documentation that was submitted is incomplete.",
         "box_total": 26,
         "pack_time": "2026-12-15 09:23:15",
-        "hours": 25.2,
+        "hours": 25.3,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -125,6 +125,19 @@
         "transport": "海运英国"
       },
       {
+        "code": "FBA15N3C8H54",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0840",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 6,
+        "pack_time": "2026-12-16 10:28:45",
+        "hours": 0.2,
+        "owner": "王贝贝",
+        "transport": "海运欧洲"
+      },
+      {
         "code": "FBA15N3C8JR5",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -136,19 +149,6 @@
         "hours": 0.2,
         "owner": "丁胜玥",
         "transport": "海运英国"
-      },
-      {
-        "code": "FBA15N3C8H54",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0840",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 6,
-        "pack_time": "2026-12-16 10:28:45",
-        "hours": 0.1,
-        "owner": "王贝贝",
-        "transport": "海运欧洲"
       }
     ]
   },
