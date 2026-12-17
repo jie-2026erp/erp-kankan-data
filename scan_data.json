@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "update_time": "2026-12-17 16:04:45",
+  "update_time": "2026-12-17 16:07:17",
   "total_boxes": 558,
   "total_users": 2,
   "total_batches": 7,
@@ -29,9 +29,19 @@
       "11": 141
     }
   },
-  "unmarked": [],
-  "unmarked_count": 0,
-  "unmarked_bulk": 0.0,
+  "unmarked": [
+    {
+      "batch_code": "TH26121700315",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "宝涵",
+      "datetime": "2026-12-17 16:07:18",
+      "bulk": 0.8111,
+      "sum_box": "5",
+      "is_write": "未填写"
+    }
+  ],
+  "unmarked_count": 1,
+  "unmarked_bulk": 0.81,
   "partial_list": [
     {
       "batch_code": "TH26121700302",
