@@ -1,13 +1,27 @@
 {
-  "total": 0,
-  "success": 0,
+  "total": 1,
+  "success": 1,
   "fail": 0,
-  "rate": 0,
+  "rate": 100,
   "fail_logs": [],
-  "all_logs": [],
-  "shipment_stats": {},
+  "all_logs": [
+    {
+      "时间": "2026-12-17 11:59:48",
+      "文件名": "FBA",
+      "货件号": "FBA15N384WD2",
+      "页码范围": "6页",
+      "状态": "成功",
+      "备注": "表头+PDF 2份"
+    }
+  ],
+  "shipment_stats": {
+    "FBA15N384WD2": {
+      "success": 1,
+      "fail": 0
+    }
+  },
   "print_hourly": {
     "10": 1
   },
-  "update_time": "2026-12-17 11:59:28"
+  "update_time": "2026-12-17 12:00:28"
 }
