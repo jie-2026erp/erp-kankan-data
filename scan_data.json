@@ -1,15 +1,15 @@
 {
   "date": "2026-12-17",
-  "update_time": "2026-12-17 15:09:01",
-  "total_boxes": 504,
+  "update_time": "2026-12-17 15:10:27",
+  "total_boxes": 511,
   "total_users": 2,
-  "total_batches": 6,
-  "total_marked_bulk": 48.68,
+  "total_batches": 7,
+  "total_marked_bulk": 54.22,
   "by_user": [
     {
       "name": "朱文亮",
-      "boxes": 363,
-      "shipments": 88
+      "boxes": 370,
+      "shipments": 90
     },
     {
       "name": "王梦吉",
@@ -21,7 +21,7 @@
     "朱文亮": {
       "14": 135,
       "13": 50,
-      "15": 14,
+      "15": 21,
       "11": 109,
       "10": 55
     },
@@ -34,6 +34,14 @@
   "unmarked_bulk": 0.0,
   "partial_list": [
     {
+      "batch_code": "TH26121700308",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "香港麦吧PGS",
+      "total_box": 54,
+      "marked_box": 7,
+      "unmarked_box": 47
+    },
+    {
       "batch_code": "TH26121700302",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "华贸",
@@ -42,7 +50,7 @@
       "unmarked_box": 3
     }
   ],
-  "partial_count": 1,
+  "partial_count": 2,
   "week_stat": {
     "bulk": 257.76,
     "boxes": 2707,
