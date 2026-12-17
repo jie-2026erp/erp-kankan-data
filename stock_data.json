@@ -1,22 +1,22 @@
 {
-  "update_time": "2026-12-17 10:21:03",
+  "update_time": "2026-12-17 10:23:19",
   "print_boxes": 3488,
   "print_count": 457,
-  "print_today_boxes": 0,
-  "print_today_count": 0,
+  "print_today_boxes": 14,
+  "print_today_count": 1,
   "print_yesterday_boxes": 1027,
   "print_yesterday_count": 129,
   "quote_boxes": 6,
   "quote_count": 1,
-  "confirm_boxes": 178,
-  "confirm_count": 42,
-  "completed_boxes": 382,
-  "completed_count": 103,
+  "confirm_boxes": 60,
+  "confirm_count": 12,
+  "completed_boxes": 500,
+  "completed_count": 133,
   "daily": [
     {
       "date": "2026-12-11",
-      "o_t": 623,
-      "o_b": 4065,
+      "o_t": 622,
+      "o_b": 4051,
       "p_t": 189,
       "p_b": 1096,
       "m_t": 185,
@@ -25,8 +25,8 @@
     },
     {
       "date": "2026-12-12",
-      "o_t": 627,
-      "o_b": 3808,
+      "o_t": 626,
+      "o_b": 3794,
       "p_t": 170,
       "p_b": 1088,
       "m_t": 323,
@@ -35,8 +35,8 @@
     },
     {
       "date": "2026-12-13",
-      "o_t": 474,
-      "o_b": 3112,
+      "o_t": 473,
+      "o_b": 3098,
       "p_t": 7,
       "p_b": 24,
       "m_t": 0,
@@ -45,8 +45,8 @@
     },
     {
       "date": "2026-12-14",
-      "o_t": 481,
-      "o_b": 3136,
+      "o_t": 480,
+      "o_b": 3122,
       "p_t": 158,
       "p_b": 814,
       "m_t": 0,
@@ -55,8 +55,8 @@
     },
     {
       "date": "2026-12-15",
-      "o_t": 639,
-      "o_b": 3950,
+      "o_t": 638,
+      "o_b": 3936,
       "p_t": 144,
       "p_b": 1358,
       "m_t": 184,
@@ -65,8 +65,8 @@
     },
     {
       "date": "2026-12-16",
-      "o_t": 599,
-      "o_b": 3930,
+      "o_t": 598,
+      "o_b": 3916,
       "p_t": 129,
       "p_b": 1027,
       "m_t": 125,
@@ -75,14 +75,16 @@
     },
     {
       "date": "2026-12-17",
-      "o_t": 603,
-      "o_b": 4054,
-      "p_t": 0,
-      "p_b": 0,
+      "o_t": 602,
+      "o_b": 4040,
+      "p_t": 1,
+      "p_b": 14,
       "m_t": 0,
-      "c_t": 103,
-      "c_b": 382
+      "c_t": 133,
+      "c_b": 500
     }
   ],
-  "print_hourly": {}
+  "print_hourly": {
+    "10": 1
+  }
 }
