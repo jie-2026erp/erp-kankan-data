@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-17 18:51:00",
+  "update_time": "2026-12-17 18:53:00",
   "pack3": {
-    "total": 39,
+    "total": 35,
     "over24": 3,
     "over48": 1,
     "max_hours": 57.5,
@@ -42,7 +42,7 @@
         "err_msg": "",
         "box_total": 11,
         "pack_time": "2026-12-16 18:42:40",
-        "hours": 24.1,
+        "hours": 24.2,
         "owner": "丁胜玥",
         "transport": "卡航欧洲"
       },
@@ -68,7 +68,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-17 15:25:18",
-        "hours": 3.4,
+        "hours": 3.5,
         "owner": "杨雨薇",
         "transport": "海运欧洲"
       },
@@ -81,21 +81,8 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-17 15:36:40",
-        "hours": 3.2,
+        "hours": 3.3,
         "owner": "杨雨薇",
-        "transport": "卡航英国"
-      },
-      {
-        "code": "FBA15N3PRX47",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-11-14",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 2,
-        "pack_time": "2026-12-17 16:09:29",
-        "hours": 2.7,
-        "owner": "肖琴",
         "transport": "卡航英国"
       },
       {
@@ -107,22 +94,9 @@
         "err_msg": "-ERROR: A box containing standard-size units cannot exceed 23 kg. [boxId: P1 - B2];-ERROR: A box containing standard-size units cannot exceed 23 kg. [boxId: P1 - B1]",
         "box_total": 5,
         "pack_time": "2026-12-17 16:06:29",
-        "hours": 2.7,
+        "hours": 2.8,
         "owner": "肖琴",
         "transport": "海运英国"
-      },
-      {
-        "code": "FBA15N3Q6N23",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-11-31",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-12-17 16:44:40",
-        "hours": 2.1,
-        "owner": "丁胜玥",
-        "transport": "卡航欧洲"
       },
       {
         "code": "FBA15N3QJY60",
@@ -138,32 +112,6 @@
         "transport": "卡航英国"
       },
       {
-        "code": "FBA15N3RD3FD",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-11-16",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 2,
-        "pack_time": "2026-12-17 17:41:02",
-        "hours": 1.2,
-        "owner": "杨雨薇",
-        "transport": "卡航英国"
-      },
-      {
-        "code": "FBA15N3QXWVB",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-11-15",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 3,
-        "pack_time": "2026-12-17 17:43:39",
-        "hours": 1.1,
-        "owner": "杨雨薇",
-        "transport": "卡航欧洲"
-      },
-      {
         "code": "FBA15N3RCWJV",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -172,7 +120,7 @@
         "err_msg": "",
         "box_total": 5,
         "pack_time": "2026-12-17 17:42:53",
-        "hours": 1.1,
+        "hours": 1.2,
         "owner": "肖琴",
         "transport": "海运英国"
       },
@@ -190,17 +138,17 @@
         "transport": "卡航欧洲"
       },
       {
-        "code": "FBA15N3RBHPG",
+        "code": "FBA15N3QV5RW",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-11-25",
+        "space": "FH-13-21,FH-12-42",
         "is_dtb": false,
         "err_msg": "",
-        "box_total": 3,
-        "pack_time": "2026-12-17 17:49:22",
-        "hours": 1.0,
+        "box_total": 26,
+        "pack_time": "2026-12-17 17:48:31",
+        "hours": 1.1,
         "owner": "丁胜玥",
-        "transport": "卡航欧洲"
+        "transport": "海运欧洲"
       },
       {
         "code": "FBA15N3QXS7Q",
@@ -229,19 +177,6 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA15N3QV5RW",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-13-21,FH-12-42",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 26,
-        "pack_time": "2026-12-17 17:48:31",
-        "hours": 1.0,
-        "owner": "丁胜玥",
-        "transport": "海运欧洲"
-      },
-      {
         "code": "FBA15N3R0QS4",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -266,19 +201,6 @@
         "hours": 0.8,
         "owner": "杨雨薇",
         "transport": "海运欧洲"
-      },
-      {
-        "code": "FBA15N3RCL83",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-11-9",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-12-17 18:00:42",
-        "hours": 0.8,
-        "owner": "杨雨薇",
-        "transport": "卡航英国"
       },
       {
         "code": "FBA15N3R792Q",
@@ -320,6 +242,32 @@
         "transport": "卡航欧洲"
       },
       {
+        "code": "FBA15N3R6VMY",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-11-56",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 7,
+        "pack_time": "2026-12-17 18:12:43",
+        "hours": 0.7,
+        "owner": "肖琴",
+        "transport": "海运欧洲"
+      },
+      {
+        "code": "FBA15N3RGFJ7",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-11-59",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 3,
+        "pack_time": "2026-12-17 18:13:49",
+        "hours": 0.7,
+        "owner": "杨雨薇",
+        "transport": "海运英国"
+      },
+      {
         "code": "FBA15N3R7LRQ",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -333,32 +281,6 @@
         "transport": "卡航欧洲"
       },
       {
-        "code": "FBA15N3R6VMY",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-11-56",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 7,
-        "pack_time": "2026-12-17 18:12:43",
-        "hours": 0.6,
-        "owner": "肖琴",
-        "transport": "海运欧洲"
-      },
-      {
-        "code": "FBA15N3RGFJ7",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-11-59",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 3,
-        "pack_time": "2026-12-17 18:13:49",
-        "hours": 0.6,
-        "owner": "杨雨薇",
-        "transport": "海运英国"
-      },
-      {
         "code": "FBA15N3R75LB",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -367,9 +289,22 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-17 18:12:19",
-        "hours": 0.6,
+        "hours": 0.7,
         "owner": "杨雨薇",
         "transport": "卡航欧洲"
+      },
+      {
+        "code": "FBA15N3RPDV1",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0508",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 1,
+        "pack_time": "2026-12-17 18:18:45",
+        "hours": 0.6,
+        "owner": "肖琴",
+        "transport": "卡航英国"
       },
       {
         "code": "FBA15N3R8HF4",
@@ -385,27 +320,27 @@
         "transport": "卡航英国"
       },
       {
-        "code": "FBA15N3RPDV1",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0508",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-12-17 18:18:45",
-        "hours": 0.5,
-        "owner": "肖琴",
-        "transport": "卡航英国"
-      },
-      {
         "code": "FBA15N3RJWJC",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0505",
+        "space": "FH-13-29",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-17 18:24:40",
+        "hours": 0.5,
+        "owner": "杨雨薇",
+        "transport": "卡航欧洲"
+      },
+      {
+        "code": "FBA261215184",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0535",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 3,
+        "pack_time": "2026-12-17 18:31:47",
         "hours": 0.4,
         "owner": "杨雨薇",
         "transport": "卡航欧洲"
@@ -437,6 +372,19 @@
         "transport": "海运欧洲"
       },
       {
+        "code": "FBA15N3RJ9SP",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0501",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 2,
+        "pack_time": "2026-12-17 18:30:11",
+        "hours": 0.4,
+        "owner": "杨雨薇",
+        "transport": "卡航英国"
+      },
+      {
         "code": "FBA15N3R1SDR",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -463,30 +411,17 @@
         "transport": "快递"
       },
       {
-        "code": "FBA261215184",
+        "code": "FBA261215098",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0535",
+        "space": "JH11-1499",
         "is_dtb": false,
         "err_msg": "",
-        "box_total": 3,
-        "pack_time": "2026-12-17 18:31:47",
-        "hours": 0.3,
-        "owner": "杨雨薇",
-        "transport": "卡航欧洲"
-      },
-      {
-        "code": "FBA15N3RJ9SP",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0501",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 2,
-        "pack_time": "2026-12-17 18:30:11",
-        "hours": 0.3,
-        "owner": "杨雨薇",
-        "transport": "卡航英国"
+        "box_total": 6,
+        "pack_time": "2026-12-17 18:48:49",
+        "hours": 0.1,
+        "owner": "肖琴",
+        "transport": "海运英国"
       },
       {
         "code": "FBA15N3RZXM3",
@@ -502,17 +437,30 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA261215098",
+        "code": "FBA261215114",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1499",
+        "space": "JH11-1496",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 1,
+        "pack_time": "2026-12-17 18:52:18",
+        "hours": 0.0,
+        "owner": "杨雨薇",
+        "transport": "卡航欧洲"
+      },
+      {
+        "code": "FBA261215104",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1497",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 6,
-        "pack_time": "2026-12-17 18:48:49",
+        "pack_time": "2026-12-17 18:51:39",
         "hours": 0.0,
-        "owner": "肖琴",
-        "transport": "海运英国"
+        "owner": "杨雨薇",
+        "transport": "卡航英国"
       }
     ]
   },
