@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-18 20:46:51",
+  "update_time": "2026-12-18 20:47:35",
   "pack3": {
-    "total": 33,
+    "total": 34,
     "over24": 1,
     "over48": 0,
     "max_hours": 26.7,
@@ -112,19 +112,6 @@
         "transport": "海运英国"
       },
       {
-        "code": "HWC261216017",
-        "platform": "BAISHIMY",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-12-68",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 12,
-        "pack_time": "2026-12-18 18:47:19",
-        "hours": 2.0,
-        "owner": "王贝贝",
-        "transport": "喜运达（海运）"
-      },
-      {
         "code": "FBA15N4083NC",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -133,7 +120,7 @@
         "err_msg": "",
         "box_total": 5,
         "pack_time": "2026-12-18 18:44:01",
-        "hours": 2.0,
+        "hours": 2.1,
         "owner": "王贝贝",
         "transport": "海运英国"
       },
@@ -146,9 +133,22 @@
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-18 18:44:02",
-        "hours": 2.0,
+        "hours": 2.1,
         "owner": "王贝贝",
         "transport": "卡航英国"
+      },
+      {
+        "code": "HWC261216017",
+        "platform": "BAISHIMY",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-12-68",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 12,
+        "pack_time": "2026-12-18 18:47:19",
+        "hours": 2.0,
+        "owner": "王贝贝",
+        "transport": "喜运达（海运）"
       },
       {
         "code": "FBA15N40BR8P",
@@ -359,6 +359,19 @@
         "transport": "喜运达（海运）"
       },
       {
+        "code": "FBA15N411QS4",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-15-43",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 2,
+        "pack_time": "2026-12-18 20:26:34",
+        "hours": 0.4,
+        "owner": "杨雨薇",
+        "transport": "海运英国"
+      },
+      {
         "code": "HWC261216031",
         "platform": "BAISHIMY",
         "warehouse": "FBA中转仓-金华2仓",
@@ -382,19 +395,6 @@
         "pack_time": "2026-12-18 20:27:47",
         "hours": 0.3,
         "owner": "肖琴",
-        "transport": "海运英国"
-      },
-      {
-        "code": "FBA15N411QS4",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-15-43",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 2,
-        "pack_time": "2026-12-18 20:26:34",
-        "hours": 0.3,
-        "owner": "杨雨薇",
         "transport": "海运英国"
       },
       {
@@ -435,6 +435,19 @@
         "hours": 0.1,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
+      },
+      {
+        "code": "FBA261215224",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1271",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 2,
+        "pack_time": "2026-12-18 20:46:59",
+        "hours": 0.0,
+        "owner": "肖琴",
+        "transport": "海运欧洲"
       }
     ]
   },
