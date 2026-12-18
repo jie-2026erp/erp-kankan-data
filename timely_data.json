@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-19 07:51:41",
+  "update_time": "2026-12-19 07:53:00",
   "pack3": {
     "total": 12,
     "over24": 1,
@@ -42,7 +42,7 @@
         "err_msg": "There's an input error with the resource 'YP-YYEU-Big Steam White'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.",
         "box_total": 13,
         "pack_time": "2026-12-18 18:01:42",
-        "hours": 13.8,
+        "hours": 13.9,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -125,6 +125,19 @@
         "transport": "喜运达（海运）"
       },
       {
+        "code": "HWC261216034",
+        "platform": "GOLUCKY",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "DTB-2-82",
+        "is_dtb": true,
+        "err_msg": "",
+        "box_total": 1,
+        "pack_time": "2026-12-18 20:48:42",
+        "hours": 11.1,
+        "owner": "王贝贝",
+        "transport": "喜运达（海运）"
+      },
+      {
         "code": "HWC261216024",
         "platform": "BAISHIMY",
         "warehouse": "FBA中转仓-金华2仓",
@@ -149,19 +162,6 @@
         "hours": 11.1,
         "owner": "肖琴",
         "transport": "海运欧洲"
-      },
-      {
-        "code": "HWC261216034",
-        "platform": "GOLUCKY",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "DTB-2-82",
-        "is_dtb": true,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-12-18 20:48:42",
-        "hours": 11.0,
-        "owner": "王贝贝",
-        "transport": "喜运达（海运）"
       }
     ]
   },
