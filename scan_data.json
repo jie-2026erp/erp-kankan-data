@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
-  "update_time": "2026-12-18 18:17:22",
-  "total_boxes": 1167,
+  "update_time": "2026-12-18 18:19:54",
+  "total_boxes": 1196,
   "total_users": 3,
   "total_batches": 10,
   "total_marked_bulk": 135.83,
@@ -13,8 +13,8 @@
     },
     {
       "name": "汪宗标",
-      "boxes": 102,
-      "shipments": 22
+      "boxes": 131,
+      "shipments": 23
     },
     {
       "name": "王梦吉",
@@ -23,6 +23,10 @@
     }
   ],
   "hourly": {
+    "汪宗标": {
+      "18": 81,
+      "17": 50
+    },
     "朱文亮": {
       "15": 132,
       "16": 124,
@@ -32,10 +36,6 @@
       "10": 119,
       "9": 150,
       "8": 110
-    },
-    "汪宗标": {
-      "17": 50,
-      "18": 52
     },
     "王梦吉": {
       "8": 34,
@@ -92,22 +92,13 @@
   ],
   "unmarked_count": 5,
   "unmarked_bulk": 161.14,
-  "partial_list": [
-    {
-      "batch_code": "TH26121800308",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "锦联",
-      "total_box": 79,
-      "marked_box": 59,
-      "unmarked_box": 20
-    }
-  ],
-  "partial_count": 1,
+  "partial_list": [],
+  "partial_count": 0,
   "week_stat": {
-    "bulk": 391.97,
-    "boxes": 4084,
-    "pcs": 39621,
-    "count": 32
+    "bulk": 399.13,
+    "boxes": 4163,
+    "pcs": 40258,
+    "count": 33
   },
   "last_week_stat": {
     "bulk": 685.48,
@@ -122,10 +113,10 @@
     "count": 39
   },
   "month_stat": {
-    "bulk": 1636.24,
-    "boxes": 17047,
-    "pcs": 153009,
-    "count": 126
+    "bulk": 1643.4,
+    "boxes": 17126,
+    "pcs": 153646,
+    "count": 127
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -150,10 +141,10 @@
     },
     {
       "name": "汪宗标",
-      "boxes": 52,
-      "shipments": 13,
+      "boxes": 131,
+      "shipments": 23,
       "hours": 1.5,
-      "eff": 35
+      "eff": 87
     },
     {
       "name": "赵忠军",
@@ -240,10 +231,10 @@
     },
     {
       "name": "汪宗标",
-      "boxes": 4847,
-      "shipments": 736,
+      "boxes": 4926,
+      "shipments": 746,
       "hours": 45.5,
-      "eff": 107
+      "eff": 108
     },
     {
       "name": "王梦吉",
