@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-18 21:06:50",
+  "update_time": "2026-12-18 21:07:35",
   "pack3": {
-    "total": 16,
+    "total": 13,
     "over24": 1,
     "over48": 0,
-    "max_hours": 27.0,
+    "max_hours": 27.1,
     "dtb_count": 8,
     "list": [
       {
@@ -16,7 +16,7 @@
         "err_msg": "-ERROR: A box containing standard-size units cannot exceed 63.5x63.5x63.5 cm in size. [boxId: P1 - B2];-ERROR: A box containing standard-size units cannot exceed 63.5x63.5x63.5 cm in size. [boxId: P1 - B1]",
         "box_total": 2,
         "pack_time": "2026-12-17 18:04:26",
-        "hours": 27.0,
+        "hours": 27.1,
         "owner": "杨雨薇",
         "transport": "海运欧洲"
       },
@@ -29,7 +29,7 @@
         "err_msg": "There's an input error with the resource 'YH-WF-707U-grey'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.;There's an input error with the resource 'YH-WF-swing-black'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.;There's an input error with the resource 'YH-WF-swing-pink'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.;There's an input error with the resource 'YH-WF-707U-pink'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.;There's an input error with the resource 'YH-WF-706-lightgray'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.",
         "box_total": 87,
         "pack_time": "2026-12-18 16:45:56",
-        "hours": 4.3,
+        "hours": 4.4,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -43,19 +43,6 @@
         "box_total": 13,
         "pack_time": "2026-12-18 18:01:42",
         "hours": 3.1,
-        "owner": "王贝贝",
-        "transport": "海运欧洲"
-      },
-      {
-        "code": "FBA15N40C2DW",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-16-91",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 6,
-        "pack_time": "2026-12-18 19:30:53",
-        "hours": 1.6,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -86,30 +73,17 @@
         "transport": "喜运达（海运）"
       },
       {
-        "code": "FBA15N40XPZ3",
+        "code": "FBA15N40C2DW",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-15-47",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 5,
-        "pack_time": "2026-12-18 20:27:47",
-        "hours": 0.7,
-        "owner": "肖琴",
-        "transport": "海运英国"
-      },
-      {
-        "code": "HWC261216031",
-        "platform": "BAISHIMY",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-15-53",
+        "space": "FH-16-91",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 6,
-        "pack_time": "2026-12-18 20:30:23",
-        "hours": 0.6,
+        "pack_time": "2026-12-18 20:26:48",
+        "hours": 0.7,
         "owner": "王贝贝",
-        "transport": "喜运达（海运）"
+        "transport": "海运欧洲"
       },
       {
         "code": "HWC261216033",
@@ -201,19 +175,6 @@
         "hours": 0.3,
         "owner": "肖琴",
         "transport": "海运欧洲"
-      },
-      {
-        "code": "FBA15N40S4KW",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-15-45",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 3,
-        "pack_time": "2026-12-18 21:05:44",
-        "hours": 0.0,
-        "owner": "肖琴",
-        "transport": "海运英国"
       }
     ]
   },
