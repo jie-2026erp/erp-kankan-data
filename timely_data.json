@@ -1,11 +1,11 @@
 {
-  "update_time": "2026-12-18 20:59:47",
+  "update_time": "2026-12-18 21:00:38",
   "pack3": {
     "total": 35,
     "over24": 1,
     "over48": 0,
     "max_hours": 26.9,
-    "dtb_count": 6,
+    "dtb_count": 8,
     "list": [
       {
         "code": "FBA261215166",
@@ -29,7 +29,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-18 15:33:35",
-        "hours": 5.4,
+        "hours": 5.5,
         "owner": "王贝贝",
         "transport": "卡航欧洲"
       },
@@ -255,19 +255,6 @@
         "transport": "喜运达（海运）"
       },
       {
-        "code": "HWC261216029",
-        "platform": "BAISHIMY",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-02-01-12",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 3,
-        "pack_time": "2026-12-18 20:04:58",
-        "hours": 0.9,
-        "owner": "王贝贝",
-        "transport": "喜运达（海运）"
-      },
-      {
         "code": "HWC261216026",
         "platform": "BAISHIMY",
         "warehouse": "FBA中转仓-金华2仓",
@@ -276,6 +263,19 @@
         "err_msg": "",
         "box_total": 8,
         "pack_time": "2026-12-18 20:02:51",
+        "hours": 1.0,
+        "owner": "王贝贝",
+        "transport": "喜运达（海运）"
+      },
+      {
+        "code": "HWC261216029",
+        "platform": "BAISHIMY",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "6FH-02-01-12",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 3,
+        "pack_time": "2026-12-18 20:04:58",
         "hours": 0.9,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
@@ -310,8 +310,8 @@
         "code": "HWC261216032",
         "platform": "GOLUCKY",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1281",
-        "is_dtb": false,
+        "space": "DTB-2-84",
+        "is_dtb": true,
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-18 20:23:07",
@@ -414,8 +414,8 @@
         "code": "HWC261216037",
         "platform": "BAISHIMY",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1267",
-        "is_dtb": false,
+        "space": "DTB-2-87",
+        "is_dtb": true,
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-18 20:48:17",
