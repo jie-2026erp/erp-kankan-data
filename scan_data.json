@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "update_time": "2026-12-19 20:38:07",
+  "update_time": "2026-12-19 20:40:39",
   "total_boxes": 1992,
   "total_users": 3,
   "total_batches": 13,
@@ -53,9 +53,19 @@
       "16": 26
     }
   },
-  "unmarked": [],
-  "unmarked_count": 0,
-  "unmarked_bulk": 0.0,
+  "unmarked": [
+    {
+      "batch_code": "TH26121900310",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "喜运达",
+      "datetime": "2026-12-19 20:40:47",
+      "bulk": 31.9053,
+      "sum_box": "329",
+      "is_write": "已填写"
+    }
+  ],
+  "unmarked_count": 1,
+  "unmarked_bulk": 31.91,
   "partial_list": [
     {
       "batch_code": "TH26121900303",
