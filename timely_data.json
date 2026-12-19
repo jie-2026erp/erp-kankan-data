@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-19 14:49:24",
+  "update_time": "2026-12-19 14:51:50",
   "pack3": {
     "total": 33,
     "over24": 0,
@@ -42,7 +42,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-18 20:48:42",
-        "hours": 18.0,
+        "hours": 18.1,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -185,7 +185,7 @@
         "err_msg": "",
         "box_total": 5,
         "pack_time": "2026-12-19 11:53:29",
-        "hours": 2.9,
+        "hours": 3.0,
         "owner": "袁梦蝶",
         "transport": "美森美西-海派美西（正班）"
       },
@@ -198,7 +198,7 @@
         "err_msg": "",
         "box_total": 21,
         "pack_time": "2026-12-19 12:00:39",
-        "hours": 2.8,
+        "hours": 2.9,
         "owner": "滕明静",
         "transport": "慢船海派（美西）"
       },
@@ -211,7 +211,7 @@
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-19 13:17:24",
-        "hours": 1.5,
+        "hours": 1.6,
         "owner": "滕明静",
         "transport": "慢船海派（美西）"
       },
@@ -224,7 +224,20 @@
         "err_msg": "",
         "box_total": 10,
         "pack_time": "2026-12-19 13:30:23",
-        "hours": 1.3,
+        "hours": 1.4,
+        "owner": "滕明静",
+        "transport": "慢船海派（美西）"
+      },
+      {
+        "code": "FBA261217079",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-5-90",
+        "is_dtb": false,
+        "err_msg": "Empty reply from server",
+        "box_total": 14,
+        "pack_time": "2026-12-19 13:48:12",
+        "hours": 1.1,
         "owner": "滕明静",
         "transport": "慢船海派（美西）"
       },
@@ -255,19 +268,6 @@
         "transport": "慢船海派（美西）"
       },
       {
-        "code": "FBA261217079",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-5-90",
-        "is_dtb": false,
-        "err_msg": "Empty reply from server",
-        "box_total": 14,
-        "pack_time": "2026-12-19 13:48:12",
-        "hours": 1.0,
-        "owner": "滕明静",
-        "transport": "慢船海派（美西）"
-      },
-      {
         "code": "FBA261214001",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -276,7 +276,7 @@
         "err_msg": "",
         "box_total": 4,
         "pack_time": "2026-12-19 13:54:03",
-        "hours": 0.9,
+        "hours": 1.0,
         "owner": "袁梦蝶",
         "transport": "美森美西-海派美西（正班）"
       },
@@ -305,6 +305,19 @@
         "hours": 0.8,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
+      },
+      {
+        "code": "FBA15N42Y4MX",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-5-72",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 2,
+        "pack_time": "2026-12-19 14:10:27",
+        "hours": 0.7,
+        "owner": "杨雨薇",
+        "transport": "海运英国"
       },
       {
         "code": "HWC261216012",
@@ -359,23 +372,10 @@
         "transport": "卡航英国"
       },
       {
-        "code": "FBA15N42Y4MX",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-5-72",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 2,
-        "pack_time": "2026-12-19 14:10:27",
-        "hours": 0.6,
-        "owner": "杨雨薇",
-        "transport": "海运英国"
-      },
-      {
         "code": "FBA261217050",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1148",
+        "space": "FH-5-77",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 20,
@@ -388,7 +388,7 @@
         "code": "FBA261217043",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1144",
+        "space": "FH-5-86",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 25,
@@ -432,7 +432,7 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-19 14:40:54",
-        "hours": 0.1,
+        "hours": 0.2,
         "owner": "杨雨薇",
         "transport": "卡航欧洲"
       }
