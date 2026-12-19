@@ -1,35 +1,44 @@
 {
   "date": "2026-12-19",
-  "update_time": "2026-12-19 10:36:04",
-  "total_boxes": 433,
+  "update_time": "2026-12-19 10:37:38",
+  "total_boxes": 451,
   "total_users": 2,
-  "total_batches": 2,
-  "total_marked_bulk": 57.81,
+  "total_batches": 3,
+  "total_marked_bulk": 58.54,
   "by_user": [
     {
       "name": "朱文亮",
-      "boxes": 356,
-      "shipments": 45
+      "boxes": 366,
+      "shipments": 46
     },
     {
       "name": "王梦吉",
-      "boxes": 77,
-      "shipments": 10
+      "boxes": 85,
+      "shipments": 12
     }
   ],
   "hourly": {
+    "王梦吉": {
+      "10": 12,
+      "8": 56,
+      "9": 17
+    },
     "朱文亮": {
       "9": 146,
       "8": 144,
-      "10": 66
-    },
-    "王梦吉": {
-      "8": 56,
-      "9": 17,
-      "10": 4
+      "10": 76
     }
   },
   "unmarked": [
+    {
+      "batch_code": "TH26121900304",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "正信达",
+      "datetime": "2026-12-19 10:36:59",
+      "bulk": 2.9293,
+      "sum_box": "39",
+      "is_write": "未填写"
+    },
     {
       "batch_code": "TH26121900303",
       "warehouse": "FBA中转仓-金华2仓",
@@ -67,24 +76,24 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 4,
-  "unmarked_bulk": 114.07,
+  "unmarked_count": 5,
+  "unmarked_bulk": 117.0,
   "partial_list": [
     {
       "batch_code": "TH26121800311",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "飞兔",
       "total_box": 53,
-      "marked_box": 20,
-      "unmarked_box": 33
+      "marked_box": 30,
+      "unmarked_box": 23
     }
   ],
   "partial_count": 1,
   "week_stat": {
-    "bulk": 459.63,
-    "boxes": 4825,
-    "pcs": 44227,
-    "count": 35
+    "bulk": 460.37,
+    "boxes": 4833,
+    "pcs": 44295,
+    "count": 36
   },
   "last_week_stat": {
     "bulk": 685.48,
@@ -99,10 +108,10 @@
     "count": 39
   },
   "month_stat": {
-    "bulk": 1703.91,
-    "boxes": 17788,
-    "pcs": 157615,
-    "count": 129
+    "bulk": 1704.64,
+    "boxes": 17796,
+    "pcs": 157683,
+    "count": 130
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -127,8 +136,8 @@
     },
     {
       "name": "王梦吉",
-      "boxes": 366,
-      "shipments": 71,
+      "boxes": 374,
+      "shipments": 73,
       "hours": 10,
       "eff": 37
     },
@@ -224,8 +233,8 @@
     },
     {
       "name": "王梦吉",
-      "boxes": 2752,
-      "shipments": 404,
+      "boxes": 2760,
+      "shipments": 406,
       "hours": 40.5,
       "eff": 68
     },
