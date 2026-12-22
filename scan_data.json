@@ -1,15 +1,15 @@
 {
   "date": "2026-12-22",
-  "update_time": "2026-12-22 17:36:30",
-  "total_boxes": 1415,
+  "update_time": "2026-12-22 17:39:02",
+  "total_boxes": 1425,
   "total_users": 2,
   "total_batches": 6,
   "total_marked_bulk": 209.35,
   "by_user": [
     {
       "name": "赵忠军",
-      "boxes": 827,
-      "shipments": 84
+      "boxes": 837,
+      "shipments": 86
     },
     {
       "name": "朱文亮",
@@ -19,15 +19,15 @@
   ],
   "hourly": {
     "赵忠军": {
+      "16": 171,
+      "17": 18,
       "11": 47,
       "9": 109,
       "8": 43,
       "10": 155,
       "15": 89,
-      "16": 171,
       "14": 121,
-      "13": 84,
-      "17": 8
+      "13": 84
     },
     "朱文亮": {
       "8": 105,
@@ -53,22 +53,13 @@
   ],
   "unmarked_count": 1,
   "unmarked_bulk": 10.21,
-  "partial_list": [
-    {
-      "batch_code": "TH26122200303",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "福州弘丰国际物流",
-      "total_box": 48,
-      "marked_box": 38,
-      "unmarked_box": 10
-    }
-  ],
-  "partial_count": 1,
+  "partial_list": [],
+  "partial_count": 0,
   "week_stat": {
-    "bulk": 330.12,
-    "boxes": 3237,
-    "pcs": 35410,
-    "count": 10
+    "bulk": 333.39,
+    "boxes": 3285,
+    "pcs": 35684,
+    "count": 11
   },
   "last_week_stat": {
     "bulk": 552.67,
@@ -83,10 +74,10 @@
     "count": 57
   },
   "month_stat": {
-    "bulk": 2127.06,
-    "boxes": 22071,
-    "pcs": 202383,
-    "count": 149
+    "bulk": 2130.33,
+    "boxes": 22119,
+    "pcs": 202657,
+    "count": 150
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -104,9 +95,9 @@
     },
     {
       "name": "赵忠军",
-      "boxes": 790,
-      "shipments": 75,
-      "hours": 9,
+      "boxes": 838,
+      "shipments": 87,
+      "hours": 9.5,
       "eff": 88
     },
     {
@@ -201,9 +192,9 @@
     },
     {
       "name": "赵忠军",
-      "boxes": 1431,
-      "shipments": 185,
-      "hours": 17.5,
+      "boxes": 1479,
+      "shipments": 197,
+      "hours": 18.0,
       "eff": 82
     },
     {
