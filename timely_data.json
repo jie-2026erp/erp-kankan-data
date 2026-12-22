@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-22 18:09:59",
+  "update_time": "2026-12-22 18:12:11",
   "pack3": {
-    "total": 37,
+    "total": 38,
     "over24": 9,
     "over48": 3,
     "max_hours": 97.4,
@@ -29,7 +29,7 @@
         "err_msg": "There's an input error with the resource 'YP-YYEU-Big Steam White'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.",
         "box_total": 13,
         "pack_time": "2026-12-18 18:01:42",
-        "hours": 96.1,
+        "hours": 96.2,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -42,7 +42,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-19 11:50:20",
-        "hours": 78.3,
+        "hours": 78.4,
         "owner": "滕明静",
         "transport": "慢船海派（美西）"
       },
@@ -107,7 +107,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-21 11:13:34",
-        "hours": 30.9,
+        "hours": 31.0,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -120,7 +120,7 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-21 15:26:47",
-        "hours": 26.7,
+        "hours": 26.8,
         "owner": "杨芊",
         "transport": "海运罗马尼亚"
       },
@@ -185,7 +185,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-22 15:19:00",
-        "hours": 2.8,
+        "hours": 2.9,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -211,7 +211,7 @@
         "err_msg": "",
         "box_total": 8,
         "pack_time": "2026-12-22 16:25:36",
-        "hours": 1.7,
+        "hours": 1.8,
         "owner": "陈逸潇",
         "transport": "海运欧洲"
       },
@@ -302,9 +302,35 @@
         "err_msg": "",
         "box_total": 9,
         "pack_time": "2026-12-22 17:38:09",
-        "hours": 0.5,
+        "hours": 0.6,
         "owner": "杨雨薇",
         "transport": "海运欧洲"
+      },
+      {
+        "code": "FBA15N4LTSCS",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "6FH-01-01-16",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 6,
+        "pack_time": "2026-12-22 17:44:23",
+        "hours": 0.5,
+        "owner": "陈逸潇",
+        "transport": "卡航欧洲"
+      },
+      {
+        "code": "FBA15N4L9SG7",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "6FH-02-01-25",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 5,
+        "pack_time": "2026-12-22 17:51:03",
+        "hours": 0.4,
+        "owner": "陈逸潇",
+        "transport": "卡航英国"
       },
       {
         "code": "FBA15N4LP0ZR",
@@ -320,6 +346,19 @@
         "transport": "海运欧洲"
       },
       {
+        "code": "FBA15N4LW6L3",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "6FH-02-01-27",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 6,
+        "pack_time": "2026-12-22 17:49:40",
+        "hours": 0.4,
+        "owner": "陈逸潇",
+        "transport": "卡航英国"
+      },
+      {
         "code": "FBA15N4LYLCV",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -328,19 +367,6 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-22 17:47:29",
-        "hours": 0.4,
-        "owner": "陈逸潇",
-        "transport": "卡航欧洲"
-      },
-      {
-        "code": "FBA15N4LTSCS",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-01-01-16",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 6,
-        "pack_time": "2026-12-22 17:44:23",
         "hours": 0.4,
         "owner": "陈逸潇",
         "transport": "卡航欧洲"
@@ -359,30 +385,43 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA15N4L9SG7",
+        "code": "FBA15N4LHG5B",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-02-01-25",
+        "space": "6FH-01-01-41",
         "is_dtb": false,
         "err_msg": "",
-        "box_total": 5,
-        "pack_time": "2026-12-22 17:51:03",
+        "box_total": 2,
+        "pack_time": "2026-12-22 17:56:43",
+        "hours": 0.3,
+        "owner": "陈逸潇",
+        "transport": "卡航欧洲"
+      },
+      {
+        "code": "FBA15N4LHLGW",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "6FH-01-01-39",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 1,
+        "pack_time": "2026-12-22 17:56:44",
         "hours": 0.3,
         "owner": "陈逸潇",
         "transport": "卡航英国"
       },
       {
-        "code": "FBA15N4LW6L3",
+        "code": "FBA15N4LJ206",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-02-01-27",
+        "space": "6FH-01-01-20",
         "is_dtb": false,
         "err_msg": "",
-        "box_total": 6,
-        "pack_time": "2026-12-22 17:49:40",
+        "box_total": 4,
+        "pack_time": "2026-12-22 17:56:44",
         "hours": 0.3,
         "owner": "陈逸潇",
-        "transport": "卡航英国"
+        "transport": "海运英国"
       },
       {
         "code": "FBA15N4LV52C",
@@ -411,46 +450,7 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA15N4LHG5B",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1595",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 2,
-        "pack_time": "2026-12-22 17:56:43",
-        "hours": 0.2,
-        "owner": "陈逸潇",
-        "transport": "卡航欧洲"
-      },
-      {
-        "code": "FBA15N4LHLGW",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-01-01-39",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-12-22 17:56:44",
-        "hours": 0.2,
-        "owner": "陈逸潇",
-        "transport": "卡航英国"
-      },
-      {
-        "code": "FBA15N4LJ206",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "6FH-01-01-20",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 4,
-        "pack_time": "2026-12-22 17:56:44",
-        "hours": 0.2,
-        "owner": "陈逸潇",
-        "transport": "海运英国"
-      },
-      {
-        "code": "FBA261221004",
+        "code": "FBA15N4LPWVN",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
         "space": "JH11-1583",
@@ -458,9 +458,22 @@
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-22 18:07:34",
-        "hours": 0.0,
+        "hours": 0.1,
         "owner": "陈逸潇",
         "transport": "卡航欧洲"
+      },
+      {
+        "code": "FBA15N4M1QS6",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1582",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 2,
+        "pack_time": "2026-12-22 18:08:38",
+        "hours": 0.1,
+        "owner": "陈逸潇",
+        "transport": "海运欧洲"
       },
       {
         "code": "FBA261221001",
@@ -476,17 +489,17 @@
         "transport": "卡航欧洲"
       },
       {
-        "code": "FBA261221002",
+        "code": "FBA261220079",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1582",
+        "space": "JH11-1580",
         "is_dtb": false,
         "err_msg": "",
-        "box_total": 2,
-        "pack_time": "2026-12-22 18:08:38",
+        "box_total": 3,
+        "pack_time": "2026-12-22 18:11:17",
         "hours": 0.0,
         "owner": "陈逸潇",
-        "transport": "海运欧洲"
+        "transport": "海运英国"
       }
     ]
   },
