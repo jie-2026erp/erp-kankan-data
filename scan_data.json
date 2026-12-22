@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "update_time": "2026-12-22 20:05:29",
+  "update_time": "2026-12-22 20:07:58",
   "total_boxes": 1574,
   "total_users": 2,
   "total_batches": 7,
@@ -42,9 +42,19 @@
       "13": 84
     }
   },
-  "unmarked": [],
-  "unmarked_count": 0,
-  "unmarked_bulk": 0.0,
+  "unmarked": [
+    {
+      "batch_code": "TH26122200305",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "满天星",
+      "datetime": "2026-12-22 20:06:55",
+      "bulk": 11.6264,
+      "sum_box": "127",
+      "is_write": "未填写"
+    }
+  ],
+  "unmarked_count": 1,
+  "unmarked_bulk": 11.63,
   "partial_list": [],
   "partial_count": 0,
   "week_stat": {
