@@ -1,10 +1,10 @@
 {
   "date": "2026-12-23",
-  "update_time": "2026-12-23 14:02:42",
-  "total_boxes": 880,
+  "update_time": "2026-12-23 14:05:14",
+  "total_boxes": 898,
   "total_users": 3,
-  "total_batches": 6,
-  "total_marked_bulk": 84.52,
+  "total_batches": 8,
+  "total_marked_bulk": 85.91,
   "by_user": [
     {
       "name": "王梦吉",
@@ -13,20 +13,25 @@
     },
     {
       "name": "朱文亮",
-      "boxes": 377,
-      "shipments": 47
+      "boxes": 393,
+      "shipments": 49
     },
     {
       "name": "单浩",
-      "boxes": 78,
-      "shipments": 9
+      "boxes": 80,
+      "shipments": 10
     }
   ],
   "hourly": {
     "朱文亮": {
+      "14": 16,
       "10": 190,
       "11": 30,
       "13": 157
+    },
+    "单浩": {
+      "14": 2,
+      "13": 78
     },
     "王梦吉": {
       "8": 60,
@@ -34,9 +39,6 @@
       "11": 187,
       "13": 14,
       "9": 68
-    },
-    "单浩": {
-      "13": 78
     }
   },
   "unmarked": [
@@ -100,10 +102,10 @@
   ],
   "partial_count": 1,
   "week_stat": {
-    "bulk": 384.13,
-    "boxes": 3901,
-    "pcs": 39211,
-    "count": 18
+    "bulk": 385.4,
+    "boxes": 3917,
+    "pcs": 39335,
+    "count": 19
   },
   "last_week_stat": {
     "bulk": 552.67,
@@ -118,10 +120,10 @@
     "count": 57
   },
   "month_stat": {
-    "bulk": 2181.07,
-    "boxes": 22735,
-    "pcs": 206184,
-    "count": 157
+    "bulk": 2182.34,
+    "boxes": 22751,
+    "pcs": 206308,
+    "count": 158
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -132,10 +134,10 @@
   "week_by_user": [
     {
       "name": "朱文亮",
-      "boxes": 1881,
-      "shipments": 199,
-      "hours": 20.0,
-      "eff": 94
+      "boxes": 1897,
+      "shipments": 201,
+      "hours": 21.0,
+      "eff": 90
     },
     {
       "name": "赵忠军",
@@ -222,10 +224,10 @@
   "month_by_user": [
     {
       "name": "朱文亮",
-      "boxes": 12166,
-      "shipments": 1899,
-      "hours": 119.5,
-      "eff": 102
+      "boxes": 12182,
+      "shipments": 1901,
+      "hours": 120.5,
+      "eff": 101
     },
     {
       "name": "汪宗标",
