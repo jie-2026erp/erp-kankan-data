@@ -1,12 +1,22 @@
 {
   "date": "2026-12-23",
-  "update_time": "2026-12-23 08:09:48",
-  "total_boxes": 0,
-  "total_users": 0,
-  "total_batches": 0,
-  "total_marked_bulk": 0.0,
-  "by_user": [],
-  "hourly": {},
+  "update_time": "2026-12-23 08:12:20",
+  "total_boxes": 10,
+  "total_users": 1,
+  "total_batches": 1,
+  "total_marked_bulk": 1.35,
+  "by_user": [
+    {
+      "name": "王梦吉",
+      "boxes": 10,
+      "shipments": 1
+    }
+  ],
+  "hourly": {
+    "王梦吉": {
+      "8": 10
+    }
+  },
   "unmarked": [
     {
       "batch_code": "TH26122300302",
