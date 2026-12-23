@@ -1,31 +1,33 @@
 {
   "date": "2026-12-23",
-  "update_time": "2026-12-23 13:06:29",
-  "total_boxes": 631,
+  "update_time": "2026-12-23 13:09:18",
+  "total_boxes": 653,
   "total_users": 2,
-  "total_batches": 5,
-  "total_marked_bulk": 72.89,
+  "total_batches": 6,
+  "total_marked_bulk": 84.52,
   "by_user": [
     {
       "name": "王梦吉",
-      "boxes": 411,
-      "shipments": 51
+      "boxes": 425,
+      "shipments": 52
     },
     {
       "name": "朱文亮",
-      "boxes": 220,
-      "shipments": 20
+      "boxes": 228,
+      "shipments": 22
     }
   ],
   "hourly": {
     "朱文亮": {
       "10": 190,
-      "11": 30
+      "11": 30,
+      "13": 8
     },
     "王梦吉": {
       "8": 60,
       "10": 96,
       "11": 187,
+      "13": 14,
       "9": 68
     }
   },
@@ -92,27 +94,18 @@
       "bulk": 2.3129,
       "sum_box": "29",
       "is_write": "已填写"
-    },
-    {
-      "batch_code": "TH26122200305",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "满天星",
-      "datetime": "2026-12-22 20:06:55",
-      "bulk": 11.6264,
-      "sum_box": "127",
-      "is_write": "已填写"
     }
   ],
-  "unmarked_count": 8,
-  "unmarked_bulk": 54.44,
+  "unmarked_count": 7,
+  "unmarked_bulk": 42.81,
   "partial_list": [
     {
       "batch_code": "TH26122300302",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "华贸",
       "total_box": 497,
-      "marked_box": 494,
-      "unmarked_box": 3
+      "marked_box": 495,
+      "unmarked_box": 2
     },
     {
       "batch_code": "TH26122300301",
@@ -121,9 +114,17 @@
       "total_box": 138,
       "marked_box": 39,
       "unmarked_box": 99
+    },
+    {
+      "batch_code": "TH26122200305",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "满天星",
+      "total_box": 127,
+      "marked_box": 8,
+      "unmarked_box": 119
     }
   ],
-  "partial_count": 2,
+  "partial_count": 3,
   "week_stat": {
     "bulk": 358.92,
     "boxes": 3634,
@@ -277,8 +278,8 @@
   "last_month_by_user": [
     {
       "name": "汪宗标",
-      "boxes": 13337,
-      "shipments": 2019,
+      "boxes": 13419,
+      "shipments": 2032,
       "hours": 112.5,
       "eff": 119
     },
