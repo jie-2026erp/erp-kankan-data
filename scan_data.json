@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "update_time": "2026-12-23 14:00:06",
+  "update_time": "2026-12-23 14:02:42",
   "total_boxes": 880,
   "total_users": 3,
   "total_batches": 6,
@@ -41,30 +41,12 @@
   },
   "unmarked": [
     {
-      "batch_code": "TH26122300307",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "华贸",
-      "datetime": "2026-12-23 11:18:58",
-      "bulk": 1.2728,
-      "sum_box": "16",
-      "is_write": "已填写"
-    },
-    {
       "batch_code": "TH26122300306",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "飞兔",
       "datetime": "2026-12-23 11:16:59",
       "bulk": 0.7972,
       "sum_box": "8",
-      "is_write": "已填写"
-    },
-    {
-      "batch_code": "TH26122300304",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "华贸",
-      "datetime": "2026-12-23 09:11:54",
-      "bulk": 0.1195,
-      "sum_box": "2",
       "is_write": "已填写"
     },
     {
@@ -104,8 +86,8 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 7,
-  "unmarked_bulk": 42.81,
+  "unmarked_count": 5,
+  "unmarked_bulk": 41.42,
   "partial_list": [
     {
       "batch_code": "TH26122300302",
@@ -118,10 +100,10 @@
   ],
   "partial_count": 1,
   "week_stat": {
-    "bulk": 384.01,
-    "boxes": 3899,
-    "pcs": 39171,
-    "count": 17
+    "bulk": 384.13,
+    "boxes": 3901,
+    "pcs": 39211,
+    "count": 18
   },
   "last_week_stat": {
     "bulk": 552.67,
@@ -136,10 +118,10 @@
     "count": 57
   },
   "month_stat": {
-    "bulk": 2180.95,
-    "boxes": 22733,
-    "pcs": 206144,
-    "count": 156
+    "bulk": 2181.07,
+    "boxes": 22735,
+    "pcs": 206184,
+    "count": 157
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -171,10 +153,10 @@
     },
     {
       "name": "单浩",
-      "boxes": 78,
-      "shipments": 9,
-      "hours": 1,
-      "eff": 78
+      "boxes": 80,
+      "shipments": 10,
+      "hours": 2,
+      "eff": 40
     }
   ],
   "last_week_by_user": [
@@ -268,10 +250,10 @@
     },
     {
       "name": "单浩",
-      "boxes": 78,
-      "shipments": 9,
-      "hours": 1,
-      "eff": 78
+      "boxes": 80,
+      "shipments": 10,
+      "hours": 2,
+      "eff": 40
     },
     {
       "name": "郑韩",
