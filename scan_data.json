@@ -1,11 +1,16 @@
 {
   "date": "2026-12-24",
-  "update_time": "2026-12-24 08:20:04",
-  "total_boxes": 3,
-  "total_users": 1,
+  "update_time": "2026-12-24 08:22:40",
+  "total_boxes": 40,
+  "total_users": 2,
   "total_batches": 1,
   "total_marked_bulk": 24.24,
   "by_user": [
+    {
+      "name": "朱文亮",
+      "boxes": 37,
+      "shipments": 1
+    },
     {
       "name": "单浩",
       "boxes": 3,
@@ -15,6 +20,9 @@
   "hourly": {
     "单浩": {
       "8": 3
+    },
+    "朱文亮": {
+      "8": 37
     }
   },
   "unmarked": [
@@ -72,8 +80,8 @@
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "喜运达",
       "total_box": 282,
-      "marked_box": 85,
-      "unmarked_box": 197
+      "marked_box": 97,
+      "unmarked_box": 185
     }
   ],
   "partial_count": 1,
