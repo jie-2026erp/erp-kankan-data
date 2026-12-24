@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "update_time": "2026-12-24 17:16:25",
+  "update_time": "2026-12-24 17:19:01",
   "total_boxes": 1250,
   "total_users": 4,
   "total_batches": 8,
@@ -54,9 +54,19 @@
       "16": 19
     }
   },
-  "unmarked": [],
-  "unmarked_count": 0,
-  "unmarked_bulk": 0.0,
+  "unmarked": [
+    {
+      "batch_code": "TH26122400316",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "皓鹏",
+      "datetime": "2026-12-24 17:19:55",
+      "bulk": 16.3026,
+      "sum_box": "115",
+      "is_write": "未填写"
+    }
+  ],
+  "unmarked_count": 1,
+  "unmarked_bulk": 16.3,
   "partial_list": [
     {
       "batch_code": "TH26122400301",
