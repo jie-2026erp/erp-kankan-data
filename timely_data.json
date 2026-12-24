@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-24 15:35:09",
+  "update_time": "2026-12-24 15:37:16",
   "pack3": {
-    "total": 22,
+    "total": 23,
     "over24": 5,
     "over48": 4,
     "max_hours": 141.6,
@@ -29,7 +29,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-19 11:50:20",
-        "hours": 123.7,
+        "hours": 123.8,
         "owner": "滕明静",
         "transport": "慢船海派（美西）"
       },
@@ -138,6 +138,32 @@
         "transport": "海运欧洲"
       },
       {
+        "code": "HWC261221117",
+        "platform": "BAISHIMY",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-7-47",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 1,
+        "pack_time": "2026-12-24 14:34:11",
+        "hours": 1.1,
+        "owner": "王贝贝",
+        "transport": "东南亚（陆运）"
+      },
+      {
+        "code": "FBA261221181",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-8-37",
+        "is_dtb": false,
+        "err_msg": "There's an input error with the resource 'JN-XJH-005-EU'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.;There's an input error with the resource 'JN-XJH-024-EU'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.;There's an input error with the resource 'JN-XJH-036-EU'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.",
+        "box_total": 35,
+        "pack_time": "2026-12-24 14:38:11",
+        "hours": 1.0,
+        "owner": "王贝贝",
+        "transport": "海运欧洲"
+      },
+      {
         "code": "HWC261221122",
         "platform": "BAISHIMY",
         "warehouse": "FBA中转仓-金华2仓",
@@ -162,32 +188,6 @@
         "hours": 1.0,
         "owner": "王贝贝",
         "transport": "东南亚（陆运）"
-      },
-      {
-        "code": "HWC261221117",
-        "platform": "BAISHIMY",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-7-47",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 1,
-        "pack_time": "2026-12-24 14:34:11",
-        "hours": 1.0,
-        "owner": "王贝贝",
-        "transport": "东南亚（陆运）"
-      },
-      {
-        "code": "FBA261221181",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-8-37",
-        "is_dtb": false,
-        "err_msg": "There's an input error with the resource 'JN-XJH-005-EU'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.;There's an input error with the resource 'JN-XJH-024-EU'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.;There's an input error with the resource 'JN-XJH-036-EU'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.",
-        "box_total": 35,
-        "pack_time": "2026-12-24 14:38:11",
-        "hours": 0.9,
-        "owner": "王贝贝",
-        "transport": "海运欧洲"
       },
       {
         "code": "FBA15N514FCD",
@@ -216,6 +216,19 @@
         "transport": "海运欧洲"
       },
       {
+        "code": "FBA15N50VTT5",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0282",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 10,
+        "pack_time": "2026-12-24 15:14:55",
+        "hours": 0.4,
+        "owner": "王贝贝",
+        "transport": "海运欧洲"
+      },
+      {
         "code": "HWC261218046",
         "platform": "GOLUCKY",
         "warehouse": "FBA中转仓-金华2仓",
@@ -229,19 +242,6 @@
         "transport": "喜运达（海运）"
       },
       {
-        "code": "FBA15N50VTT5",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0282",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 10,
-        "pack_time": "2026-12-24 15:14:55",
-        "hours": 0.3,
-        "owner": "王贝贝",
-        "transport": "海运欧洲"
-      },
-      {
         "code": "FBA15N51D02J",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -251,6 +251,19 @@
         "box_total": 24,
         "pack_time": "2026-12-24 15:20:04",
         "hours": 0.3,
+        "owner": "郝惜",
+        "transport": "海运欧洲"
+      },
+      {
+        "code": "FBA15N51K2Y2",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0278",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 15,
+        "pack_time": "2026-12-24 15:27:31",
+        "hours": 0.2,
         "owner": "郝惜",
         "transport": "海运欧洲"
       },
@@ -268,17 +281,17 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA15N51K2Y2",
+        "code": "FBA261222013",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0278",
+        "space": "JH11-0277",
         "is_dtb": false,
         "err_msg": "",
-        "box_total": 15,
-        "pack_time": "2026-12-24 15:27:31",
-        "hours": 0.1,
-        "owner": "郝惜",
-        "transport": "海运欧洲"
+        "box_total": 4,
+        "pack_time": "2026-12-24 15:36:25",
+        "hours": 0.0,
+        "owner": "金盼",
+        "transport": "海运英国"
       },
       {
         "code": "FBA261222008",
