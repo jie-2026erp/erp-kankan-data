@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-24 18:15:51",
+  "update_time": "2026-12-24 18:17:49",
   "pack3": {
     "total": 24,
     "over24": 5,
     "over48": 4,
-    "max_hours": 144.2,
+    "max_hours": 144.3,
     "dtb_count": 0,
     "list": [
       {
@@ -13,10 +13,10 @@
         "warehouse": "FBA中转仓-金华2仓",
         "space": "FH-12-35",
         "is_dtb": false,
-        "err_msg": "There's an input error with the resource 'YP-YYEU-Big Steam White'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.",
+        "err_msg": "",
         "box_total": 13,
         "pack_time": "2026-12-18 18:01:42",
-        "hours": 144.2,
+        "hours": 144.3,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -29,7 +29,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-19 11:50:20",
-        "hours": 126.4,
+        "hours": 126.5,
         "owner": "滕明静",
         "transport": "慢船海派（美西）"
       },
@@ -81,7 +81,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-24 15:13:32",
-        "hours": 3.0,
+        "hours": 3.1,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -190,6 +190,32 @@
         "transport": "海运英国"
       },
       {
+        "code": "FBA1B2HNCMG9",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-2-10",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 10,
+        "pack_time": "2026-12-24 17:44:04",
+        "hours": 0.6,
+        "owner": "王雪梅",
+        "transport": "美森美西-海派美西（正班）"
+      },
+      {
+        "code": "FBA1B2HNHT49",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-2-10",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 2,
+        "pack_time": "2026-12-24 17:44:04",
+        "hours": 0.6,
+        "owner": "王雪梅",
+        "transport": "美森美西-海派美西（正班）"
+      },
+      {
         "code": "FBA15N52V472",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -227,32 +253,6 @@
         "hours": 0.5,
         "owner": "王贝贝",
         "transport": "海运欧洲"
-      },
-      {
-        "code": "FBA1B2HNCMG9",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-2-10",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 10,
-        "pack_time": "2026-12-24 17:44:04",
-        "hours": 0.5,
-        "owner": "王雪梅",
-        "transport": "美森美西-海派美西（正班）"
-      },
-      {
-        "code": "FBA1B2HNHT49",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-2-10",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 2,
-        "pack_time": "2026-12-24 17:44:04",
-        "hours": 0.5,
-        "owner": "王雪梅",
-        "transport": "美森美西-海派美西（正班）"
       },
       {
         "code": "FBA15N52S3PC",
@@ -315,7 +315,7 @@
         "err_msg": "",
         "box_total": 20,
         "pack_time": "2026-12-24 18:14:20",
-        "hours": 0.0,
+        "hours": 0.1,
         "owner": "王雪梅",
         "transport": "美森美西-海派美西（正班）"
       }
