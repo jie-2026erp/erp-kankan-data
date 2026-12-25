@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-25 10:05:35",
+  "update_time": "2026-12-25 10:07:38",
   "pack3": {
-    "total": 36,
+    "total": 37,
     "over24": 5,
     "over48": 4,
     "max_hours": 160.1,
@@ -94,7 +94,7 @@
         "err_msg": "",
         "box_total": 10,
         "pack_time": "2026-12-24 15:52:19",
-        "hours": 18.2,
+        "hours": 18.3,
         "owner": "郝惜",
         "transport": "海运欧洲"
       },
@@ -276,7 +276,7 @@
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-24 20:38:56",
-        "hours": 13.4,
+        "hours": 13.5,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -302,7 +302,7 @@
         "err_msg": "",
         "box_total": 11,
         "pack_time": "2026-12-24 20:50:55",
-        "hours": 13.2,
+        "hours": 13.3,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -406,9 +406,22 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-25 09:32:48",
-        "hours": 0.5,
+        "hours": 0.6,
         "owner": "王贝贝",
         "transport": "海运欧洲"
+      },
+      {
+        "code": "HWC261222052",
+        "platform": "BAISHIMY",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-2-9,FH-2-7",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 20,
+        "pack_time": "2026-12-25 09:39:54",
+        "hours": 0.5,
+        "owner": "王贝贝",
+        "transport": "喜运达（海运）"
       },
       {
         "code": "HWC261222032",
@@ -432,19 +445,6 @@
         "err_msg": "",
         "box_total": 13,
         "pack_time": "2026-12-25 09:43:47",
-        "hours": 0.4,
-        "owner": "王贝贝",
-        "transport": "喜运达（海运）"
-      },
-      {
-        "code": "HWC261222052",
-        "platform": "BAISHIMY",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0174,JH11-0173",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 20,
-        "pack_time": "2026-12-25 09:39:54",
         "hours": 0.4,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
@@ -474,6 +474,19 @@
         "hours": 0.1,
         "owner": "丁胜玥",
         "transport": "美森美西-海派美西（正班）"
+      },
+      {
+        "code": "FBA261221205",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0168,JH11-0166,JH11-0165",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 37,
+        "pack_time": "2026-12-25 10:05:55",
+        "hours": 0.0,
+        "owner": "郝惜",
+        "transport": "海运欧洲"
       }
     ]
   },
