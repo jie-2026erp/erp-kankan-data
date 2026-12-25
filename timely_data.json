@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-25 09:25:02",
+  "update_time": "2026-12-25 09:27:11",
   "pack3": {
     "total": 30,
     "over24": 5,
@@ -13,7 +13,7 @@
         "warehouse": "FBA中转仓-金华2仓",
         "space": "FH-12-35",
         "is_dtb": false,
-        "err_msg": "There's an input error with the resource 'YP-YYEU-Big Steam White'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.",
+        "err_msg": "",
         "box_total": 13,
         "pack_time": "2026-12-18 18:01:42",
         "hours": 159.4,
@@ -55,7 +55,7 @@
         "err_msg": "",
         "box_total": 40,
         "pack_time": "2026-12-22 10:29:36",
-        "hours": 70.9,
+        "hours": 71.0,
         "owner": "陈逸潇",
         "transport": "海运英国"
       },
@@ -94,7 +94,7 @@
         "err_msg": "",
         "box_total": 10,
         "pack_time": "2026-12-24 15:52:19",
-        "hours": 17.5,
+        "hours": 17.6,
         "owner": "郝惜",
         "transport": "海运欧洲"
       },
@@ -120,7 +120,7 @@
         "err_msg": "",
         "box_total": 65,
         "pack_time": "2026-12-24 18:59:42",
-        "hours": 14.4,
+        "hours": 14.5,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -134,6 +134,19 @@
         "box_total": 2,
         "pack_time": "2026-12-24 19:20:26",
         "hours": 14.1,
+        "owner": "王贝贝",
+        "transport": "喜运达（海运）"
+      },
+      {
+        "code": "HWC261222067",
+        "platform": "BAISHIMY",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-7-75",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 4,
+        "pack_time": "2026-12-24 20:11:42",
+        "hours": 13.3,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -162,19 +175,6 @@
         "hours": 13.2,
         "owner": "王盼盼",
         "transport": "海运欧洲"
-      },
-      {
-        "code": "HWC261222067",
-        "platform": "BAISHIMY",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-7-75",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 4,
-        "pack_time": "2026-12-24 20:11:42",
-        "hours": 13.2,
-        "owner": "王贝贝",
-        "transport": "喜运达（海运）"
       },
       {
         "code": "HWC261222061",
@@ -315,9 +315,22 @@
         "err_msg": "There's an input error with the resource 'YH-HQ-Standing Bathtub - Duck'.-ERROR: One or more items in this shipment cannot be sent. Reconfirm shipment quantities on step 1 to view details on the error in order to activate the confirm button.",
         "box_total": 10,
         "pack_time": "2026-12-24 20:54:11",
-        "hours": 12.5,
+        "hours": 12.6,
         "owner": "王贝贝",
         "transport": "海运欧洲"
+      },
+      {
+        "code": "FBA15N5469QB",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-0181",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 4,
+        "pack_time": "2026-12-25 08:29:35",
+        "hours": 1.0,
+        "owner": "王贝贝",
+        "transport": "海运英国"
       },
       {
         "code": "FBA15N54B5RM",
@@ -331,19 +344,6 @@
         "hours": 1.0,
         "owner": "王贝贝",
         "transport": "海运欧洲"
-      },
-      {
-        "code": "FBA15N5469QB",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-0181",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 4,
-        "pack_time": "2026-12-25 08:29:35",
-        "hours": 0.9,
-        "owner": "王贝贝",
-        "transport": "海运英国"
       },
       {
         "code": "HWC261222028",
@@ -367,7 +367,7 @@
         "err_msg": "",
         "box_total": 5,
         "pack_time": "2026-12-25 09:16:43",
-        "hours": 0.1,
+        "hours": 0.2,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -380,7 +380,7 @@
         "err_msg": "",
         "box_total": 10,
         "pack_time": "2026-12-25 09:16:57",
-        "hours": 0.1,
+        "hours": 0.2,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -393,7 +393,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-25 09:16:47",
-        "hours": 0.1,
+        "hours": 0.2,
         "owner": "丁胜玥",
         "transport": "慢船海卡（美中）"
       }
