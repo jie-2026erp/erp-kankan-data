@@ -1,24 +1,25 @@
 {
   "date": "2026-12-25",
-  "update_time": "2026-12-25 17:40:10",
-  "total_boxes": 716,
+  "update_time": "2026-12-25 17:42:47",
+  "total_boxes": 752,
   "total_users": 2,
-  "total_batches": 6,
-  "total_marked_bulk": 157.65,
+  "total_batches": 7,
+  "total_marked_bulk": 159.24,
   "by_user": [
     {
       "name": "朱文亮",
-      "boxes": 499,
-      "shipments": 58
+      "boxes": 516,
+      "shipments": 59
     },
     {
       "name": "单浩",
-      "boxes": 217,
-      "shipments": 35
+      "boxes": 236,
+      "shipments": 36
     }
   ],
   "hourly": {
     "单浩": {
+      "17": 19,
       "15": 73,
       "14": 80,
       "8": 64
@@ -27,7 +28,7 @@
       "15": 98,
       "14": 78,
       "8": 127,
-      "17": 39,
+      "17": 56,
       "16": 157
     }
   },
@@ -48,15 +49,6 @@
       "datetime": "2026-12-25 15:45:29",
       "bulk": 34.4246,
       "sum_box": "379",
-      "is_write": "已填写"
-    },
-    {
-      "batch_code": "TH26122500311",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "苏恩",
-      "datetime": "2026-12-25 15:11:11",
-      "bulk": 1.5821,
-      "sum_box": "19",
       "is_write": "已填写"
     },
     {
@@ -96,16 +88,16 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 7,
-  "unmarked_bulk": 99.11,
+  "unmarked_count": 6,
+  "unmarked_bulk": 97.53,
   "partial_list": [
     {
       "batch_code": "TH26122500307",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "华贸",
       "total_box": 392,
-      "marked_box": 196,
-      "unmarked_box": 196
+      "marked_box": 213,
+      "unmarked_box": 179
     },
     {
       "batch_code": "TH26122400301",
@@ -118,10 +110,10 @@
   ],
   "partial_count": 2,
   "week_stat": {
-    "bulk": 607.26,
-    "boxes": 6269,
-    "pcs": 63710,
-    "count": 38
+    "bulk": 608.85,
+    "boxes": 6288,
+    "pcs": 63978,
+    "count": 39
   },
   "last_week_stat": {
     "bulk": 552.67,
@@ -136,10 +128,10 @@
     "count": 57
   },
   "month_stat": {
-    "bulk": 2404.2,
-    "boxes": 25103,
-    "pcs": 230683,
-    "count": 177
+    "bulk": 2405.78,
+    "boxes": 25122,
+    "pcs": 230951,
+    "count": 178
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -171,10 +163,10 @@
     },
     {
       "name": "单浩",
-      "boxes": 804,
-      "shipments": 138,
-      "hours": 13.5,
-      "eff": 60
+      "boxes": 823,
+      "shipments": 139,
+      "hours": 14.0,
+      "eff": 59
     }
   ],
   "last_week_by_user": [
