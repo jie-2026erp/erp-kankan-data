@@ -1,15 +1,15 @@
 {
   "date": "2026-12-26",
-  "update_time": "2026-12-26 17:29:00",
-  "total_boxes": 1032,
+  "update_time": "2026-12-26 17:31:37",
+  "total_boxes": 1034,
   "total_users": 2,
-  "total_batches": 12,
-  "total_marked_bulk": 215.83,
+  "total_batches": 13,
+  "total_marked_bulk": 216.01,
   "by_user": [
     {
       "name": "王梦吉",
-      "boxes": 885,
-      "shipments": 148
+      "boxes": 887,
+      "shipments": 149
     },
     {
       "name": "单浩",
@@ -19,6 +19,7 @@
   ],
   "hourly": {
     "王梦吉": {
+      "17": 2,
       "15": 196,
       "14": 181,
       "13": 30,
@@ -32,26 +33,16 @@
       "8": 99
     }
   },
-  "unmarked": [
-    {
-      "batch_code": "TH26122600309",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "香港麦吧PGS",
-      "datetime": "2026-12-26 14:22:19",
-      "bulk": 0.1796,
-      "sum_box": "2",
-      "is_write": "已填写"
-    }
-  ],
-  "unmarked_count": 1,
-  "unmarked_bulk": 0.18,
+  "unmarked": [],
+  "unmarked_count": 0,
+  "unmarked_bulk": 0.0,
   "partial_list": [],
   "partial_count": 0,
   "week_stat": {
-    "bulk": 852.25,
-    "boxes": 8694,
-    "pcs": 85245,
-    "count": 52
+    "bulk": 852.43,
+    "boxes": 8696,
+    "pcs": 85285,
+    "count": 53
   },
   "last_week_stat": {
     "bulk": 552.67,
@@ -66,10 +57,10 @@
     "count": 57
   },
   "month_stat": {
-    "bulk": 2649.18,
-    "boxes": 27528,
-    "pcs": 252218,
-    "count": 191
+    "bulk": 2649.36,
+    "boxes": 27530,
+    "pcs": 252258,
+    "count": 192
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -87,10 +78,10 @@
     },
     {
       "name": "王梦吉",
-      "boxes": 1976,
-      "shipments": 267,
-      "hours": 21.0,
-      "eff": 94
+      "boxes": 1978,
+      "shipments": 268,
+      "hours": 21.5,
+      "eff": 92
     },
     {
       "name": "单浩",
@@ -184,9 +175,9 @@
     },
     {
       "name": "王梦吉",
-      "boxes": 5199,
-      "shipments": 766,
-      "hours": 68.0,
+      "boxes": 5201,
+      "shipments": 767,
+      "hours": 68.5,
       "eff": 76
     },
     {
