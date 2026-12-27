@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "update_time": "2026-12-27 23:58:38",
+  "date": "2026-12-28",
+  "update_time": "2026-12-28 00:01:19",
   "total_boxes": 0,
   "total_users": 0,
   "total_batches": 0,
@@ -13,22 +13,22 @@
   "partial_list": [],
   "partial_count": 0,
   "week_stat": {
+    "bulk": 0.0,
+    "boxes": 0,
+    "pcs": 0,
+    "count": 0
+  },
+  "last_week_stat": {
     "bulk": 852.43,
     "boxes": 8696,
     "pcs": 85285,
     "count": 53
   },
-  "last_week_stat": {
+  "prev_week_stat": {
     "bulk": 552.67,
     "boxes": 5871,
     "pcs": 53585,
     "count": 45
-  },
-  "prev_week_stat": {
-    "bulk": 685.48,
-    "boxes": 7137,
-    "pcs": 73881,
-    "count": 57
   },
   "month_stat": {
     "bulk": 2649.36,
@@ -42,7 +42,8 @@
     "pcs": 206537,
     "count": 165
   },
-  "week_by_user": [
+  "week_by_user": [],
+  "last_week_by_user": [
     {
       "name": "朱文亮",
       "boxes": 3912,
@@ -79,7 +80,7 @@
       "eff": 19
     }
   ],
-  "last_week_by_user": [
+  "prev_week_by_user": [
     {
       "name": "朱文亮",
       "boxes": 4711,
@@ -107,36 +108,6 @@
       "shipments": 34,
       "hours": 3,
       "eff": 74
-    }
-  ],
-  "prev_week_by_user": [
-    {
-      "name": "朱文亮",
-      "boxes": 4283,
-      "shipments": 731,
-      "hours": 40.0,
-      "eff": 107
-    },
-    {
-      "name": "王梦吉",
-      "boxes": 1328,
-      "shipments": 227,
-      "hours": 19.0,
-      "eff": 70
-    },
-    {
-      "name": "汪宗标",
-      "boxes": 1100,
-      "shipments": 166,
-      "hours": 10.5,
-      "eff": 105
-    },
-    {
-      "name": "赵忠军",
-      "boxes": 414,
-      "shipments": 75,
-      "hours": 4.5,
-      "eff": 92
     }
   ],
   "month_by_user": [
