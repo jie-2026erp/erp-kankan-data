@@ -1,15 +1,25 @@
 {
   "date": "2026-12-28",
-  "update_time": "2026-12-28 14:29:40",
+  "update_time": "2026-12-28 14:32:16",
   "total_boxes": 0,
   "total_users": 0,
   "total_batches": 0,
   "total_marked_bulk": 0.0,
   "by_user": [],
   "hourly": {},
-  "unmarked": [],
-  "unmarked_count": 0,
-  "unmarked_bulk": 0.0,
+  "unmarked": [
+    {
+      "batch_code": "TH26122800304",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "美巡",
+      "datetime": "2026-12-28 14:30:39",
+      "bulk": 27.9381,
+      "sum_box": "321",
+      "is_write": "未填写"
+    }
+  ],
+  "unmarked_count": 1,
+  "unmarked_bulk": 27.94,
   "partial_list": [],
   "partial_count": 0,
   "week_stat": {
