@@ -1,25 +1,26 @@
 {
   "date": "2026-12-28",
-  "update_time": "2026-12-28 17:59:39",
-  "total_boxes": 555,
+  "update_time": "2026-12-28 18:02:37",
+  "total_boxes": 593,
   "total_users": 2,
   "total_batches": 7,
   "total_marked_bulk": 80.49,
   "by_user": [
     {
       "name": "王梦吉",
-      "boxes": 331,
-      "shipments": 50
+      "boxes": 368,
+      "shipments": 51
     },
     {
       "name": "单浩",
-      "boxes": 224,
-      "shipments": 37
+      "boxes": 225,
+      "shipments": 38
     }
   ],
   "hourly": {
     "单浩": {
       "17": 36,
+      "18": 1,
       "15": 165,
       "14": 23
     },
@@ -27,7 +28,8 @@
       "17": 73,
       "15": 227,
       "14": 22,
-      "16": 9
+      "16": 9,
+      "18": 37
     }
   },
   "unmarked": [
@@ -103,24 +105,16 @@
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "喜运达",
       "total_box": 387,
-      "marked_box": 66,
-      "unmarked_box": 321
-    },
-    {
-      "batch_code": "TH26122800311",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "宝涵",
-      "total_box": 4,
-      "marked_box": 3,
-      "unmarked_box": 1
+      "marked_box": 78,
+      "unmarked_box": 309
     }
   ],
-  "partial_count": 2,
+  "partial_count": 1,
   "week_stat": {
-    "bulk": 44.91,
-    "boxes": 511,
-    "pcs": 3675,
-    "count": 5
+    "bulk": 45.2,
+    "boxes": 515,
+    "pcs": 3825,
+    "count": 6
   },
   "last_week_stat": {
     "bulk": 852.43,
@@ -135,10 +129,10 @@
     "count": 45
   },
   "month_stat": {
-    "bulk": 2694.28,
-    "boxes": 28041,
-    "pcs": 255933,
-    "count": 197
+    "bulk": 2694.56,
+    "boxes": 28045,
+    "pcs": 256083,
+    "count": 198
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -156,10 +150,10 @@
     },
     {
       "name": "单浩",
-      "boxes": 221,
-      "shipments": 34,
-      "hours": 2.5,
-      "eff": 88
+      "boxes": 225,
+      "shipments": 38,
+      "hours": 3.5,
+      "eff": 64
     }
   ],
   "last_week_by_user": [
@@ -253,10 +247,10 @@
     },
     {
       "name": "单浩",
-      "boxes": 1624,
-      "shipments": 248,
-      "hours": 23.5,
-      "eff": 69
+      "boxes": 1628,
+      "shipments": 252,
+      "hours": 24.5,
+      "eff": 66
     },
     {
       "name": "赵忠军",
