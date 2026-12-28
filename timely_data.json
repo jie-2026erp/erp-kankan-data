@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-28 17:54:14",
+  "update_time": "2026-12-28 17:56:46",
   "pack3": {
     "total": 37,
     "over24": 8,
@@ -29,7 +29,7 @@
         "err_msg": "",
         "box_total": 40,
         "pack_time": "2026-12-22 10:29:36",
-        "hours": 151.4,
+        "hours": 151.5,
         "owner": "陈逸潇",
         "transport": "海运英国"
       },
@@ -55,7 +55,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-25 09:16:47",
-        "hours": 80.6,
+        "hours": 80.7,
         "owner": "丁胜玥",
         "transport": "慢船海卡（美中）"
       },
@@ -81,7 +81,7 @@
         "err_msg": "",
         "box_total": 4,
         "pack_time": "2026-12-26 11:46:54",
-        "hours": 54.1,
+        "hours": 54.2,
         "owner": "欧阳子航",
         "transport": "美森美西-海卡美西（正班）"
       },
@@ -94,7 +94,7 @@
         "err_msg": "-ERROR: A box containing standard-size units cannot exceed 63.5x63.5x63.5 cm in size. [boxId: P1 - B5];-ERROR: A box containing standard-size units cannot exceed 63.5x63.5x63.5 cm in size. [boxId: P1 - B4];-ERROR: A box containing standard-size units cannot exceed 63.5x63.5x63.5 cm in size. [boxId: P1 - B3];-ERROR: A box containing standard-size units cannot exceed 63.5x63.5x63.5 cm in size. [boxId: P1 - B2];-ERROR: A box containing standard-size units cannot exceed 63.5x63.5x63.5 cm in size. [boxId: P1 - B1]",
         "box_total": 5,
         "pack_time": "2026-12-27 11:28:52",
-        "hours": 30.4,
+        "hours": 30.5,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -120,7 +120,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-28 10:17:37",
-        "hours": 7.6,
+        "hours": 7.7,
         "owner": "丁胜玥",
         "transport": "卡航欧洲"
       },
@@ -159,7 +159,7 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-28 13:15:29",
-        "hours": 4.6,
+        "hours": 4.7,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -224,7 +224,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-28 15:10:06",
-        "hours": 2.7,
+        "hours": 2.8,
         "owner": "吴玉龙",
         "transport": "海运沙特"
       },
@@ -268,6 +268,19 @@
         "transport": "海运欧洲"
       },
       {
+        "code": "FBA1B2ZS1W1T",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-5-53",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 8,
+        "pack_time": "2026-12-28 16:04:07",
+        "hours": 1.9,
+        "owner": "柯宗磊",
+        "transport": "美森美西-海派美西（正班）"
+      },
+      {
         "code": "FBA15N5JC7DH",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -292,19 +305,6 @@
         "hours": 1.8,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
-      },
-      {
-        "code": "FBA1B2ZS1W1T",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-5-53",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 8,
-        "pack_time": "2026-12-28 16:04:07",
-        "hours": 1.8,
-        "owner": "柯宗磊",
-        "transport": "美森美西-海派美西（正班）"
       },
       {
         "code": "FBA15GNWHHDG",
@@ -341,9 +341,35 @@
         "err_msg": "",
         "box_total": 12,
         "pack_time": "2026-12-28 16:34:37",
-        "hours": 1.3,
+        "hours": 1.4,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
+      },
+      {
+        "code": "FBA15GNW01Q3",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-6-79",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 4,
+        "pack_time": "2026-12-28 16:46:50",
+        "hours": 1.2,
+        "owner": "丁胜玥",
+        "transport": "海运日本"
+      },
+      {
+        "code": "FBA15GNWG1NC",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-3-66",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 5,
+        "pack_time": "2026-12-28 16:45:23",
+        "hours": 1.2,
+        "owner": "丁胜玥",
+        "transport": "海运日本"
       },
       {
         "code": "FBA15GNW3B58",
@@ -368,32 +394,6 @@
         "box_total": 1,
         "pack_time": "2026-12-28 16:42:17",
         "hours": 1.2,
-        "owner": "丁胜玥",
-        "transport": "海运日本"
-      },
-      {
-        "code": "FBA15GNW01Q3",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-6-79",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 4,
-        "pack_time": "2026-12-28 16:46:50",
-        "hours": 1.1,
-        "owner": "丁胜玥",
-        "transport": "海运日本"
-      },
-      {
-        "code": "FBA15GNWG1NC",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-3-66",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 5,
-        "pack_time": "2026-12-28 16:45:23",
-        "hours": 1.1,
         "owner": "丁胜玥",
         "transport": "海运日本"
       },
@@ -440,7 +440,7 @@
         "code": "FBA15N5KGC5G",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1282",
+        "space": "FH-5-90",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 12,
@@ -458,7 +458,7 @@
         "err_msg": "",
         "box_total": 12,
         "pack_time": "2026-12-28 16:59:29",
-        "hours": 0.9,
+        "hours": 1.0,
         "owner": "丁胜玥",
         "transport": "卡航欧洲"
       },
@@ -471,12 +471,12 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-28 17:47:24",
-        "hours": 0.1,
+        "hours": 0.2,
         "owner": "丁胜玥",
         "transport": "海运英国"
       },
       {
-        "code": "FBA261224093",
+        "code": "FBA15N5KQ09F",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
         "space": "JH11-1278,JH11-1277,JH11-1276,JH11-1275",
@@ -484,7 +484,7 @@
         "err_msg": "",
         "box_total": 52,
         "pack_time": "2026-12-28 17:51:51",
-        "hours": 0.0,
+        "hours": 0.1,
         "owner": "乐细萌",
         "transport": "海运欧洲"
       }
