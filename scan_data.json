@@ -1,20 +1,28 @@
 {
   "date": "2026-12-28",
-  "update_time": "2026-12-28 14:52:58",
-  "total_boxes": 10,
-  "total_users": 1,
+  "update_time": "2026-12-28 14:55:32",
+  "total_boxes": 17,
+  "total_users": 2,
   "total_batches": 1,
   "total_marked_bulk": 27.94,
   "by_user": [
     {
       "name": "单浩",
-      "boxes": 10,
+      "boxes": 13,
+      "shipments": 2
+    },
+    {
+      "name": "王梦吉",
+      "boxes": 4,
       "shipments": 1
     }
   ],
   "hourly": {
     "单浩": {
-      "14": 10
+      "14": 13
+    },
+    "王梦吉": {
+      "14": 4
     }
   },
   "unmarked": [
@@ -36,8 +44,8 @@
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "美巡",
       "total_box": 321,
-      "marked_box": 10,
-      "unmarked_box": 311
+      "marked_box": 17,
+      "unmarked_box": 304
     }
   ],
   "partial_count": 1,
