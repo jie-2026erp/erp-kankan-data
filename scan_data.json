@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "update_time": "2026-12-29 16:21:40",
-  "total_boxes": 843,
+  "update_time": "2026-12-29 16:24:26",
+  "total_boxes": 844,
   "total_users": 3,
-  "total_batches": 9,
-  "total_marked_bulk": 106.23,
+  "total_batches": 10,
+  "total_marked_bulk": 106.28,
   "by_user": [
     {
       "name": "王梦吉",
@@ -13,8 +13,8 @@
     },
     {
       "name": "单浩",
-      "boxes": 223,
-      "shipments": 29
+      "boxes": 224,
+      "shipments": 30
     },
     {
       "name": "郑韩",
@@ -23,6 +23,12 @@
     }
   ],
   "hourly": {
+    "单浩": {
+      "16": 1,
+      "9": 24,
+      "8": 169,
+      "11": 30
+    },
     "王梦吉": {
       "15": 38,
       "14": 30,
@@ -31,11 +37,6 @@
       "16": 65,
       "8": 166,
       "11": 164
-    },
-    "单浩": {
-      "9": 24,
-      "8": 169,
-      "11": 30
     },
     "郑韩": {
       "9": 3,
@@ -53,15 +54,6 @@
       "is_write": "未填写"
     },
     {
-      "batch_code": "TH26122900308",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "苏恩",
-      "datetime": "2026-12-29 15:17:11",
-      "bulk": 0.047,
-      "sum_box": "1",
-      "is_write": "已填写"
-    },
-    {
       "batch_code": "TH26122900305",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "翼速",
@@ -71,15 +63,15 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 3,
-  "unmarked_bulk": 0.98,
+  "unmarked_count": 2,
+  "unmarked_bulk": 0.93,
   "partial_list": [],
   "partial_count": 0,
   "week_stat": {
-    "bulk": 201.66,
-    "boxes": 2338,
-    "pcs": 21887,
-    "count": 17
+    "bulk": 201.7,
+    "boxes": 2339,
+    "pcs": 21932,
+    "count": 18
   },
   "last_week_stat": {
     "bulk": 852.43,
@@ -94,10 +86,10 @@
     "count": 45
   },
   "month_stat": {
-    "bulk": 2851.02,
-    "boxes": 29868,
-    "pcs": 274145,
-    "count": 209
+    "bulk": 2851.07,
+    "boxes": 29869,
+    "pcs": 274190,
+    "count": 210
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -115,10 +107,10 @@
     },
     {
       "name": "单浩",
-      "boxes": 667,
-      "shipments": 104,
-      "hours": 8.5,
-      "eff": 78
+      "boxes": 668,
+      "shipments": 105,
+      "hours": 9.5,
+      "eff": 70
     },
     {
       "name": "郑韩",
