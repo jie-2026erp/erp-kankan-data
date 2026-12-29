@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "update_time": "2026-12-29 18:32:58",
-  "total_boxes": 1093,
+  "update_time": "2026-12-29 18:35:36",
+  "total_boxes": 1143,
   "total_users": 3,
   "total_batches": 14,
   "total_marked_bulk": 175.04,
@@ -13,8 +13,8 @@
     },
     {
       "name": "单浩",
-      "boxes": 315,
-      "shipments": 53
+      "boxes": 365,
+      "shipments": 54
     },
     {
       "name": "郑韩",
@@ -39,7 +39,7 @@
       "9": 24,
       "8": 169,
       "11": 30,
-      "18": 41,
+      "18": 91,
       "17": 50
     },
     "郑韩": {
@@ -48,6 +48,15 @@
     }
   },
   "unmarked": [
+    {
+      "batch_code": "TH26122900317",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "锦联",
+      "datetime": "2026-12-29 18:35:06",
+      "bulk": 2.095,
+      "sum_box": "20",
+      "is_write": "未填写"
+    },
     {
       "batch_code": "TH26122900316",
       "warehouse": "FBA中转仓-金华2仓",
@@ -76,16 +85,16 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 3,
-  "unmarked_bulk": 37.14,
+  "unmarked_count": 4,
+  "unmarked_bulk": 39.24,
   "partial_list": [
     {
       "batch_code": "TH26122900313",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "华贸",
       "total_box": 292,
-      "marked_box": 69,
-      "unmarked_box": 223
+      "marked_box": 86,
+      "unmarked_box": 206
     },
     {
       "batch_code": "TH26122900311",
