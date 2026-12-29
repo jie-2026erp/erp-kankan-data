@@ -1,6 +1,6 @@
 {
-  "total": 3,
-  "success": 3,
+  "total": 4,
+  "success": 4,
   "fail": 0,
   "rate": 100,
   "fail_logs": [],
@@ -28,6 +28,14 @@
       "页码范围": "2页",
       "状态": "成功",
       "备注": "eMAG 纸路: 表头1 + 箱号.pdf×1+HWC 条码×2+地址贴×2+FBE 店名贴×2+Aviz 发货单×2"
+    },
+    {
+      "时间": "2026-12-29 14:32:58",
+      "文件名": "eMAG",
+      "货件号": "HWC261225001",
+      "页码范围": "2页",
+      "状态": "成功",
+      "备注": "eMAG 纸路: 表头1 + 箱号.pdf×1+HWC 条码×2+地址贴×2+FBE 店名贴×2+Aviz 发货单×2"
     }
   ],
   "shipment_stats": {
@@ -40,6 +48,10 @@
       "fail": 0
     },
     "HWC261224004": {
+      "success": 1,
+      "fail": 0
+    },
+    "HWC261225001": {
       "success": 1,
       "fail": 0
     }
@@ -60,5 +72,5 @@
   "print_today_count": 104,
   "print_today_boxes": 798,
   "print_stats_ok": true,
-  "update_time": "2026-12-29 14:32:31"
+  "update_time": "2026-12-29 14:33:26"
 }
