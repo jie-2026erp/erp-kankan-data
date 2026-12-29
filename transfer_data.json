@@ -1,16 +1,16 @@
 {
-  "update_time": "2026-12-29 16:44:25",
-  "total_dup_spaces": 2,
-  "total_boxes": 18,
+  "update_time": "2026-12-29 16:46:10",
+  "total_dup_spaces": 4,
+  "total_boxes": 42,
   "max_dup": 2,
-  "space_count": 2,
+  "space_count": 4,
   "print_hourly": {
     "15": 1,
-    "13": 1,
-    "14": 25,
-    "11": 34,
-    "10": 23,
-    "09": 1,
+    "13": 2,
+    "14": 26,
+    "11": 35,
+    "10": 26,
+    "09": 2,
     "16": 1
   },
   "list": [
@@ -75,6 +75,70 @@
           "err_msg": "",
           "box_total": 3,
           "creater": "丁胜玥"
+        }
+      ]
+    },
+    {
+      "space": "FH-3-82",
+      "count": 2,
+      "total_boxes": 7,
+      "codes": [
+        "FBA1B2ZTKL08",
+        "FBA1B2ZVD7LH"
+      ],
+      "transports": [
+        "FBA"
+      ],
+      "items": [
+        {
+          "code": "FBA1B2ZTKL08",
+          "platform": "FBA",
+          "warehouse": "FBA中转仓-金华2仓",
+          "space": "FH-3-82",
+          "err_msg": "",
+          "box_total": 5,
+          "creater": "何子怡"
+        },
+        {
+          "code": "FBA1B2ZVD7LH",
+          "platform": "FBA",
+          "warehouse": "FBA中转仓-金华2仓",
+          "space": "FH-3-82",
+          "err_msg": "",
+          "box_total": 2,
+          "creater": "何子怡"
+        }
+      ]
+    },
+    {
+      "space": "FH-4-76,FH-4-78",
+      "count": 2,
+      "total_boxes": 17,
+      "codes": [
+        "FBA1B32HZ2VD",
+        "FBA1B32JC7KG"
+      ],
+      "transports": [
+        "FBA"
+      ],
+      "items": [
+        {
+          "code": "FBA1B32HZ2VD",
+          "platform": "FBA",
+          "warehouse": "FBA中转仓-金华2仓",
+          "space": "FH-4-76,FH-4-78",
+          "err_msg": "",
+          "box_total": 9,
+          "creater": "王雪梅"
+        },
+        {
+          "code": "FBA1B32JC7KG",
+          "platform": "FBA",
+          "warehouse": "FBA中转仓-金华2仓",
+          "space": "FH-4-76,FH-4-78",
+          "err_msg": "",
+          "box_total": 8,
+          "creater": "王雪梅"
         }
       ]
     }
