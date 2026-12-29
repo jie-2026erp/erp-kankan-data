@@ -1,20 +1,20 @@
 {
   "date": "2026-12-29",
-  "update_time": "2026-12-29 18:17:04",
-  "total_boxes": 1036,
+  "update_time": "2026-12-29 18:19:41",
+  "total_boxes": 1053,
   "total_users": 3,
-  "total_batches": 12,
-  "total_marked_bulk": 124.45,
+  "total_batches": 13,
+  "total_marked_bulk": 150.91,
   "by_user": [
     {
       "name": "王梦吉",
-      "boxes": 731,
-      "shipments": 130
+      "boxes": 741,
+      "shipments": 133
     },
     {
       "name": "单浩",
-      "boxes": 299,
-      "shipments": 49
+      "boxes": 306,
+      "shipments": 51
     },
     {
       "name": "郑韩",
@@ -31,15 +31,15 @@
       "10": 71,
       "8": 166,
       "11": 164,
-      "17": 85,
-      "18": 22
+      "18": 32,
+      "17": 85
     },
     "单浩": {
       "16": 1,
       "9": 24,
       "8": 169,
       "11": 30,
-      "18": 25,
+      "18": 32,
       "17": 50
     },
     "郑韩": {
@@ -67,15 +67,6 @@
       "is_write": "已填写"
     },
     {
-      "batch_code": "TH26122900311",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "华贸",
-      "datetime": "2026-12-29 16:38:53",
-      "bulk": 26.4575,
-      "sum_box": "305",
-      "is_write": "已填写"
-    },
-    {
       "batch_code": "TH26122900305",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "翼速",
@@ -85,9 +76,17 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 4,
-  "unmarked_bulk": 82.4,
+  "unmarked_count": 3,
+  "unmarked_bulk": 55.94,
   "partial_list": [
+    {
+      "batch_code": "TH26122900311",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "华贸",
+      "total_box": 305,
+      "marked_box": 17,
+      "unmarked_box": 288
+    },
     {
       "batch_code": "TH26122900310",
       "warehouse": "FBA中转仓-金华2仓",
@@ -97,7 +96,7 @@
       "unmarked_box": 1
     }
   ],
-  "partial_count": 1,
+  "partial_count": 2,
   "week_stat": {
     "bulk": 202.38,
     "boxes": 2349,
