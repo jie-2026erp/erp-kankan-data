@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "update_time": "2026-12-29 14:30:04",
+  "update_time": "2026-12-29 14:32:48",
   "total_boxes": 710,
   "total_users": 3,
   "total_batches": 6,
@@ -41,13 +41,22 @@
   },
   "unmarked": [
     {
+      "batch_code": "TH26122900306",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "福州弘丰国际物流",
+      "datetime": "2026-12-29 14:31:11",
+      "bulk": 4.1307,
+      "sum_box": "51",
+      "is_write": "已填写"
+    },
+    {
       "batch_code": "TH26122900305",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "翼速",
       "datetime": "2026-12-29 14:30:28",
       "bulk": 0.2505,
       "sum_box": "4",
-      "is_write": "未填写"
+      "is_write": "已填写"
     },
     {
       "batch_code": "TH26122800320",
@@ -59,8 +68,8 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 2,
-  "unmarked_bulk": 5.18,
+  "unmarked_count": 3,
+  "unmarked_bulk": 9.31,
   "partial_list": [
     {
       "batch_code": "TH26122800312",
