@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-29 19:52:59",
+  "update_time": "2026-12-29 19:54:53",
   "pack3": {
-    "total": 27,
+    "total": 28,
     "over24": 5,
     "over48": 3,
     "max_hours": 177.4,
@@ -146,8 +146,21 @@
         "err_msg": "",
         "box_total": 20,
         "pack_time": "2026-12-29 13:56:07",
-        "hours": 5.9,
+        "hours": 6.0,
         "owner": "system",
+        "transport": "海运欧洲"
+      },
+      {
+        "code": "FBA15N5X4TK7",
+        "platform": "FBA",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1046",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 5,
+        "pack_time": "2026-12-29 18:08:14",
+        "hours": 1.8,
+        "owner": "谭婷婷",
         "transport": "海运欧洲"
       },
       {
@@ -164,19 +177,6 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA15N5X4TK7",
-        "platform": "FBA",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1046",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 5,
-        "pack_time": "2026-12-29 18:08:14",
-        "hours": 1.7,
-        "owner": "谭婷婷",
-        "transport": "海运欧洲"
-      },
-      {
         "code": "HWC261225081",
         "platform": "CHUKOUYI",
         "warehouse": "FBA中转仓-金华2仓",
@@ -185,7 +185,7 @@
         "err_msg": "",
         "box_total": 2,
         "pack_time": "2026-12-29 18:21:43",
-        "hours": 1.5,
+        "hours": 1.6,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -250,7 +250,7 @@
         "err_msg": "",
         "box_total": 6,
         "pack_time": "2026-12-29 18:38:18",
-        "hours": 1.2,
+        "hours": 1.3,
         "owner": "杨雨薇",
         "transport": "卡航英国"
       },
@@ -263,7 +263,7 @@
         "err_msg": "",
         "box_total": 10,
         "pack_time": "2026-12-29 18:56:08",
-        "hours": 0.9,
+        "hours": 1.0,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -357,6 +357,19 @@
         "hours": 0.1,
         "owner": "丁胜玥",
         "transport": "海运英国"
+      },
+      {
+        "code": "HWC261225127",
+        "platform": "SMTBH",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH11-1012",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 3,
+        "pack_time": "2026-12-29 19:54:35",
+        "hours": 0.0,
+        "owner": "丁胜玥",
+        "transport": "卡航欧洲"
       }
     ]
   },
