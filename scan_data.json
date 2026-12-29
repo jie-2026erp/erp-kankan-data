@@ -1,15 +1,15 @@
 {
   "date": "2026-12-29",
-  "update_time": "2026-12-29 10:41:56",
-  "total_boxes": 451,
+  "update_time": "2026-12-29 10:44:30",
+  "total_boxes": 463,
   "total_users": 3,
-  "total_batches": 4,
-  "total_marked_bulk": 88.69,
+  "total_batches": 5,
+  "total_marked_bulk": 89.13,
   "by_user": [
     {
       "name": "王梦吉",
-      "boxes": 255,
-      "shipments": 36
+      "boxes": 267,
+      "shipments": 38
     },
     {
       "name": "单浩",
@@ -25,8 +25,8 @@
   "hourly": {
     "王梦吉": {
       "9": 80,
-      "8": 166,
-      "10": 9
+      "10": 21,
+      "8": 166
     },
     "单浩": {
       "9": 24,
@@ -37,15 +37,6 @@
     }
   },
   "unmarked": [
-    {
-      "batch_code": "TH26122800324",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "飞兔",
-      "datetime": "2026-12-28 17:19:43",
-      "bulk": 0.444,
-      "sum_box": "10",
-      "is_write": "已填写"
-    },
     {
       "batch_code": "TH26122800320",
       "warehouse": "FBA中转仓-金华2仓",
@@ -65,8 +56,8 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 3,
-  "unmarked_bulk": 12.13,
+  "unmarked_count": 2,
+  "unmarked_bulk": 11.69,
   "partial_list": [
     {
       "batch_code": "TH26122800316",
@@ -81,16 +72,16 @@
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "飞兔",
       "total_box": 167,
-      "marked_box": 15,
-      "unmarked_box": 152
+      "marked_box": 17,
+      "unmarked_box": 150
     }
   ],
   "partial_count": 2,
   "week_stat": {
-    "bulk": 106.34,
-    "boxes": 1162,
-    "pcs": 14634,
-    "count": 10
+    "bulk": 106.79,
+    "boxes": 1172,
+    "pcs": 14664,
+    "count": 11
   },
   "last_week_stat": {
     "bulk": 852.43,
@@ -105,10 +96,10 @@
     "count": 45
   },
   "month_stat": {
-    "bulk": 2755.71,
-    "boxes": 28692,
-    "pcs": 266892,
-    "count": 202
+    "bulk": 2756.15,
+    "boxes": 28702,
+    "pcs": 266922,
+    "count": 203
   },
   "last_month_stat": {
     "bulk": 2298.3,
@@ -119,10 +110,10 @@
   "week_by_user": [
     {
       "name": "王梦吉",
-      "boxes": 815,
-      "shipments": 89,
-      "hours": 6.5,
-      "eff": 125
+      "boxes": 825,
+      "shipments": 90,
+      "hours": 7.5,
+      "eff": 110
     },
     {
       "name": "单浩",
@@ -216,10 +207,10 @@
     },
     {
       "name": "王梦吉",
-      "boxes": 6016,
-      "shipments": 856,
-      "hours": 75.0,
-      "eff": 80
+      "boxes": 6026,
+      "shipments": 857,
+      "hours": 76.0,
+      "eff": 79
     },
     {
       "name": "汪宗标",
