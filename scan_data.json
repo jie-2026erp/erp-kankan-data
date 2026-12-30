@@ -1,25 +1,25 @@
 {
   "date": "2026-12-30",
-  "update_time": "2026-12-30 18:25:17",
-  "total_boxes": 2055,
+  "update_time": "2026-12-30 18:27:57",
+  "total_boxes": 2078,
   "total_users": 4,
-  "total_batches": 12,
-  "total_marked_bulk": 188.06,
+  "total_batches": 13,
+  "total_marked_bulk": 208.92,
   "by_user": [
     {
       "name": "王梦吉",
-      "boxes": 1169,
-      "shipments": 173
+      "boxes": 1181,
+      "shipments": 174
     },
     {
       "name": "汪宗标",
-      "boxes": 572,
-      "shipments": 103
+      "boxes": 578,
+      "shipments": 105
     },
     {
       "name": "单浩",
-      "boxes": 306,
-      "shipments": 62
+      "boxes": 311,
+      "shipments": 64
     },
     {
       "name": "郑韩",
@@ -30,14 +30,14 @@
   "hourly": {
     "单浩": {
       "17": 51,
-      "18": 48,
+      "18": 53,
       "13": 58,
       "11": 89,
       "8": 58,
       "9": 2
     },
     "王梦吉": {
-      "18": 50,
+      "18": 62,
       "17": 74,
       "16": 124,
       "15": 123,
@@ -51,7 +51,7 @@
     "汪宗标": {
       "17": 63,
       "16": 25,
-      "18": 2,
+      "18": 8,
       "13": 229,
       "14": 95,
       "11": 158
@@ -107,15 +107,6 @@
       "is_write": "已填写"
     },
     {
-      "batch_code": "TH26123000317",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "正信达",
-      "datetime": "2026-12-30 16:11:16",
-      "bulk": 20.86,
-      "sum_box": "221",
-      "is_write": "已填写"
-    },
-    {
       "batch_code": "TH26123000303",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "飞兔",
@@ -134,10 +125,19 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 8,
-  "unmarked_bulk": 155.37,
-  "partial_list": [],
-  "partial_count": 0,
+  "unmarked_count": 7,
+  "unmarked_bulk": 134.51,
+  "partial_list": [
+    {
+      "batch_code": "TH26123000317",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "正信达",
+      "total_box": 221,
+      "marked_box": 23,
+      "unmarked_box": 198
+    }
+  ],
+  "partial_count": 1,
   "week_stat": {
     "bulk": 460.87,
     "boxes": 5227,
