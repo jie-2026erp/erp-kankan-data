@@ -1,11 +1,11 @@
 {
-  "update_time": "2026-12-30 21:01:43",
-  "total_dup_spaces": 2,
-  "total_boxes": 38,
+  "update_time": "2026-12-30 21:03:19",
+  "total_dup_spaces": 3,
+  "total_boxes": 41,
   "max_dup": 2,
-  "space_count": 2,
+  "space_count": 3,
   "print_hourly": {
-    "21": 3,
+    "21": 8,
     "17": 26,
     "16": 5,
     "19": 24,
@@ -79,6 +79,38 @@
           "space": "FH-14-65",
           "err_msg": "",
           "box_total": 8,
+          "creater": "丁胜玥"
+        }
+      ]
+    },
+    {
+      "space": "FH-5-48",
+      "count": 2,
+      "total_boxes": 3,
+      "codes": [
+        "FBA15N67GY6S",
+        "FBA15N66XLN8"
+      ],
+      "transports": [
+        "FBA"
+      ],
+      "items": [
+        {
+          "code": "FBA15N67GY6S",
+          "platform": "FBA",
+          "warehouse": "FBA中转仓-金华2仓",
+          "space": "FH-5-48",
+          "err_msg": "",
+          "box_total": 1,
+          "creater": "丁胜玥"
+        },
+        {
+          "code": "FBA15N66XLN8",
+          "platform": "FBA",
+          "warehouse": "FBA中转仓-金华2仓",
+          "space": "FH-5-48",
+          "err_msg": "",
+          "box_total": 2,
           "creater": "丁胜玥"
         }
       ]
