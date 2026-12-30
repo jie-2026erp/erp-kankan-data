@@ -1,6 +1,6 @@
 {
-  "total": 4,
-  "success": 4,
+  "total": 5,
+  "success": 5,
   "fail": 0,
   "rate": 100,
   "fail_logs": [],
@@ -36,6 +36,14 @@
       "页码范围": "3页",
       "状态": "成功",
       "备注": "表头+PDF 2份"
+    },
+    {
+      "时间": "2026-12-30 20:03:18",
+      "文件名": "FBA",
+      "货件号": "FBA15N653YXT",
+      "页码范围": "3页",
+      "状态": "成功",
+      "备注": "表头+PDF 2份"
     }
   ],
   "shipment_stats": {
@@ -52,6 +60,10 @@
       "fail": 0
     },
     "FBA15N61FRWJ": {
+      "success": 1,
+      "fail": 0
+    },
+    "FBA15N653YXT": {
       "success": 1,
       "fail": 0
     }
@@ -74,5 +86,5 @@
   "print_today_count": 197,
   "print_today_boxes": 1216,
   "print_stats_ok": true,
-  "update_time": "2026-12-30 20:02:30"
+  "update_time": "2026-12-30 20:03:30"
 }
