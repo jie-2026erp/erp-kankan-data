@@ -1,25 +1,25 @@
 {
   "date": "2026-12-30",
-  "update_time": "2026-12-30 13:04:17",
-  "total_boxes": 838,
+  "update_time": "2026-12-30 13:07:00",
+  "total_boxes": 856,
   "total_users": 4,
-  "total_batches": 4,
-  "total_marked_bulk": 124.09,
+  "total_batches": 5,
+  "total_marked_bulk": 138.31,
   "by_user": [
     {
       "name": "王梦吉",
-      "boxes": 477,
-      "shipments": 50
+      "boxes": 487,
+      "shipments": 51
     },
     {
       "name": "汪宗标",
-      "boxes": 204,
-      "shipments": 18
+      "boxes": 210,
+      "shipments": 19
     },
     {
       "name": "单浩",
-      "boxes": 149,
-      "shipments": 22
+      "boxes": 151,
+      "shipments": 23
     },
     {
       "name": "郑韩",
@@ -33,31 +33,23 @@
       "9": 246,
       "8": 100,
       "11": 113,
-      "13": 8
+      "13": 18
     },
     "单浩": {
       "8": 58,
       "9": 2,
+      "13": 2,
       "11": 89
     },
     "郑韩": {
       "10": 8
     },
     "汪宗标": {
-      "11": 158,
-      "13": 46
+      "13": 52,
+      "11": 158
     }
   },
   "unmarked": [
-    {
-      "batch_code": "TH26123000306",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "锦联",
-      "datetime": "2026-12-30 11:42:49",
-      "bulk": 14.2191,
-      "sum_box": "144",
-      "is_write": "已填写"
-    },
     {
       "batch_code": "TH26123000305",
       "warehouse": "FBA中转仓-金华2仓",
@@ -95,19 +87,27 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 5,
-  "unmarked_bulk": 44.8,
+  "unmarked_count": 4,
+  "unmarked_bulk": 30.58,
   "partial_list": [
+    {
+      "batch_code": "TH26123000306",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "锦联",
+      "total_box": 144,
+      "marked_box": 8,
+      "unmarked_box": 136
+    },
     {
       "batch_code": "TH26123000304",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "华贸",
       "total_box": 927,
-      "marked_box": 414,
-      "unmarked_box": 513
+      "marked_box": 424,
+      "unmarked_box": 503
     }
   ],
-  "partial_count": 1,
+  "partial_count": 2,
   "week_stat": {
     "bulk": 310.86,
     "boxes": 3596,
