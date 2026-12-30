@@ -1,25 +1,25 @@
 {
   "date": "2026-12-30",
-  "update_time": "2026-12-30 17:43:42",
-  "total_boxes": 1832,
+  "update_time": "2026-12-30 17:46:32",
+  "total_boxes": 1865,
   "total_users": 4,
   "total_batches": 12,
   "total_marked_bulk": 188.06,
   "by_user": [
     {
       "name": "王梦吉",
-      "boxes": 1080,
-      "shipments": 151
+      "boxes": 1088,
+      "shipments": 155
     },
     {
       "name": "汪宗标",
-      "boxes": 537,
-      "shipments": 90
+      "boxes": 546,
+      "shipments": 92
     },
     {
       "name": "单浩",
-      "boxes": 207,
-      "shipments": 34
+      "boxes": 223,
+      "shipments": 36
     },
     {
       "name": "郑韩",
@@ -37,26 +37,36 @@
       "10": 10,
       "9": 246,
       "8": 100,
-      "17": 35
+      "17": 43
     },
     "汪宗标": {
       "13": 229,
       "14": 95,
       "11": 158,
       "16": 25,
-      "17": 30
+      "17": 39
     },
     "单浩": {
       "13": 58,
       "11": 89,
       "8": 58,
-      "9": 2
+      "9": 2,
+      "17": 16
     },
     "郑韩": {
       "10": 8
     }
   },
   "unmarked": [
+    {
+      "batch_code": "TH26123000332",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "整柜",
+      "datetime": "2026-12-30 17:46:30",
+      "bulk": 71.8744,
+      "sum_box": "685",
+      "is_write": "未填写"
+    },
     {
       "batch_code": "TH26123000321",
       "warehouse": "FBA中转仓-金华2仓",
@@ -103,24 +113,24 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 5,
-  "unmarked_bulk": 78.53,
+  "unmarked_count": 6,
+  "unmarked_bulk": 150.41,
   "partial_list": [
     {
       "batch_code": "TH26123000322",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "华贸",
       "total_box": 223,
-      "marked_box": 43,
-      "unmarked_box": 180
+      "marked_box": 59,
+      "unmarked_box": 164
     },
     {
       "batch_code": "TH26123000316",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "香港麦吧PGS",
       "total_box": 90,
-      "marked_box": 55,
-      "unmarked_box": 35
+      "marked_box": 64,
+      "unmarked_box": 26
     }
   ],
   "partial_count": 2,
