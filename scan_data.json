@@ -1,15 +1,15 @@
 {
   "date": "2026-12-30",
-  "update_time": "2026-12-30 16:20:54",
-  "total_boxes": 1663,
+  "update_time": "2026-12-30 16:23:40",
+  "total_boxes": 1665,
   "total_users": 4,
-  "total_batches": 9,
-  "total_marked_bulk": 152.32,
+  "total_batches": 10,
+  "total_marked_bulk": 159.28,
   "by_user": [
     {
       "name": "王梦吉",
-      "boxes": 966,
-      "shipments": 109
+      "boxes": 968,
+      "shipments": 110
     },
     {
       "name": "汪宗标",
@@ -29,7 +29,7 @@
   ],
   "hourly": {
     "王梦吉": {
-      "16": 45,
+      "16": 47,
       "15": 123,
       "13": 215,
       "11": 113,
@@ -100,15 +100,6 @@
       "is_write": "已填写"
     },
     {
-      "batch_code": "TH26123000314",
-      "warehouse": "FBA中转仓-金华2仓",
-      "provider": "鸿泰",
-      "datetime": "2026-12-30 15:56:26",
-      "bulk": 6.961,
-      "sum_box": "79",
-      "is_write": "已填写"
-    },
-    {
       "batch_code": "TH26123000303",
       "warehouse": "FBA中转仓-金华2仓",
       "provider": "飞兔",
@@ -127,10 +118,19 @@
       "is_write": "已填写"
     }
   ],
-  "unmarked_count": 8,
-  "unmarked_bulk": 114.27,
-  "partial_list": [],
-  "partial_count": 0,
+  "unmarked_count": 7,
+  "unmarked_bulk": 107.31,
+  "partial_list": [
+    {
+      "batch_code": "TH26123000314",
+      "warehouse": "FBA中转仓-金华2仓",
+      "provider": "鸿泰",
+      "total_box": 79,
+      "marked_box": 2,
+      "unmarked_box": 77
+    }
+  ],
+  "partial_count": 1,
   "week_stat": {
     "bulk": 425.13,
     "boxes": 4835,
