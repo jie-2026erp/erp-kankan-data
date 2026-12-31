@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-31 09:29:47",
+  "update_time": "2026-12-31 09:31:35",
   "pack3": {
     "total": 42,
     "over24": 6,
@@ -55,7 +55,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-29 19:40:08",
-        "hours": 37.8,
+        "hours": 37.9,
         "owner": "丁胜玥",
         "transport": "卡航欧洲"
       },
@@ -198,7 +198,7 @@
         "err_msg": "",
         "box_total": 4,
         "pack_time": "2026-12-30 19:39:13",
-        "hours": 13.8,
+        "hours": 13.9,
         "owner": "柯宗磊",
         "transport": "美森美西-海派美西（正班）"
       },
@@ -263,7 +263,7 @@
         "err_msg": "",
         "box_total": 23,
         "pack_time": "2026-12-30 20:09:56",
-        "hours": 13.3,
+        "hours": 13.4,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -299,10 +299,10 @@
         "warehouse": "FBA中转仓-金华2仓",
         "space": "JH11-1781",
         "is_dtb": false,
-        "err_msg": "",
+        "err_msg": "Amazon SP API ERROR: There is an issue with the input. Please check the request and try again.,",
         "box_total": 5,
         "pack_time": "2026-12-30 20:15:50",
-        "hours": 13.2,
+        "hours": 13.3,
         "owner": "柯宗磊",
         "transport": "美森美西-海派美西（正班）"
       },
@@ -336,7 +336,7 @@
         "code": "FBA1B2YPVDNB",
         "platform": "FBAOFFLINE",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1776",
+        "space": "FH-5-83",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 9,
@@ -344,6 +344,19 @@
         "hours": 12.9,
         "owner": "吴庭艳",
         "transport": "慢船海卡（美东）"
+      },
+      {
+        "code": "FBA1B2YPZDN6",
+        "platform": "FBAOFFLINE",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "FH-14-64",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 7,
+        "pack_time": "2026-12-30 20:40:22",
+        "hours": 12.9,
+        "owner": "吴庭艳",
+        "transport": "慢船海卡（美中）"
       },
       {
         "code": "FBA1B2YSYB7M",
@@ -359,14 +372,14 @@
         "transport": "慢船海卡（美西）"
       },
       {
-        "code": "FBA1B2YPZDN6",
+        "code": "FBA1B2YQYVR9",
         "platform": "FBAOFFLINE",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "FH-14-64",
+        "space": "JH11-1772",
         "is_dtb": false,
         "err_msg": "",
-        "box_total": 7,
-        "pack_time": "2026-12-30 20:40:22",
+        "box_total": 6,
+        "pack_time": "2026-12-30 20:45:06",
         "hours": 12.8,
         "owner": "吴庭艳",
         "transport": "慢船海卡（美中）"
@@ -385,19 +398,6 @@
         "transport": "美森美西-海派美东（正班）"
       },
       {
-        "code": "FBA1B2YQYVR9",
-        "platform": "FBAOFFLINE",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "JH11-1772",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 6,
-        "pack_time": "2026-12-30 20:45:06",
-        "hours": 12.7,
-        "owner": "吴庭艳",
-        "transport": "慢船海卡（美中）"
-      },
-      {
         "code": "FBA15N69GGXH",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
@@ -406,7 +406,7 @@
         "err_msg": "",
         "box_total": 13,
         "pack_time": "2026-12-31 08:27:35",
-        "hours": 1.0,
+        "hours": 1.1,
         "owner": "丁胜玥",
         "transport": "海运英国"
       },
@@ -419,7 +419,7 @@
         "err_msg": "",
         "box_total": 9,
         "pack_time": "2026-12-31 08:40:17",
-        "hours": 0.8,
+        "hours": 0.9,
         "owner": "丁胜玥",
         "transport": "海运英国"
       },
@@ -432,7 +432,7 @@
         "err_msg": "",
         "box_total": 8,
         "pack_time": "2026-12-31 08:40:17",
-        "hours": 0.8,
+        "hours": 0.9,
         "owner": "丁胜玥",
         "transport": "卡航英国"
       },
@@ -445,7 +445,7 @@
         "err_msg": "",
         "box_total": 15,
         "pack_time": "2026-12-31 08:51:11",
-        "hours": 0.6,
+        "hours": 0.7,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
@@ -471,7 +471,7 @@
         "err_msg": "",
         "box_total": 8,
         "pack_time": "2026-12-31 08:57:06",
-        "hours": 0.5,
+        "hours": 0.6,
         "owner": "王贝贝",
         "transport": "海运欧洲"
       },
