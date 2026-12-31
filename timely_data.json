@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-31 09:38:37",
+  "update_time": "2026-12-31 09:40:21",
   "pack3": {
     "total": 42,
     "over24": 6,
@@ -68,7 +68,7 @@
         "err_msg": "",
         "box_total": 1,
         "pack_time": "2026-12-29 19:48:22",
-        "hours": 37.8,
+        "hours": 37.9,
         "owner": "丁胜玥",
         "transport": "卡航欧洲"
       },
@@ -81,7 +81,7 @@
         "err_msg": "",
         "box_total": 3,
         "pack_time": "2026-12-29 19:54:35",
-        "hours": 37.7,
+        "hours": 37.8,
         "owner": "丁胜玥",
         "transport": "卡航欧洲"
       },
@@ -120,7 +120,7 @@
         "err_msg": "",
         "box_total": 22,
         "pack_time": "2026-12-30 15:54:09",
-        "hours": 17.7,
+        "hours": 17.8,
         "owner": "王贝贝",
         "transport": "喜运达（海运）"
       },
@@ -133,7 +133,7 @@
         "err_msg": "",
         "box_total": 13,
         "pack_time": "2026-12-30 16:01:10",
-        "hours": 17.6,
+        "hours": 17.7,
         "owner": "王雪梅",
         "transport": "慢船海派（美西）"
       },
@@ -268,15 +268,15 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "FBA261228042",
+        "code": "FBA1B3BF5NK2",
         "platform": "FBA",
         "warehouse": "FBA中转仓-金华2仓",
         "space": "JH11-1783",
         "is_dtb": false,
-        "err_msg": "Amazon SP API ERROR: There is an issue with the input. Please check the request and try again.,",
+        "err_msg": "",
         "box_total": 7,
         "pack_time": "2026-12-30 20:12:25",
-        "hours": 13.4,
+        "hours": 13.5,
         "owner": "柯宗磊",
         "transport": "美森美西-海派美西（正班）"
       },
@@ -315,7 +315,7 @@
         "err_msg": "",
         "box_total": 14,
         "pack_time": "2026-12-30 20:24:16",
-        "hours": 13.2,
+        "hours": 13.3,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -328,7 +328,7 @@
         "err_msg": "",
         "box_total": 7,
         "pack_time": "2026-12-30 20:24:16",
-        "hours": 13.2,
+        "hours": 13.3,
         "owner": "丁胜玥",
         "transport": "海运欧洲"
       },
@@ -341,7 +341,7 @@
         "err_msg": "",
         "box_total": 9,
         "pack_time": "2026-12-30 20:36:23",
-        "hours": 13.0,
+        "hours": 13.1,
         "owner": "吴庭艳",
         "transport": "慢船海卡（美东）"
       },
@@ -476,19 +476,6 @@
         "transport": "海运欧洲"
       },
       {
-        "code": "HWC261228013",
-        "platform": "LOUISTONE",
-        "warehouse": "FBA中转仓-金华2仓",
-        "space": "LS-TP-007",
-        "is_dtb": false,
-        "err_msg": "",
-        "box_total": 35,
-        "pack_time": "2026-12-31 09:17:28",
-        "hours": 0.4,
-        "owner": "李思佳",
-        "transport": "慢船海派（美西）"
-      },
-      {
         "code": "HWC261228021",
         "platform": "LOUISTONE",
         "warehouse": "FBA中转仓-金华2仓",
@@ -497,7 +484,7 @@
         "err_msg": "",
         "box_total": 50,
         "pack_time": "2026-12-31 09:17:44",
-        "hours": 0.3,
+        "hours": 0.4,
         "owner": "丁胜玥",
         "transport": "美森美西-海派美西（正班）"
       },
@@ -510,7 +497,7 @@
         "err_msg": "",
         "box_total": 60,
         "pack_time": "2026-12-31 09:18:03",
-        "hours": 0.3,
+        "hours": 0.4,
         "owner": "丁胜玥",
         "transport": "美森美西-海派美西（正班）"
       },
@@ -523,7 +510,7 @@
         "err_msg": "",
         "box_total": 45,
         "pack_time": "2026-12-31 09:18:47",
-        "hours": 0.3,
+        "hours": 0.4,
         "owner": "丁胜玥",
         "transport": "美森美西-海派美西（正班）"
       },
@@ -531,12 +518,12 @@
         "code": "HWC261228018",
         "platform": "LOUISTONE",
         "warehouse": "FBA中转仓-金华2仓",
-        "space": "LS-TP-064",
+        "space": "JH21-0464,JH21-0463",
         "is_dtb": false,
         "err_msg": "",
         "box_total": 45,
         "pack_time": "2026-12-31 09:18:33",
-        "hours": 0.3,
+        "hours": 0.4,
         "owner": "丁胜玥",
         "transport": "美森美西-海派美西（正班）"
       },
@@ -549,9 +536,22 @@
         "err_msg": "",
         "box_total": 50,
         "pack_time": "2026-12-31 09:18:19",
-        "hours": 0.3,
+        "hours": 0.4,
         "owner": "丁胜玥",
         "transport": "美森美西-海派美西（正班）"
+      },
+      {
+        "code": "HWC261228013",
+        "platform": "LOUISTONE",
+        "warehouse": "FBA中转仓-金华2仓",
+        "space": "JH21-0467",
+        "is_dtb": false,
+        "err_msg": "",
+        "box_total": 35,
+        "pack_time": "2026-12-31 09:17:28",
+        "hours": 0.4,
+        "owner": "李思佳",
+        "transport": "慢船海派（美西）"
       }
     ]
   },
