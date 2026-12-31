@@ -1,11 +1,25 @@
 {
-  "total": 0,
-  "success": 0,
+  "total": 1,
+  "success": 1,
   "fail": 0,
-  "rate": 0,
+  "rate": 100,
   "fail_logs": [],
-  "all_logs": [],
-  "shipment_stats": {},
+  "all_logs": [
+    {
+      "时间": "2026-12-31 16:12:48",
+      "文件名": "Cdiscount",
+      "货件号": "HWC261225156",
+      "页码范围": "4页",
+      "状态": "成功",
+      "备注": "表头+PDF 8份"
+    }
+  ],
+  "shipment_stats": {
+    "HWC261225156": {
+      "success": 1,
+      "fail": 0
+    }
+  },
   "print_hourly": {
     "13": 18,
     "09": 11,
@@ -22,5 +36,5 @@
   "print_today_count": 118,
   "print_today_boxes": 1172,
   "print_stats_ok": true,
-  "update_time": "2026-12-31 16:12:30"
+  "update_time": "2026-12-31 16:13:30"
 }
